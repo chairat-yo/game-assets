@@ -92,3 +92,11 @@ blender -b --factory-startup -P source/scripts/export.py -- capy_adult
 ## How it was made
 
 The models, textures, rigs and clips were made with Claude Code using Blender scripts. Three AI reviewers (character art, rigging and animation, game tech art) checked them over several rounds. The files were tested by re-importing them into Blender, not inside Unity, Unreal or Godot.
+
+## Licence
+
+These assets are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, change and share them, also in commercial games, if you give credit, link to the licence and say if you made changes. The full text is in [LICENSE](../LICENSE).
+
+Example credit:
+
+> "Capybaras" by chairat-yo (https://github.com/chairat-yo/game-assets), licensed under CC BY 4.0
