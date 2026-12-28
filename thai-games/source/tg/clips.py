@@ -1,0 +1,122 @@
+"""Pose and motion library. Every clip is a function of phase t in [0,1) and loops seamlessly."""
+import numpy as np, math
+from .geo import nz, smooth
+S = lambda t, k=1, p=0.: math.sin(2 * math.pi * (k * t + p)); C = lambda t, k=1, p=0.: math.cos(2 * math.pi * (k * t + p)); lerp = lambda a, b, u: np.array(a, float) * (1 - u) + np.array(b, float) * u; up = lambda x: max(x, 0.)
+def key(t, K):                                                              # periodic smooth keys [(time, value)] -> value
+    K = [(a, np.array(v, float)) for a, v in K]; n = len(K); t = t % 1
+    for i in range(n):
+        a, v = K[i]; b, w = K[(i + 1) % n]; b += (i == n - 1)
+        if a <= t < b or (i == n - 1 and t < K[0][0]): u = ((t if t >= a else t + 1) - a) / (b - a); u = u * u * (3 - 2 * u); return v * (1 - u) + w * u
+    return K[0][1]
+def blink(t, at=.62, w=.022): d = abs((t - at + .5) % 1 - .5); return max(0., 1 - d / w)
+CLIPS = {}
+def clip(name, th, en, sec=1., fps=24, move=None):
+    def d(f): CLIPS[name] = dict(name=name, th=th, en=en, sec=sec, fn=f, move=move); return f
+    return d
+@clip('idle', 'ยืนนิ่ง', 'Idle', 3.)
+def idle(t): b = S(t); return dict(hip=(.004 * S(t, 1, .25), 0, -.004 + .003 * b), spine=(1.5 * b, 0, 0), chest=(-1.2 * b, 0, 0), head=(-1.5 + 1.2 * S(t, 1, .1), 2 * S(t, 1, .2), 5 * S(t, 1, .4)), hL=(.148, -.015, .418 + .004 * b), hR=(-.148, -.015, .418 + .004 * b), gL=.25, gR=.25, kL=(.012, 0, 0), kR=(.012, 0, 0), kLr=(0, 0, 14), kRr=(0, 0, 14), face=dict(blink=blink(t)))
+def armsw(s, a, z, q): b, f = max(s, 0), max(-s, 0); return (q * (.150 - .022 * b - .030 * f), -.040 + .42 * a * b - 1.05 * a * f, z + .018 * b + .45 * a * f)
+def gait(t, L, H, bounce, lean, arm, armz, hipd=0., face=None, spread=0.):  # alternating step cycle; L stride half-length, H lift
+    def foot(p):
+        p = p % 1
+        if p < .5: u = p / .5; return (-spread, -L + 2 * L * u, 0), (0 if u < .7 else 34 * (u - .7) / .3)
+        u = (p - .5) / .5; y = L - 2 * L * (u * u * (3 - 2 * u)); return (-spread, y, H * math.sin(math.pi * u)), 34 * (1 - u) - 14 * math.sin(math.pi * u * .5) * u
+    (kL, pL), (kR, pR) = foot(t), foot(t + .5); s = C(t); return dict(hip=(.006 * S(t), 0, hipd + bounce * C(t, 2, .10)), hipr=(lean * .4, 0, -7 * s), spine=(lean * .3, 0, 4 * s), chest=(lean * .3, 0, 8 * s), head=(-lean * .75, 0, -5 * s), kL=kL, kR=kR, kLr=(pL, 0, 4), kRr=(pR, 0, 4), hL=armsw(s, arm, armz, 1), hR=armsw(-s, arm, armz, -1), eL=(.42, 1, -.12), eR=(-.42, 1, -.12), hsL='c', hsR='c', gL=.55, gR=.55, hair=(6 * S(t, 2, .3), 0, 0), face=face or {})
+@clip('walk', 'เดิน', 'Walk', .9, move=.42)
+def walk(t): return gait(t, .085, .045, .007, 4, .075, .43)
+@clip('run', 'วิ่ง', 'Run', .6, move=1.5)
+def run(t): d = gait(t, .150, .115, .022, 17, .135, .50, -.022, dict(mouth_open=.8)); return d
+@clip('cheer', 'กระโดดเชียร์', 'Cheer', .8)
+def cheer(t): h = up(S(t)) * .10; c = up(-S(t)) * .055; return dict(hip=(0, 0, h - c), spine=(-3, 0, 0), head=(-8, 4 * S(t), 0), clavL=(0, 14, 0), clavR=(0, 14, 0), hL=(.285, -.045, .775 + .03 * S(t, 1, -.1)), hR=(-.285, -.045, .775 + .03 * S(t, 1, -.1)), hsL='c', hsR='c', eL=(1, .2, .1), eR=(-1, .2, .1), oL=((.45, -.1, 1), (-.2, -1, 0)), oR=((-.25, 0, 1), (.2, -1, 0)), osL='c', osR='c', gL=.05, gR=.05, kL=(.02, 0, h), kR=(.02, 0, h), kLr=(28 * up(S(t)), 0, 14), kRr=(28 * up(S(t)), 0, 14), face=dict(happy=1., mouth_open=1.))
+@clip('clap', 'ปรบมือ', 'Clap', .6)
+def clap(t): o = .5 + .5 * C(t); x = .022 + .055 * o; return dict(hip=(0, 0, -.006 + .006 * S(t)), head=(2 - 3 * o, 3 * S(t), 0), hL=(x, -.165, .565), hR=(-x, -.165, .565), hsL='c', hsR='c', oL=((-.1, -.6, .8), (-1, 0, 0)), oR=((.1, -.6, .8), (1, 0, 0)), gL=.02, gR=.02, kL=(.015, 0, 0), kR=(.015, 0, 0), kLr=(0, 0, 12), kRr=(0, 0, 12), face=dict(happy=1., mouth_open=.7))
+def SIT(t=0., lean=0.): b = S(t); return dict(hip=(0, .02, -.285), hipr=(4 + lean * .4, 0, 0), spine=(4 + 1.2 * b + lean * .3, 0, 0), chest=(2 - 1.0 * b + lean * .3, 0, 0), head=(4, 0, 0), kL=(-.115, -.130, -.006), kR=(-.115, -.190, -.004), kLr=(20, 40, -50), kRr=(20, 40, -50), nL=(1.6, -.5, .50), nR=(1.6, -.5, .50), hL=(.115, -.125, .215), hR=(-.115, -.125, .215), eL=(.8, .4, -.2), eR=(-.8, .4, -.2), oL=((.1, -1, -.25), (0, 0, -1)), oR=((-.1, -1, -.25), (0, 0, -1)), gL=.12, gR=.12)
+@clip('sit', 'นั่งขัดสมาธิ', 'Sit cross-legged', 3.)
+def sit(t): return dict(SIT(t), face=dict(blink=blink(t)))
+@clip('sit_play', 'นั่งเล่นกับพื้น', 'Sit and play on the ground', 1.6)
+def sit_play(t): d = SIT(t, 14); a = S(t); d.update(hR=(-.055 + .03 * C(t), -.235, .155 + .035 * up(a)), hL=(.105, -.150, .205), oR=((.2, -.8, -.7), (0, .4, -1)), gR=.35, head=(14, 0, -4 + 4 * S(t, 1, .2)), face=dict(blink=blink(t, .3))); return d
+@clip('side_sit', 'นั่งพับเพียบ', 'Polite side sit', 3.)
+def side_sit(t): b = S(t); return dict(hip=(.03, .02, -.275), hipr=(2, -5, 0), spine=(3 + b, 4, 0), chest=(1 - b, 3, 0), head=(3, -3, 0), kL=(-.135, .075, -.005), kR=(.075, .060, .0), kLr=(75, 0, 60), kRr=(75, 0, -40), nL=(.9, -1.1, .1), nR=(.15, -1.1, .25), hL=(.075, -.135, .215), hR=(-.045, -.150, .215), oL=((-.5, -1, -.2), (0, 0, -1)), oR=((.5, -1, -.2), (0, 0, -1)), gL=.1, gR=.1, face=dict(blink=blink(t)))
+@clip('squat', 'นั่งยอง', 'Squat', 2.)
+def squat(t): b = S(t); return dict(hip=(0, .055, -.225 + .003 * b), hipr=(20, 0, 0), spine=(12 + b, 0, 0), chest=(6 - b, 0, 0), head=(-14, 0, 3 * S(t, 1, .2)), kL=(.045, .02, 0), kR=(.045, .02, 0), kLr=(0, 0, 24), kRr=(0, 0, 24), nL=(.45, -1, .35), nR=(.45, -1, .35), hL=(.075, -.185, .305), hR=(-.075, -.185, .305), eL=(1, -.1, -.3), eR=(-1, -.1, -.3), gL=.3, gR=.3, face=dict(blink=blink(t)))
+@clip('squat_play', 'นั่งยองเล่น', 'Squat and flick', 1.4)
+def squat_play(t): d = squat(t); a = key(t, [(0, .0), (.45, 1.), (.55, -.25), (.7, 0)]); d.update(hR=(-.04, -.235 + .045 * a, .125 + .02 * a), oR=((.1, -1, -.35), (.5, 0, -1)), gR=.35 + .35 * up(a), hL=(.075, -.19, .23), hip=(0, .045, -.24), spine=(20, 0, 0), chest=(12, 0, 0), head=(-8, 6, 0), face=dict(squint=.8)); return d
+@clip('kneel', 'คุกเข่า', 'Kneel', 2.)
+def kneel(t): b = S(t); return dict(hip=(0, .03, -.225), hipr=(4, 0, 0), spine=(4 + b, 0, 0), chest=(2 - b, 0, 0), head=(2, 0, 0), kL=(-.004, .155, .0), kR=(-.004, .155, .0), kLr=(82, 0, 0), kRr=(82, 0, 0), toeL=0, toeR=0, nL=(.10, -1, -.4), nR=(.10, -1, -.4), hL=(.075, -.115, .275), hR=(-.075, -.115, .275), oL=((-.1, -1, -.4), (0, 0, -1)), oR=((.1, -1, -.4), (0, 0, -1)), gL=.1, gR=.1, face=dict(blink=blink(t)))
+@clip('tug', 'ดึงชักเย่อ', 'Tug of war', 1.2)
+def tug(t): p = S(t); return dict(hip=(0, .115 + .022 * p, -.088 - .010 * p), hipr=(-30 - 4 * p, 0, -14), spine=(-3, 0, -4), chest=(6 + 4 * p, 0, -6), head=(24 + 3 * p, 0, 18), kL=(.055, -.120, 0), kR=(.040, -.010, 0), kLr=(-6, 0, 8), kRr=(-4, 0, 26), hL=(.032, -.150 + .020 * p, .470), hR=(-.030, -.055 + .020 * p, .470), eL=(1., .3, -.6), eR=(-1, .5, -.5), oL=((-1, -.25, .1), (0, 0, 1)), oR=((1, -.25, .1), (0, 0, 1)), gL=.95, gR=.95, face=dict(grit=1., squint=.6))
+def stp(p, L):                                                              # foot travel: swings forward for p in 0-.5, planted and carried back for .5-1
+    p = p % 1; u = p * 2; return L - 2 * L * (u * u * (3 - 2 * u)) if p < .5 else -L + 4 * L * (p - .5)
+@clip('kala_walk', 'เดินกะลา', 'Coconut-shell walk', .9, move=.22)
+def kala_walk(t):                                                           # soles ride .056 above ground on the shells; hands lift the cord loops
+    a, b = up(S(t)), up(-S(t)); z = .058; f = lambda u, p: (.020, stp(p, .055), z + .060 * u); c = C(t); return dict(hip=(-.014 * S(t), 0, z - .010 - .006 * abs(c)), hipr=(5, -3 * S(t), -3 * c), spine=(5, 3 * S(t), 0), chest=(4, 0, 3 * c), head=(6, 0, 0), kL=f(a, t), kR=f(b, t + .5), kLr=(0, 0, 3), kRr=(0, 0, 3), hL=(.088, -.082 - .030 * c, .440 + .045 * a), hR=(-.088, -.082 + .030 * c, .440 + .045 * b), oL=((-.2, -1, -.1), (-1, 0, -.1)), oR=((.2, -1, -.1), (1, 0, -.1)), gL=1, gR=1, face=dict(happy=0, mouth_open=.5))
+@clip('stilt_walk', 'เดินไม้โถกเถก', 'Stilt walk', 1.3, move=.22)
+def stilt_walk(t): a, b = up(S(t)), up(-S(t)); c = C(t); z = .268; return dict(hip=(-.020 * S(t), 0, z - .012), hipr=(3, -3 * S(t), -4 * c), spine=(4, 3 * S(t), 0), chest=(3, 0, 4 * c), head=(4, 0, 0), kL=(.040, stp(t, .060), z + .055 * a), kR=(.040, stp(t + .5, .060), z + .055 * b), hL=(.150, -.110 - .020 * c, .520 + z + .02 * a), hR=(-.150, -.110 + .020 * c, .520 + z + .02 * b), eL=(1, .4, -.3), eR=(-1, .4, -.3), oL=((-.3, -1, .1), (-1, .3, 0)), oR=((.3, -1, .1), (1, .3, 0)), gL=.95, gR=.95, face=dict(mouth_open=.6))
+@clip('horse_run', 'ขี่ม้าก้านกล้วย', 'Banana-horse gallop', .62, move=1.2)
+def horse_run(t): d = gait(t, .125, .10, .026, 8, 0, 0, -.018, dict(happy=.9, mouth_open=1.)); b = .02 * C(t, 2, .15); d.update(hL=(.040, -.165, .465 + b), hR=(-.035, -.120, .445 + b), hsL='w', hsR='w', oL=((-1, -.4, 0), (0, .3, -1)), oR=((1, -.4, 0), (0, .3, -1)), gL=.95, gR=.95); return d
+@clip('hoop_run', 'วิ่งตีลูกล้อ', 'Hoop run', .6, move=1.3)
+def hoop_run(t): d = run(t); d.update(hR=(-.105, -.170, .400 + .012 * S(t, 2)), hsR='w', oR=((.1, -1, -.45), (1, 0, -.2)), gR=.95, chest=(6, 0, 10), head=(0, 0, -4)); return d
+@clip('throw', 'โยน', 'Throw overarm', 1.4)
+def throw(t): a = key(t, [(0, 0.), (.38, -1.), (.52, 1.), (.68, .7)]); w = up(-a); f = up(a); return dict(hip=(0, .04 * w - .05 * f, -.02), hipr=(-6 * w + 8 * f, 0, 26 * w * -1 + 14 * f), spine=(-4 * w + 8 * f, 0, -10 * w + 8 * f), chest=(0, 0, -16 * w + 12 * f), head=(0, 0, 40 * w - 26 * f), kL=(.02, -.10, .03 * w), kR=(.02, .075, 0), kLr=(-8 * w, 0, 5), kRr=(18 * f, 0, 25), hR=lerp(lerp((-.17, -.05, .45), (-.205, .10, .70), w), (-.05, -.225, .60), f), hL=lerp(lerp((.15, -.05, .45), (.10, -.20, .62), w), (.17, .04, .45), f), hsL='c', hsR='c', eR=(-1, .5, -.1), gR=.8 * (1 - f) + .05, gL=.1, face=dict(squint=.5 * w, mouth_open=f))
+@clip('toss_up', 'โยนขึ้นรับ', 'Underhand toss', 1.2)
+def toss_up(t): a = key(t, [(0, 0.), (.25, -.6), (.42, 1.), (.75, .55)]); return dict(hip=(0, 0, -.02 - .03 * up(-a)), spine=(5 - 5 * up(a), 0, 0), head=(-14 * up(a), 0, 0), hR=(-.09, -.19 + .02 * up(-a), .46 + .15 * a), hL=(.09, -.19 + .02 * up(-a), .46 + .15 * a), hsL='c', hsR='c', oL=((-.1, -1, .4), (0, .3, 1)), oR=((.1, -1, .4), (0, .3, 1)), gL=.12, gR=.12, kL=(.03, -.02, 0), kR=(.03, .02, 0), kLr=(0, 0, 12), kRr=(0, 0, 12), face=dict(mouth_open=up(a)))
+@clip('kick', 'เตะตะกร้อ', 'Takraw inside kick', 1.1)
+def kick(t): a = key(t, [(0, 0.), (.30, -.2), (.50, 1.), (.72, .05)]); u = up(a); return dict(hip=(.030, 0, -.018), hipr=(-6 * u, 7 * u, 8 * u), spine=(4 * u, 2 * u, 0), chest=(4, 0, 0), head=(12 * u, 0, -10 * u), kL=(.0, 0, 0), kLr=(0, 0, 22), kR=(-.115 * u + .01, -.120 * u + .03 * up(-a), .175 * u), kRr=(-8 * u, 55 * u, 30 * u), nR=(1.2 * u + .12, -1, .1), hL=(.215, .0, .56 + .05 * u), hR=(-.205, .02, .53 + .07 * u), eL=(.4, .6, -.8), eR=(-.4, .6, -.8), gL=.1, gR=.1, face=dict(mouth_o=u))
+@clip('hop', 'กระโดดขาเดียว', 'One-leg hop', .7, move=.6)
+def hop(t): h = up(S(t)) * .085; c = up(-S(t)) * .038; return dict(hip=(-.030, 0, h - c), hipr=(6, -4, 0), spine=(3, -2, 0), head=(4, 4, 0), kR=(-.012, -.005, h), kRr=(26 * up(S(t)), 0, 4), kL=(-.005, .110, .135 + h), kLr=(48, 0, 0), nL=(.1, -1, -.1), hL=(.205, -.02, .56 + .02 * S(t, 1, -.12)), hR=(-.205, -.02, .56 + .02 * S(t, 1, -.12)), eL=(.3, .6, -.8), eR=(-.3, .6, -.8), hsL='c', hsR='c', gL=.05, gR=.05, face=dict(mouth_open=.6))
+@clip('jump', 'กระโดดเชือก', 'Rope jump', .9)
+def jump(t): h = up(S(t)) * .15; c = up(-S(t)) * .055; k = .55 * h; return dict(hip=(0, 0, h - c), spine=(4, 0, 0), head=(0, 0, 0), kL=(0, .02, h + k), kR=(0, .02, h + k), kLr=(26 * up(S(t)), 0, 4), kRr=(26 * up(S(t)), 0, 4), hL=(.185, -.06, .50 + .05 * S(t, 1, -.1)), hR=(-.185, -.06, .50 + .05 * S(t, 1, -.1)), hsL='c', hsR='c', eL=(.8, .6, -.3), eR=(-.8, .6, -.3), gL=.4, gR=.4, hair=(-14 * S(t, 1, .1), 0, 0), face=dict(happy=.9, mouth_open=1.))
+@clip('sack_hop', 'กระโดดกระสอบ', 'Sack hop', .7, move=.7)
+def sack_hop(t): h = up(S(t)) * .11; c = up(-S(t)) * .05; return dict(hip=(0, 0, h - c), hipr=(8, 0, 0), spine=(6, 0, 0), head=(-6, 0, 0), kL=(-.022, .01, h + .3 * h), kR=(-.022, .01, h + .3 * h), kLr=(16 * up(S(t)), 0, 0), kRr=(16 * up(S(t)), 0, 0), hL=(.128, -.060, .445 + h - c), hR=(-.128, -.060, .445 + h - c), oL=((-.5, -1, 0), (-.5, .5, -1)), oR=((.5, -1, 0), (.5, .5, -1)), gL=.95, gR=.95, face=dict(grit=.0, mouth_open=1., happy=.6))
+@clip('rope_turn', 'แกว่งเชือก', 'Turn the long rope', .9)
+def rope_turn(t): return dict(hip=(0, .012, -.012 + .006 * S(t)), hipr=(0, 0, -18), spine=(-2, 0, -8), head=(0, 0, 18), kL=(.02, -.07, 0), kR=(.03, .04, 0), kLr=(0, 0, 5), kRr=(0, 0, 25), hR=(-.105 + .062 * S(t), -.205, .505 + .070 * C(t)), hL=(.165, -.01, .43), hsL='c', eR=(-1, .1, -.6), oR=((.1, -1, .05), (1, 0, 0)), gR=1, gL=.4, face=dict(happy=.5, mouth_open=.6))
+@clip('kite', 'ชักว่าว', 'Fly a kite', 2.4)
+def kite(t): p = S(t); return dict(hip=(0, .030 + .010 * p, -.014), hipr=(-10, 0, 0), spine=(-7, 0, 4 * p), chest=(-5, 0, 0), head=(-26, 0, 4 * S(t, 1, .15)), kL=(.02, -.075, 0), kR=(.03, .060, 0), kLr=(0, 0, 8), kRr=(6, 0, 22), hL=(.045, -.195 + .02 * p, .625 + .015 * p), hR=(-.040, -.145 - .02 * p, .520), eL=(1, .1, -.7), eR=(-1, .3, -.6), oL=((-.5, -1, .4), (-.3, .3, -1)), oR=((.6, -1, .2), (.3, .3, 1)), gL=.95, gR=.9, face=dict(mouth_open=.8))
+def arms_up_arch(t=0.): return dict(hip=(0, -.012, .012), spine=(4, 0, 0), chest=(-4, 0, 0), head=(-6, 0, 0), clavL=(0, 20, 6), clavR=(0, 20, 6), hL=(.085, -.150, .790), hR=(-.085, -.150, .790), eL=(1, .3, .2), eR=(-1, .3, .2), oL=((0, -.7, .8), (-.2, -1, -.6)), oR=((0, -.7, .8), (.2, -1, -.6)), gL=.15, gR=.15, kL=(.015, 0, 0), kR=(.015, 0, 0), kLr=(6, 0, 10), kRr=(6, 0, 10))
+@clip('arch', 'ทำซุ้ม', 'Bridge arch', 1.6)
+def arch(t): d = arms_up_arch(); b = S(t); d.update(hip=(.010 * b, -.012, .010), spine=(4, 3 * b, 0), head=(-4, 5 * b, 0), face=dict(happy=.9, mouth_open=.5 + .5 * abs(b))); return d
+@clip('chain', 'เกาะเอวเดินตามกัน', 'Hold waist and follow', .9, move=.35)
+def chain(t): d = gait(t, .070, .045, .007, 6, 0, 0, -.004, dict(happy=.7, mouth_open=.7)); d.update(hL=(.085, -.205, .490), hR=(-.085, -.205, .490), hsL='w', hsR='w', oL=((-.2, -1, 0), (-1, .1, 0)), oR=((.2, -1, 0), (1, .1, 0)), gL=.3, gR=.3); return d
+@clip('hands_ring', 'จับมือเป็นวง', 'Hold hands in a ring', 1.1, move=.3)
+def hands_ring(t): d = gait(t, .055, .04, .008, 2, 0, 0, -.003, dict(happy=.8, mouth_open=.6)); d.update(hL=(.230, -.035, .475 + .02 * S(t, 2)), hR=(-.230, -.035, .475 + .02 * S(t, 2)), hsL='w', hsR='w', eL=(.2, .5, -1), eR=(-.2, .5, -1), gL=.55, gR=.55); return d
+@clip('sneak', 'ย่องแอบ', 'Sneak', 1.4, move=.2)
+def sneak(t): d = gait(t, .070, .075, .006, 26, 0, 0, -.060, dict(squint=.5)); d.update(hL=(.095, -.175 + .02 * S(t), .560), hR=(-.095, -.175 - .02 * S(t), .560), hsL='c', hsR='c', oL=((0, -.4, -1), (0, -1, .3)), oR=((0, -.4, -1), (0, -1, .3)), eL=(1, .5, .1), eR=(-1, .5, .1), gL=.3, gR=.3, head=(-20, 0, 6 * S(t))); return d
+@clip('cover_eyes', 'ปิดตานับ', 'Cover eyes and count', 2.)
+def cover_eyes(t): b = S(t); return dict(hip=(0, 0, -.006), spine=(6 + b, 0, 0), head=(8 + 2 * b, 3 * b, 0), hL=(.052, -.180, .735), hR=(-.052, -.180, .735), hsL='h', hsR='h', eL=(1, -.1, -.5), eR=(-1, -.1, -.5), oL=((-.35, .1, 1), (0, 1, 0)), oR=((.35, .1, 1), (0, 1, 0)), osL='c', osR='c', gL=.10, gR=.10, kL=(-.01, 0, 0), kR=(-.01, 0, 0), face=dict(blink=1.))
+@clip('blind_walk', 'คลำทาง', 'Blindfold groping walk', 1.6, move=.15)
+def blind_walk(t): d = gait(t, .050, .035, .005, 2, 0, 0, -.010, dict(blink=1., mouth_o=.7)); d.update(hL=(.095 + .03 * S(t), -.225, .575 + .02 * C(t)), hR=(-.095 + .03 * S(t), -.225, .575 - .02 * C(t)), hsL='c', hsR='c', oL=((0, -1, .5), (0, -.4, -1)), oR=((0, -1, .5), (0, -.4, -1)), gL=.02, gR=.02, head=(-6, 0, 8 * S(t))); return d
+@clip('swing_stick', 'เงื้อไม้ตี', 'Raise and swing a stick', 1.6)
+def swing_stick(t): a = key(t, [(0, 0.), (.40, 1.), (.55, 1.), (.66, -.6), (.80, -.5)]); u = up(a); f = up(-a); return dict(hip=(0, .02 * u - .04 * f, -.015 - .02 * f), hipr=(-5 * u + 12 * f, 0, 0), spine=(-6 * u + 14 * f, 0, 0), chest=(-4 * u + 8 * f, 0, 0), head=(4 * u - 12 * f, 0, 0), clavL=(0, 10 * u, 0), clavR=(0, 10 * u, 0), kL=(.02, -.08, 0), kR=(.02, .05, 0), kLr=(0, 0, 6), kRr=(8 * f, 0, 18), hL=lerp(lerp((.020, -.19, .52), (.030, -.115, .800), u), (.015, -.215, .400), f), hR=lerp(lerp((-.035, -.16, .47), (-.040, -.085, .765), u), (-.030, -.190, .370), f), hsL='c', hsR='c', eL=(1, .1, .1), eR=(-1, .1, .1), oL=((-1, -.5, .2), (0, .5, -1)), oR=((1, -.5, .2), (0, .5, -1)), gL=1, gR=1, face=dict(grit=.7))
+@clip('box_guard', 'ตั้งการ์ดมวย', 'Boxing guard and jab', 1.2)
+def box_guard(t): j = key(t, [(0, 0.), (.30, 0.), (.42, 1.), (.55, 0.)])[()]; b = S(t, 2); return dict(hip=(0, 0, -.030 + .006 * b), hipr=(6, 0, -24 + 10 * j), spine=(6, 0, -4 + 6 * j), head=(2, 0, 24 - 14 * j), kL=(.015, -.090, 0), kR=(.030, .070, 0), kLr=(0, 0, 0), kRr=(10, 0, 30), hL=lerp((.075, -.165, .640), (.030, -.300, .640), j), hR=(-.060, -.120, .630), eL=(.9, .1, -.7), eR=(-.9, .1, -.7), hsL='c', hsR='c', oL=((-.2, -1, .45), (-1, 0, -.4)), oR=((.3, -1, .5), (1, 0, -.4)), gL=1, gR=1, face=dict(squint=.7, grit=.5 * j))
+@clip('row', 'พายเรือ', 'Paddle a boat', 1.3)
+def row(t): a = S(t); c = C(t); d = SIT(t); d.update(hip=(0, .03, -.285), hipr=(8 + 8 * c, 0, -6), spine=(6 + 7 * c, 0, -4), chest=(2 + 3 * c, 0, -6 * c), head=(-10 - 10 * c, 0, 6), hL=(.015, -.150 - .05 * c, .560 + .03 * a), hR=(-.120, -.165 - .05 * c, .345 + .035 * a), eL=(1, .1, .1), eR=(-1, .3, -.3), oL=((-1, -.5, .2), (0, .3, -1)), oR=((.4, -1, -.2), (.9, .3, 0)), gL=.95, gR=.95, face=dict(grit=.6)); return d
+@clip('spin_cast', 'ขว้างลูกข่าง', 'Throw a top', 1.5)
+def spin_cast(t): a = key(t, [(0, 0.), (.35, 1.), (.50, -1.), (.70, -.6)]); u, f = up(a), up(-a); return dict(hip=(0, .02 * u - .05 * f, -.03 - .055 * f), hipr=(-4 * u + 18 * f, 0, -20 * u + 12 * f), spine=(12 * f, 0, -8 * u + 6 * f), chest=(8 * f, 0, -12 * u + 8 * f), head=(-10 * f + 2, 0, 26 * u - 12 * f), kL=(.03, -.105, 0), kR=(.03, .075, 0), kLr=(0, 0, 8), kRr=(24 * f, 0, 26), hR=lerp(lerp((-.15, -.10, .46), (-.205, .035, .690), u), (-.045, -.225, .345), f), hL=lerp((.13, -.12, .50), (.19, .02, .50), f), hsL='c', hsR='c', eR=(-1, .4, .0), gR=.8 - .7 * f, gL=.2, face=dict(squint=.4, mouth_open=f))
+@clip('point', 'ชี้', 'Point and count', 1.4)
+def point(t): a = S(t, 2); return dict(hip=(0, 0, -.004), spine=(5, 0, -5), chest=(3, 0, 6), head=(2, 0, 5 * S(t)), hR=(-.070 + .05 * S(t), -.235, .520 + .020 * a), hL=(.110, -.025, .455), eL=(1, .5, 0), oL=((-1, -.2, -.3), (-.2, .3, -1)), oR=((0, -1, -.1), (1, 0, -.5)), gR=.55, gL=.4, kL=(.012, 0, 0), kR=(.012, 0, 0), kLr=(0, 0, 12), kRr=(0, 0, 12), face=dict(mouth_open=.5 + .4 * a))
+@clip('lie_shout', 'นอนคว่ำดู', 'Lie on tummy and watch', 2.)
+def lie(t): b = S(t); return dict(hip=(0, .20, -.335), hipr=(80, 0, 0), spine=(-14, 0, 0), chest=(-16, 0, 0), neck=(-14, 0, 0), head=(-26, 4 * b, 0), kL=(0, .52, .030 + .10 * up(b)), kR=(0, .52, .030 + .10 * up(-b)), kLr=(110, 0, 0), kRr=(110, 0, 0), nL=(.1, -.4, -1), nR=(.1, -.4, -1), hL=(.075, -.185, .105), hR=(-.075, -.185, .105), eL=(1, -.4, -.8), eR=(-1, -.4, -.8), oL=((-.3, -.5, 1), (0, 1, .6)), oR=((.3, -.5, 1), (0, 1, .6)), gL=.4, gR=.4, face=dict(happy=.7))
+@clip('ride_back', 'ขี่คอ/ขี่หลัง', 'Piggyback rider', 1.2)
+def ride_back(t): b = .5 * S(t, 2); return dict(hip=(0, 0, .010 * b), hipr=(14, 0, 0), spine=(4, 0, 0), chest=(4, 0, 0), head=(-10, 0, 4 * S(t)), kL=(.075, -.205, .150), kR=(.075, -.205, .150), kLr=(16, 0, 14), kRr=(16, 0, 14), nL=(1.1, -.6, .3), nR=(1.1, -.6, .3), hL=(.070, -.215, .520), hR=(-.070, -.215, .520), oL=((-.3, -1, -.2), (0, 0, -1)), oR=((.3, -1, -.2), (0, 0, -1)), gL=.25, gR=.25, face=dict(happy=1, mouth_open=.8))
+@clip('carry_back', 'ให้ขี่หลัง', 'Piggyback carrier', .9, move=.35)
+def carry_back(t): d = gait(t, .065, .04, .007, 0, 0, 0, -.022, dict(grit=.6)); d.update(hipr=(18, 0, 0), spine=(10, 0, 0), chest=(6, 0, 0), head=(-26, 0, 0), hL=(.150, .035, .400), hR=(-.150, .035, .400), hsL='w', hsR='w', eL=(1, .4, -.1), eR=(-1, .4, -.1), oL=((-.5, .8, .3), (-.2, .2, 1)), oR=((.5, .8, .3), (.2, .2, 1)), gL=.35, gR=.35); return d
+@clip('ram_wong', 'รำวง', 'Ram wong dance', 2.4)
+def ram_wong(t): a = S(t); u = .5 + .5 * a; return dict(hip=(.018 * a, 0, -.022 + .010 * C(t, 2)), hipr=(0, 3 * a, 5 * a), spine=(0, -4 * a, 0), chest=(0, -3 * a, 0), head=(0, 8 * a, -6 * a), kL=(.01, -.05 * u, .025 * up(C(t))), kR=(.01, -.05 * (1 - u), .025 * up(-C(t))), kLr=(0, 0, 16), kRr=(0, 0, 16), hL=lerp((.185, -.090, .485), (.185, -.110, .740), u), hR=lerp((-.185, -.110, .740), (-.185, -.090, .485), u), hsL='c', hsR='c', eL=(1, .3, -.4), eR=(-1, .3, -.4), oL=((.35, -.3, 1), (.6, -1, 0)), oR=((-.35, -.3, 1), (-.6, -1, 0)), gL=.0, gR=.0, face=dict(happy=.8))
+@clip('ram_walk', 'รำวง (เดินรำ)', 'Ram wong, dancing forward', 2.4, move=.4)
+def ram_walk(t):                                                            # two steps per arm phrase; .64 m of ground per cycle
+    d = ram_wong(t); g = gait(t * 2, .080, .040, .006, 2, 0, 0, -.018); d.update({k: g[k] for k in ('kL', 'kR', 'kLr', 'kRr')}); d['hip'] = (d['hip'][0], 0, g['hip'][2]); return d
+@clip('drum', 'ตีกลอง', 'Beat the drum', .7)
+def drum(t): a, b = S(t), S(t, 1, .5); return dict(hip=(.008 * a, 0, -.010 + .006 * C(t, 2)), spine=(4, 3 * a, 0), head=(2, 8 * a, 0), hL=(.060, -.205, .470 + .045 * a), hR=(-.060, -.205, .470 + .045 * b), oL=((-.2, -1, -.1), (0, 0, -1)), oR=((.2, -1, -.1), (0, 0, -1)), eL=(1, .4, .1), eR=(-1, .4, .1), gL=.1, gR=.1, kL=(.02, 0, 0), kR=(.02, 0, 0), kLr=(0, 0, 14), kRr=(0, 0, 14), face=dict(happy=1, mouth_open=.7))
+@clip('climb', 'ปีนเสา', 'Climb a pole', 1.4)
+def climb(t): a = S(t); return dict(hip=(0, .02, .02 * a), hipr=(-6, 0, 0), spine=(4, 0, 0), chest=(4, 0, 0), head=(-22, 0, 0), kL=(-.020, -.110, .165 - .03 * a), kR=(-.020, -.110, .115 + .03 * a), kLr=(-10, 45, 40), kRr=(-10, 45, 40), nL=(1.2, -.6, .2), nR=(1.2, -.6, .2), hL=(.012, -.175, .745 + .04 * a), hR=(-.012, -.175, .660 - .04 * a), eL=(1, .2, -.4), eR=(-1, .2, -.4), oL=((-1, -.6, .3), (-.3, -1, 0)), oR=((1, -.6, .3), (.3, -1, 0)), gL=.6, gR=.6, face=dict(grit=1., squint=.4))
+@clip('slip', 'ตกน้ำ/หงายหลัง', 'Tumble backwards', 1.6)
+def slip(t): a = S(t); return dict(hip=(0, .06, -.030), hipr=(-34 + 4 * a, 6, 0), spine=(-6, 0, 0), chest=(-4, 0, 0), head=(16, 0, 0), kL=(.04, -.175, .10 + .03 * a), kR=(.04, -.130, .04 - .03 * a), kLr=(-24, 0, 10), kRr=(-20, 0, 10), hL=(.21, .00, .68 + .03 * a), hR=(-.21, .02, .62 - .03 * a), hsL='c', hsR='c', eL=(.5, .8, -.2), eR=(-.5, .8, -.2), oL=((.6, -.2, 1), (0, -1, 0)), oR=((-.6, -.2, 1), (0, -1, 0)), gL=0, gR=0, face=dict(wide=1., mouth_o=1.))
+@clip('swing_ride', 'โล้ชิงช้า', 'Ride a swing', 2.2)
+def swing_ride(t): a = S(t); return dict(hip=(0, 0, 0), hipr=(-8 + 14 * -a, 0, 0), spine=(4 * a, 0, 0), head=(6 * a, 0, 0), kL=(0, -.185 - .02 * a, .235 + .045 * a), kR=(0, -.185 - .02 * a, .235 + .045 * a), kLr=(-22 * a - 5, 0, 0), kRr=(-22 * a - 5, 0, 0), hL=(.172, -.030, .620), hR=(-.172, -.030, .620), eL=(.8, .8, -.4), eR=(-.8, .8, -.4), oL=((-.3, -1, .1), (-1, .2, 0)), oR=((.3, -1, .1), (1, .2, 0)), gL=.95, gR=.95, face=dict(happy=1, mouth_open=1))
+@clip('wai', 'ไหว้', 'Wai greeting', 2.6)
+def wai(t): a = key(t, [(0, .15), (.35, 1.), (.6, 1.), (.9, .15)])[()]; return dict(hipr=(6 * a, 0, 0), spine=(8 * a, 0, 0), head=(12 * a, 0, 0), hL=(.011, -.165, .600), hR=(-.011, -.165, .600), hsL='c', hsR='c', eL=(1, .1, -.7), eR=(-1, .1, -.7), oL=((-.05, -.35, 1), (-1, 0, 0)), oR=((.05, -.35, 1), (1, 0, 0)), gL=0, gR=0, tL=0, tR=0, face=dict(happy=a))
+@clip('hide', 'หมอบซ่อน', 'Crouch and hide', 2.2)
+def hide(t): d = squat(t); d.update(hip=(0, .05, -.235), spine=(20, 0, 0), chest=(14, 0, 0), head=(-10, 0, 14 * S(t)), hL=(.050, -.170, .335), hR=(-.030, -.185, .610), oR=((0, -.1, 1), (1, .5, 0)), hsR='c', gR=.55, face=dict(wide=.3, mouth_o=.0)); return d
+@clip('sit_edge', 'นั่งห้อยขา', 'Sit on an edge', 2.4)
+def sit_edge(t): a = S(t); return dict(hip=(0, 0, 0), hipr=(3, 0, 0), spine=(3 + a, 0, 0), head=(4, 4 * a, 0), kL=(.01, -.165 - .035 * a, .135 + .02 * a), kR=(.01, -.165 + .035 * a, .135 - .02 * a), kLr=(12 - 10 * a, 0, 4), kRr=(12 + 10 * a, 0, 4), hL=(.150, -.02, .400), hR=(-.150, -.02, .400), oL=((.2, -1, -.2), (0, 0, -1)), oR=((-.2, -1, -.2), (0, 0, -1)), gL=.15, gR=.15, face=dict(happy=.6, blink=blink(t)))

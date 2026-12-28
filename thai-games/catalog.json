@@ -1,0 +1,6238 @@
+{
+ "games": [
+  {
+   "id": "kala",
+   "th": "เดินกะลา",
+   "en": "Coconut-shell walk",
+   "how": "Stand on two half shells, hold the cords tight and race without stepping off.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 13.0,
+   "kids": [
+    "Juk",
+    "Pia",
+    "Thong"
+   ],
+   "props": [
+    "kala_pair",
+    "kala_worn"
+   ]
+  },
+  {
+   "id": "banana_horse",
+   "th": "ขี่ม้าก้านกล้วย",
+   "en": "Banana-stalk horse race",
+   "how": "Straddle a horse cut from a banana leaf stalk and gallop, neighing loudly.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 5.2,
+   "kids": [
+    "Klae",
+    "Mali",
+    "Ko",
+    "Juk"
+   ],
+   "props": [
+    "banana_horse"
+   ]
+  },
+  {
+   "id": "thok_thek",
+   "th": "เดินโถกเถก / โก๋งเก๋ง",
+   "en": "Bamboo stilts",
+   "how": "Climb on the pegs of two bamboo poles and stride across the yard.",
+   "cat": "race",
+   "region": "เหนือ อีสาน กลาง",
+   "sec": 11.0,
+   "kids": [
+    "Thong",
+    "Suda",
+    "Ko"
+   ],
+   "props": [
+    "rice_mortar",
+    "small_tree",
+    "stilt"
+   ]
+  },
+  {
+   "id": "hoop",
+   "th": "ตีลูกล้อ / กลิ้งวงล้อ",
+   "en": "Hoop rolling",
+   "how": "Run beside a hoop and keep it rolling with a short stick.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 5.4,
+   "kids": [
+    "Ko",
+    "Suda",
+    "Klae"
+   ],
+   "props": [
+    "hoop_wheel",
+    "sack",
+    "stick"
+   ]
+  },
+  {
+   "id": "sack_race",
+   "th": "วิ่งกระสอบ",
+   "en": "Sack race",
+   "how": "A sports-day favourite: stand inside a rice sack, hold the mouth and hop to the line.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Juk",
+    "Suda",
+    "Thong",
+    "Pia"
+   ],
+   "props": [
+    "relay_post",
+    "sack_worn"
+   ]
+  },
+  {
+   "id": "land_boat",
+   "th": "แข่งเรือบก",
+   "en": "Land-boat skis",
+   "how": "A crew strapped to one pair of planks stamps in rhythm to move.",
+   "cat": "race",
+   "region": "กลาง อีสาน",
+   "sec": 4.0,
+   "kids": [
+    "Juk",
+    "Mali",
+    "Ko",
+    "Thong",
+    "Pia",
+    "Klae"
+   ],
+   "props": [
+    "fish_trap",
+    "rice_mortar",
+    "ski"
+   ]
+  },
+  {
+   "id": "areca_sled",
+   "th": "ลากกาบหมาก",
+   "en": "Areca-sheath sled",
+   "how": "One child sits on a fallen palm sheath while a friend drags it along.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 6.4,
+   "kids": [
+    "Mali",
+    "Thong",
+    "Klae",
+    "Juk"
+   ],
+   "props": [
+    "areca_sled",
+    "dust_puff"
+   ]
+  },
+  {
+   "id": "three_legs",
+   "th": "วิ่งสามขา",
+   "en": "Three-legged race",
+   "how": "A sports-day favourite: pairs tie their inner legs together and run as one.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 5.2,
+   "kids": [
+    "Pia",
+    "Suda",
+    "Ko",
+    "Thong",
+    "Mali",
+    "Kaew"
+   ],
+   "props": [
+    "leg_tie",
+    "relay_post",
+    "sack"
+   ]
+  },
+  {
+   "id": "look_khang",
+   "th": "ลูกข่าง",
+   "en": "Wooden tops",
+   "how": "Wind the cord, throw the top into the circle and keep it spinning longest.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 4.5,
+   "kids": [
+    "Juk",
+    "Klae",
+    "Pia"
+   ],
+   "props": [
+    "ring_s",
+    "top_one"
+   ]
+  },
+  {
+   "id": "look_khang_wo",
+   "th": "ลูกข่างโว้",
+   "en": "Humming tops",
+   "how": "Wind the cord, snap it away and the slotted bamboo top sings \"woooo\".",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Ko",
+    "Mali"
+   ],
+   "props": [
+    "hum_top",
+    "note_music",
+    "pull_grip",
+    "string"
+   ]
+  },
+  {
+   "id": "marbles",
+   "th": "ดีดลูกแก้ว",
+   "en": "Marbles",
+   "how": "Flick your marble from the line and knock the others out of the ring.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 4.2,
+   "kids": [
+    "Thong",
+    "Klae",
+    "Suda"
+   ],
+   "props": [
+    "marble_one",
+    "marbles",
+    "ring_s"
+   ]
+  },
+  {
+   "id": "saba",
+   "th": "เล่นสะบ้า",
+   "en": "Saba seeds",
+   "how": "Slide or flick a big saba seed to topple the standing row.",
+   "cat": "throw",
+   "region": "กลาง (มอญ) อีสาน",
+   "sec": 4.4,
+   "kids": [
+    "Mali",
+    "Kaew",
+    "Juk"
+   ],
+   "props": [
+    "line_2m",
+    "saba",
+    "saba_one"
+   ]
+  },
+  {
+   "id": "look_chuang",
+   "th": "ลูกช่วง / โยนลูกช่วง",
+   "en": "Luk chuang cloth ball",
+   "how": "Two rows toss a knotted cloth ball; whoever is hit must sing or dance.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 3.2,
+   "kids": [
+    "Mali",
+    "Pia",
+    "Kaew",
+    "Juk",
+    "Thong",
+    "Ko"
+   ],
+   "props": [
+    "cloth_ball"
+   ]
+  },
+  {
+   "id": "mon_son_pha",
+   "th": "มอญซ่อนผ้า",
+   "en": "Mon hides the cloth",
+   "how": "Sing in a circle while the Mon drops a twisted cloth behind somebody; if you find it, chase the Mon round the circle.",
+   "cat": "circle",
+   "region": "ทั่วไทย",
+   "sec": 11.4,
+   "kids": [
+    "Pia",
+    "Juk",
+    "Mali",
+    "Klae",
+    "Suda",
+    "Kaew",
+    "Thong"
+   ],
+   "props": [
+    "note_music",
+    "twisted_cloth"
+   ]
+  },
+  {
+   "id": "mai_hueng",
+   "th": "ไม้หึ่ง",
+   "en": "Mai hueng (tip-cat)",
+   "how": "Flip a short stick from a hole and strike it as far as you can.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Ko",
+    "Juk",
+    "Suda",
+    "Kaew"
+   ],
+   "props": [
+    "mud_bowl",
+    "stick",
+    "twig"
+   ]
+  },
+  {
+   "id": "ling_ching_ball",
+   "th": "ลิงชิงบอล",
+   "en": "Monkey in the middle",
+   "how": "A school-yard favourite: two throwers keep the ball away from the \"monkey\" between them.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 3.2,
+   "kids": [
+    "Pia",
+    "Thong",
+    "Juk"
+   ],
+   "props": [
+    "toy_ball"
+   ]
+  },
+  {
+   "id": "horse_ball",
+   "th": "ขี่ม้าโยนบอล",
+   "en": "Horseback ball toss",
+   "how": "Riders on friends' backs throw a ball around; a drop makes them the horses.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Thong",
+    "Mali",
+    "Ko",
+    "Klae",
+    "Juk",
+    "Pia"
+   ],
+   "props": [
+    "small_tree",
+    "toy_ball"
+   ]
+  },
+  {
+   "id": "takraw_wong",
+   "th": "ตะกร้อวง",
+   "en": "Circle takraw",
+   "how": "Keep the rattan ball in the air with feet, knees and head.",
+   "cat": "ball",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Juk",
+    "Thong",
+    "Ko",
+    "Klae"
+   ],
+   "props": [
+    "takraw"
+   ]
+  },
+  {
+   "id": "takraw_loop",
+   "th": "ตะกร้อลอดห่วง",
+   "en": "Hoop takraw",
+   "how": "Teams kick the ball up through three hanging rings for points.",
+   "cat": "ball",
+   "region": "ทั่วไทย",
+   "sec": 3.4,
+   "kids": [
+    "Thong",
+    "Ko",
+    "Pia"
+   ],
+   "props": [
+    "takraw",
+    "takraw_ring_high"
+   ]
+  },
+  {
+   "id": "sepak_takraw",
+   "th": "ตะกร้อข้ามตาข่าย",
+   "en": "Net takraw",
+   "how": "Two sides volley the rattan ball over a net without using hands.",
+   "cat": "ball",
+   "region": "ทั่วไทย",
+   "sec": 3.2,
+   "kids": [
+    "Klae",
+    "Juk",
+    "Ko",
+    "Suda"
+   ],
+   "props": [
+    "sack",
+    "takraw",
+    "takraw_net"
+   ]
+  },
+  {
+   "id": "slingshot",
+   "th": "หนังสติ๊ก",
+   "en": "Slingshot",
+   "how": "Shoot clay pellets at a row of targets on a stump.",
+   "cat": "throw",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Thong",
+    "Klae"
+   ],
+   "props": [
+    "pebble_one",
+    "slingshot_held",
+    "smash_pot_small",
+    "tree_stump"
+   ]
+  },
+  {
+   "id": "mak_kep",
+   "th": "หมากเก็บ",
+   "en": "Mak kep (jackstones)",
+   "how": "Toss one stone, sweep up the others and catch it before it lands.",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Mali",
+    "Pia",
+    "Suda"
+   ],
+   "props": [
+    "fish_trap",
+    "pebble_one"
+   ]
+  },
+  {
+   "id": "mak_kep_mai",
+   "th": "หมากเก็บไม้ / หมากตะเกียบ",
+   "en": "Pick-up sticks with a lime",
+   "how": "Ten sticks and one lime: throw the lime up, grab the right number of sticks, catch it again.",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Kaew",
+    "Aisha"
+   ],
+   "props": [
+    "lime_one",
+    "pick_sticks"
+   ]
+  },
+  {
+   "id": "i_tak",
+   "th": "อีตัก",
+   "en": "I tak (scoop the seeds)",
+   "how": "Scoop tamarind seeds with a folded leaf without moving the rest.",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Suda",
+    "Klae",
+    "Pia"
+   ],
+   "props": [
+    "itak"
+   ]
+  },
+  {
+   "id": "kam_thai",
+   "th": "กำทาย",
+   "en": "Guess the fist",
+   "how": "How many seeds are hidden in the closed fist?",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Juk",
+    "Mali",
+    "Aisha"
+   ],
+   "props": [
+    "seed_one"
+   ]
+  },
+  {
+   "id": "pao_kop",
+   "th": "เป่ากบ",
+   "en": "Pao kop (blow the bands)",
+   "how": "Blow a rubber band until it lands on your rival's band.",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Thong",
+    "Ko"
+   ],
+   "props": [
+    "band_one",
+    "fish_trap",
+    "rubber_bands"
+   ]
+  },
+  {
+   "id": "band_jump",
+   "th": "กระโดดหนังยาง",
+   "en": "Rubber-band jump",
+   "how": "Clear a band rope held at ankle, waist, shoulder, then overhead.",
+   "cat": "jump",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Mali",
+    "Kaew",
+    "Pia"
+   ],
+   "props": [
+    "band_line"
+   ]
+  },
+  {
+   "id": "rope_jump",
+   "th": "กระโดดเชือก",
+   "en": "Long-rope skipping",
+   "how": "Two friends turn the rope while others jump in, singing.",
+   "cat": "jump",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Thong",
+    "Suda",
+    "Juk",
+    "Pia",
+    "Ko"
+   ],
+   "props": [
+    "rice_mortar",
+    "rope_arc"
+   ]
+  },
+  {
+   "id": "chak_ka_yoe",
+   "th": "ชักเย่อ",
+   "en": "Tug of war",
+   "how": "Two teams pull until the centre cloth crosses the line.",
+   "cat": "team",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Juk",
+    "Thong",
+    "Pia",
+    "Klae",
+    "Ko",
+    "Mali",
+    "Suda"
+   ],
+   "props": [
+    "line_2m",
+    "tug_line"
+   ]
+  },
+  {
+   "id": "wing_priao",
+   "th": "วิ่งเปี้ยว",
+   "en": "Wing piao relay chase",
+   "how": "Two relay teams chase each other round two posts; tag the runner ahead with the cloth.",
+   "cat": "team",
+   "region": "ทั่วไทย",
+   "sec": 4.6,
+   "kids": [
+    "Juk",
+    "Suda",
+    "Klae",
+    "Mali",
+    "Thong",
+    "Pia"
+   ],
+   "props": [
+    "held_cloth_blue",
+    "held_cloth_red",
+    "relay_post",
+    "rice_mortar"
+   ]
+  },
+  {
+   "id": "tang_te",
+   "th": "ตั้งเต",
+   "en": "Hopscotch (tang te)",
+   "how": "Throw a tile, hop through the boxes on one foot and pick it up.",
+   "cat": "jump",
+   "region": "ทั่วไทย",
+   "sec": 10.4,
+   "kids": [
+    "Suda",
+    "Aisha",
+    "Ko"
+   ],
+   "props": [
+    "tangte_chalk",
+    "tile_marker"
+   ]
+  },
+  {
+   "id": "mak_ruk",
+   "th": "หมากรุกไทย",
+   "en": "Makruk (Thai chess)",
+   "how": "Thai chess with Khun, Met, Khon, Ma, Ruea and cowrie-shell pawns.",
+   "cat": "board",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Juk",
+    "Thong",
+    "Pia"
+   ],
+   "props": [
+    "makruk_set",
+    "toy_kitchen"
+   ]
+  },
+  {
+   "id": "mak_hot",
+   "th": "หมากฮอส",
+   "en": "Makhos (Thai checkers)",
+   "how": "Jump diagonally and capture on the green-and-cream board.",
+   "cat": "board",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Klae",
+    "Suda"
+   ],
+   "props": [
+    "makhos_set"
+   ]
+  },
+  {
+   "id": "mak_khum",
+   "th": "หมากขุม",
+   "en": "Mak khum (mancala)",
+   "how": "Sow seeds round a boat-shaped board with seven pits a side.",
+   "cat": "board",
+   "region": "ใต้",
+   "sec": 4.0,
+   "kids": [
+    "Aisha",
+    "Kaew",
+    "Ko"
+   ],
+   "props": [
+    "mak_khum"
+   ]
+  },
+  {
+   "id": "suea_kin_mu",
+   "th": "เสือกินหมู / เสือตกถัง",
+   "en": "Tigers and pigs",
+   "how": "A few tigers hunt a herd of pigs on a drawn board.",
+   "cat": "board",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Ko",
+    "Juk",
+    "Mali"
+   ],
+   "props": [
+    "tiger_pig_board"
+   ]
+  },
+  {
+   "id": "chung_nang",
+   "th": "จูงนางเข้าห้อง",
+   "en": "Lead the lady home",
+   "how": "Throw cowries to move round the spiral and be first to lead the lady to her room.",
+   "cat": "board",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Mali",
+    "Pia",
+    "Klae"
+   ],
+   "props": [
+    "chung_nang_sheet",
+    "cowries",
+    "fish_trap",
+    "toy_kitchen"
+   ]
+  },
+  {
+   "id": "muay_thai",
+   "th": "มวยไทย (เด็ก)",
+   "en": "Kids' Muay Thai",
+   "how": "Wai khru in the mongkhon, then take it off for friendly sparring in gloves.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Juk",
+    "Thong",
+    "Klae",
+    "Suda"
+   ],
+   "props": [
+    "glove_blue_L",
+    "glove_blue_R",
+    "glove_red_L",
+    "glove_red_R",
+    "prajiad_L",
+    "prajiad_R",
+    "ring_l"
+   ]
+  },
+  {
+   "id": "muay_tap_chak",
+   "th": "มวยตับจาก",
+   "en": "Nipa-leaf boxing",
+   "how": "Two blindfolded boxers listen for rustling dry leaves to find each other.",
+   "cat": "contest",
+   "region": "ใต้ กลาง",
+   "sec": 3.6,
+   "kids": [
+    "Ko",
+    "Klae"
+   ],
+   "props": [
+    "blindfold_worn",
+    "glove_blue_L",
+    "glove_blue_R",
+    "glove_red_L",
+    "glove_red_R",
+    "nipa_ring"
+   ]
+  },
+  {
+   "id": "muay_thale",
+   "th": "มวยทะเล",
+   "en": "Sea boxing",
+   "how": "Sit on a pole over the water and box until someone falls in.",
+   "cat": "contest",
+   "region": "ชายทะเล",
+   "sec": 3.4,
+   "kids": [
+    "Juk",
+    "Ko"
+   ],
+   "props": [
+    "foam_ring",
+    "glove_blue_L",
+    "glove_blue_R",
+    "glove_red_L",
+    "glove_red_R",
+    "prajiad_L",
+    "prajiad_R",
+    "sea_boxing"
+   ]
+  },
+  {
+   "id": "pin_sao",
+   "th": "ปีนเสาน้ำมัน",
+   "en": "Greasy pole",
+   "how": "Climb a slippery pole on each other's shoulders to reach the prizes.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Thong",
+    "Juk",
+    "Klae",
+    "Mali",
+    "Suda"
+   ],
+   "props": [
+    "fish_trap",
+    "greasy_pole"
+   ]
+  },
+  {
+   "id": "ti_mo",
+   "th": "ปิดตาตีหม้อ",
+   "en": "Blindfold pot smashing",
+   "how": "Blindfolded and spun around, swing a stick at the hanging clay pot.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Pia",
+    "Ko",
+    "Juk",
+    "Kaew"
+   ],
+   "props": [
+    "blindfold_worn",
+    "broken_pot",
+    "pot_hang",
+    "pot_line_bare",
+    "stick"
+   ]
+  },
+  {
+   "id": "krabi_krabong",
+   "th": "กระบี่กระบอง",
+   "en": "Krabi krabong",
+   "how": "Weapon fencing dance with krabi swords, shields and staffs, to pipe and twin drums.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Juk",
+    "Thong",
+    "Klae"
+   ],
+   "props": [
+    "klong_khaek",
+    "krabi_held",
+    "krabi_rack",
+    "mongkol_worn",
+    "shield_held",
+    "stick_long"
+   ]
+  },
+  {
+   "id": "rua_yao",
+   "th": "แข่งเรือยาว",
+   "en": "Long-boat racing",
+   "how": "Paddlers pull together to the caller's rhythm while the steersman holds the line.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Juk",
+    "Ko",
+    "Thong",
+    "Klae",
+    "Pia",
+    "Mali",
+    "Suda"
+   ],
+   "props": [
+    "boat_wake",
+    "foam_ring",
+    "long_boat",
+    "paddle_held"
+   ]
+  },
+  {
+   "id": "lao_krathop_mai",
+   "th": "ลาวกระทบไม้",
+   "en": "Bamboo-pole dance",
+   "how": "Step in and out of clapping bamboo poles in time with the music.",
+   "cat": "dance",
+   "region": "อีสาน",
+   "sec": 4.4,
+   "kids": [
+    "Thong",
+    "Klae",
+    "Kaew",
+    "Suda",
+    "Ko"
+   ],
+   "props": [
+    "hinge_pole",
+    "pole_rest"
+   ]
+  },
+  {
+   "id": "ram_wong",
+   "th": "รำวง / รำโทน",
+   "en": "Ram wong circle dance",
+   "how": "Couples circle slowly, wrists turning, to the thon drum and song.",
+   "cat": "dance",
+   "region": "ทั่วไทย",
+   "sec": 14.0,
+   "kids": [
+    "Klae",
+    "Kaew",
+    "Juk",
+    "Mali",
+    "Ko",
+    "Pia",
+    "Thong"
+   ],
+   "props": []
+  },
+  {
+   "id": "chon_kwang",
+   "th": "ชนกว่าง",
+   "en": "Beetle wrestling",
+   "how": "Rhinoceros beetles lock horns on a sugar-cane log, urged on by a spinning stick.",
+   "cat": "contest",
+   "region": "เหนือ",
+   "sec": 3.0,
+   "kids": [
+    "Ko",
+    "Thong",
+    "Kaew"
+   ],
+   "props": [
+    "fish_trap",
+    "kwang_beetle",
+    "small_chair"
+   ]
+  },
+  {
+   "id": "kat_pla",
+   "th": "กัดปลา",
+   "en": "Fighting-fish show",
+   "how": "Set two betta fish side by side behind glass and compare how they flare.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Klae",
+    "Juk",
+    "Suda"
+   ],
+   "props": [
+    "betta_jars",
+    "small_chair"
+   ]
+  },
+  {
+   "id": "kat_chingrit",
+   "th": "กัดจิ้งหรีด",
+   "en": "Cricket contest",
+   "how": "Two crickets chirp and spar in a little wooden box.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Thong",
+    "Ko",
+    "Aisha"
+   ],
+   "props": [
+    "cricket_arena",
+    "fish_trap"
+   ]
+  },
+  {
+   "id": "kai_chon_mamuang",
+   "th": "ไก่ชนเม็ดมะม่วง",
+   "en": "Mango-stone cockfight",
+   "how": "Carve cocks from mango stones, tug the strings and watch them peck.",
+   "cat": "toy",
+   "region": "กลาง",
+   "sec": 2.8,
+   "kids": [
+    "Aisha",
+    "Mali",
+    "Klae"
+   ],
+   "props": [
+    "mango_cocks",
+    "pull_grip",
+    "string"
+   ]
+  },
+  {
+   "id": "wao_chula_pakpao",
+   "th": "ว่าวจุฬา – ว่าวปักเป้า",
+   "en": "Chula versus pakpao kite fight",
+   "how": "The big star kite hunts the small diamond kite across the sky line.",
+   "cat": "kite",
+   "region": "กลาง",
+   "sec": 5.2,
+   "kids": [
+    "Thong",
+    "Pia",
+    "Klae",
+    "Kaew"
+   ],
+   "props": [
+    "kite_chula",
+    "kite_pakpao",
+    "kite_reel",
+    "line_2m",
+    "sack",
+    "small_tree",
+    "string"
+   ]
+  },
+  {
+   "id": "wao_thai",
+   "th": "ว่าวไทย: วงเดือน ว่าวงู ดุ๊ยดุ่ย",
+   "en": "Moon, snake and humming kites",
+   "how": "Regional kites: the southern moon kite, the snake kite and the humming dui-dui.",
+   "cat": "kite",
+   "region": "ใต้ อีสาน กลาง",
+   "sec": 5.2,
+   "kids": [
+    "Aisha",
+    "Ko",
+    "Mali"
+   ],
+   "props": [
+    "kite_dui_dui",
+    "kite_reel",
+    "kite_snake",
+    "kite_wao_bulan",
+    "sack",
+    "string"
+   ]
+  },
+  {
+   "id": "kanghan",
+   "th": "กังหันใบมะพร้าว",
+   "en": "Palm-leaf pinwheels",
+   "how": "Run into the wind and make the folded coconut-leaf blades whirl.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 4.4,
+   "kids": [
+    "Pia",
+    "Klae",
+    "Mali"
+   ],
+   "props": [
+    "pin_rotor",
+    "pin_stick",
+    "rice_mortar"
+   ]
+  },
+  {
+   "id": "kam_mun",
+   "th": "กำหมุนบิน / คอปเตอร์ไม้ไผ่",
+   "en": "Bamboo copter",
+   "how": "Pull the string and the split-bamboo rotor climbs into the air.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Klae",
+    "Juk",
+    "Aisha"
+   ],
+   "props": [
+    "copter_fly",
+    "copter_tube",
+    "pull_grip",
+    "rice_mortar",
+    "string"
+   ]
+  },
+  {
+   "id": "puen_kan_kluai",
+   "th": "ปืนก้านกล้วย",
+   "en": "Banana-stalk clapper gun",
+   "how": "Sweep a hand along the cut flaps of a banana stalk: rat-tat-tat!",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Ko",
+    "Klae"
+   ],
+   "props": [
+    "banana_gun",
+    "note_music",
+    "sack"
+   ]
+  },
+  {
+   "id": "puen_pho",
+   "th": "ปืนโพละ",
+   "en": "Bamboo pop gun",
+   "how": "Push a rod through a bamboo tube to pop out a wet paper or seed pellet.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Juk",
+    "Suda"
+   ],
+   "props": [
+    "pebble_one",
+    "pop_gun",
+    "smash_pot_small",
+    "tree_stump"
+   ]
+  },
+  {
+   "id": "sapok",
+   "th": "สะโป้ก (ปืนใหญ่ไม้ไผ่)",
+   "en": "Bamboo cannon",
+   "how": "A big bamboo tube that booms at festivals. Loud, so everyone covers their ears!",
+   "cat": "toy",
+   "region": "เหนือ อีสาน",
+   "sec": 3.6,
+   "kids": [
+    "Thong",
+    "Mali",
+    "Ko",
+    "Kaew"
+   ],
+   "props": [
+    "bamboo_cannon",
+    "smoke_puff"
+   ]
+  },
+  {
+   "id": "pla_taphian",
+   "th": "ปลาตะเพียนใบลาน",
+   "en": "Woven palm-leaf carp",
+   "how": "Fold palm leaf into carp and hang the mobile for luck and full rice barns.",
+   "cat": "toy",
+   "region": "กลาง",
+   "sec": 4.4,
+   "kids": [
+    "Kaew",
+    "Pia"
+   ],
+   "props": [
+    "fish_one",
+    "lantern_pole",
+    "swing_frame",
+    "woven_fish_mobile"
+   ]
+  },
+  {
+   "id": "ngu_kat_nio",
+   "th": "งูกินนิ้ว",
+   "en": "Finger-trap snake",
+   "how": "The harder you pull, the tighter the woven snake bites.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Klae",
+    "Suda"
+   ],
+   "props": [
+    "finger_snake"
+   ]
+  },
+  {
+   "id": "tukta_lom_luk",
+   "th": "ตุ๊กตาล้มลุก",
+   "en": "Tumbler dolls",
+   "how": "Push them over and they always roll back up.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Aisha",
+    "Ko"
+   ],
+   "props": [
+    "tumbler_0",
+    "tumbler_1",
+    "tumbler_2"
+   ]
+  },
+  {
+   "id": "mo_khao_mo_kaeng",
+   "th": "หม้อข้าวหม้อแกง",
+   "en": "Playing house (rice pot, curry pot)",
+   "how": "Cook leaves and sand in tiny clay pots and serve them to friends.",
+   "cat": "make",
+   "region": "ทั่วไทย",
+   "sec": 4.4,
+   "kids": [
+    "Mali",
+    "Aisha",
+    "Klae"
+   ],
+   "props": [
+    "toy_kitchen"
+   ]
+  },
+  {
+   "id": "khai_khong",
+   "th": "เล่นขายของ",
+   "en": "Playing shop",
+   "how": "A banana-leaf stall, pretend sweets and leaf money.",
+   "cat": "make",
+   "region": "ทั่วไทย",
+   "sec": 4.2,
+   "kids": [
+    "Suda",
+    "Ko",
+    "Mali"
+   ],
+   "props": [
+    "leaf_stall",
+    "watermelons"
+   ]
+  },
+  {
+   "id": "rot_krapong",
+   "th": "รถกระป๋อง",
+   "en": "Tin-can car",
+   "how": "A milk tin, bottle-cap wheels and a string make the best car in the village.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 5.2,
+   "kids": [
+    "Klae",
+    "Juk"
+   ],
+   "props": [
+    "string",
+    "tin_car_only"
+   ]
+  },
+  {
+   "id": "ruea_kap_kluai",
+   "th": "เรือกาบกล้วย",
+   "en": "Banana-sheath boats",
+   "how": "Float little boats made from banana-stem sheath, with leaf sails down the canal.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Pia",
+    "Ko",
+    "Aisha"
+   ],
+   "props": [
+    "banana_boat",
+    "foam_ring"
+   ]
+  },
+  {
+   "id": "wot",
+   "th": "เป่าโหวด",
+   "en": "Isaan wot pan pipe",
+   "how": "Turn the ring of bamboo pipes against the lip, or throw it to sing in flight.",
+   "cat": "toy",
+   "region": "อีสาน",
+   "sec": 3.6,
+   "kids": [
+    "Thong",
+    "Mali",
+    "Klae"
+   ],
+   "props": [
+    "note_music",
+    "rice_mortar",
+    "wot_up"
+   ]
+  },
+  {
+   "id": "klong_din",
+   "th": "กลองดิน / กลองหลุม",
+   "en": "Earth drum",
+   "how": "Dig a hole, stretch a sheath across it, and beat the taut string so the ground booms.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 2.8,
+   "kids": [
+    "Juk",
+    "Kaew",
+    "Ko"
+   ],
+   "props": [
+    "earth_drum",
+    "note_music",
+    "stick"
+   ]
+  },
+  {
+   "id": "ching_cha",
+   "th": "เล่นชิงช้า",
+   "en": "Rope swing",
+   "how": "Ride high on a plank swing while friends push and sing.",
+   "cat": "make",
+   "region": "ทั่วไทย",
+   "sec": 3.4,
+   "kids": [
+    "Mali",
+    "Juk",
+    "Pia",
+    "Kaew"
+   ],
+   "props": [
+    "swing_frame",
+    "swing_seat"
+   ]
+  },
+  {
+   "id": "mae_si",
+   "th": "แม่ศรี",
+   "en": "Mae Si trance dance",
+   "how": "Friends sing around a seated girl until the spirit of the dance arrives.",
+   "cat": "dance",
+   "region": "กลาง",
+   "sec": 5.2,
+   "kids": [
+    "Kaew",
+    "Pia",
+    "Mali",
+    "Suda",
+    "Thong",
+    "Ko",
+    "Klae"
+   ],
+   "props": [
+    "crown"
+   ]
+  },
+  {
+   "id": "phi_kradong",
+   "th": "ผีนางด้ง / ผีกระด้ง",
+   "en": "Winnowing-tray spirit",
+   "how": "The tray shakes in two pairs of hands and points to what is lost.",
+   "cat": "dance",
+   "region": "เหนือ อีสาน กลาง",
+   "sec": 3.8,
+   "kids": [
+    "Suda",
+    "Pia",
+    "Klae",
+    "Kaew"
+   ],
+   "props": [
+    "kradong"
+   ]
+  },
+  {
+   "id": "ri_ri_khao_san",
+   "th": "รีรีข้าวสาร",
+   "en": "Ri ri khao san (rice-bridge)",
+   "how": "File under the arch singing; the arms drop on whoever is last.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 11.0,
+   "kids": [
+    "Thong",
+    "Kaew",
+    "Juk",
+    "Pia",
+    "Klae",
+    "Mali",
+    "Ko",
+    "Aisha"
+   ],
+   "props": []
+  },
+  {
+   "id": "ngu_kin_hang",
+   "th": "งูกินหาง",
+   "en": "Snake eats its tail",
+   "how": "Mother snake guards her line of children from the father snake.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 8.0,
+   "kids": [
+    "Suda",
+    "Klae",
+    "Pia",
+    "Ko",
+    "Kaew",
+    "Mali",
+    "Juk"
+   ],
+   "props": []
+  },
+  {
+   "id": "suea_kham_huai",
+   "th": "เสือข้ามห้วย",
+   "en": "Tiger crosses the creek",
+   "how": "One child is the creek and strikes higher and higher poses; the tigers leap over without touching.",
+   "cat": "jump",
+   "region": "ทั่วไทย",
+   "sec": 17.6,
+   "kids": [
+    "Thong",
+    "Klae",
+    "Mali",
+    "Aisha",
+    "Suda"
+   ],
+   "props": [
+    "tiger_ears"
+   ]
+  },
+  {
+   "id": "kratai_kha_diao",
+   "th": "กระต่ายขาเดียว",
+   "en": "One-legged rabbit",
+   "how": "The \"rabbit\" hops on one leg to tag runners inside the ring.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 5.0,
+   "kids": [
+    "Suda",
+    "Juk",
+    "Pia",
+    "Ko"
+   ],
+   "props": [
+    "rabbit_ears",
+    "ring_l"
+   ]
+  },
+  {
+   "id": "ti_chap",
+   "th": "ตี่จับ",
+   "en": "Ti chap (tag on one breath)",
+   "how": "Cross the line humming \"tiiii\", tag someone and get home on one breath.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Klae",
+    "Pia",
+    "Thong",
+    "Mali",
+    "Juk",
+    "Suda"
+   ],
+   "props": [
+    "fish_trap",
+    "ti_court"
+   ]
+  },
+  {
+   "id": "toei",
+   "th": "เตย",
+   "en": "Toei (line guards)",
+   "how": "Runners weave through a grid while guards patrol every line.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 5.0,
+   "kids": [
+    "Thong",
+    "Kaew",
+    "Ko",
+    "Klae",
+    "Mali",
+    "Juk"
+   ],
+   "props": [
+    "rice_mortar",
+    "toey_court"
+   ]
+  },
+  {
+   "id": "ling_ching_lak",
+   "th": "ลิงชิงหลัก",
+   "en": "Monkeys swap posts",
+   "how": "Everyone changes posts at once; the monkey without one tries to steal it.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 8.0,
+   "kids": [
+    "Juk",
+    "Pia",
+    "Thong",
+    "Mali",
+    "Ko"
+   ],
+   "props": [
+    "post_one"
+   ]
+  },
+  {
+   "id": "cham_chi",
+   "th": "จ้ำจี้มะเขือเปราะ",
+   "en": "Cham chi counting rhyme",
+   "how": "Poke each hand round the circle to the rhyme; the last one is out.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Mali",
+    "Klae",
+    "Suda"
+   ],
+   "props": [
+    "fish_trap",
+    "small_chair"
+   ]
+  },
+  {
+   "id": "ka_fak_khai",
+   "th": "กาฟักไข่",
+   "en": "Crow guards the eggs",
+   "how": "Snatch the eggs from the ring without being tagged by the crow.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 5.2,
+   "kids": [
+    "Juk",
+    "Pia",
+    "Thong",
+    "Kaew",
+    "Klae",
+    "Mali"
+   ],
+   "props": [
+    "crow_wings",
+    "eggs_nest",
+    "ring_m"
+   ]
+  },
+  {
+   "id": "son_ha",
+   "th": "ซ่อนหา / โป้งแปะ",
+   "en": "Hide and seek",
+   "how": "Count at the home tree, then find friends behind jars, hay and bushes.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 5.2,
+   "kids": [
+    "Suda",
+    "Klae",
+    "Mali",
+    "Ko"
+   ],
+   "props": [
+    "small_tree"
+   ]
+  },
+  {
+   "id": "phong_phang",
+   "th": "โพงพาง",
+   "en": "Phong phang (blind fish trap)",
+   "how": "A blindfolded catcher in a ring of hands must name the fish it nets.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 9.0,
+   "kids": [
+    "Juk",
+    "Pia",
+    "Klae",
+    "Mali",
+    "Thong",
+    "Aisha",
+    "Ko",
+    "Suda"
+   ],
+   "props": [
+    "blindfold_worn"
+   ]
+  },
+  {
+   "id": "ai_khe",
+   "th": "อ้ายเข้อ้ายโขง",
+   "en": "Crocodile, crocodile!",
+   "how": "Tease the crocodile from the bank and leap ashore before it bites.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Juk",
+    "Pia",
+    "Klae",
+    "Suda",
+    "Ko"
+   ],
+   "props": [
+    "croc_hat",
+    "foam_ring"
+   ]
+  },
+  {
+   "id": "khai_taengmo",
+   "th": "ขายแตงโม",
+   "en": "Selling watermelons",
+   "how": "The buyer taps every \"melon\" on the head to find a ripe one.",
+   "cat": "make",
+   "region": "ทั่วไทย",
+   "sec": 5.0,
+   "kids": [
+    "Klae",
+    "Mali",
+    "Ko",
+    "Aisha",
+    "Suda",
+    "Juk"
+   ],
+   "props": [
+    "watermelons"
+   ]
+  },
+  {
+   "id": "khi_ma_song_mueang",
+   "th": "ขี่ม้าส่งเมือง",
+   "en": "Ride a horse to town",
+   "how": "Guess wrong and you become the horse that carries the winner to town.",
+   "cat": "race",
+   "region": "ทั่วไทย",
+   "sec": 8.0,
+   "kids": [
+    "Thong",
+    "Pia",
+    "Juk",
+    "Aisha",
+    "Ko",
+    "Mali"
+   ],
+   "props": [
+    "home_square",
+    "home_tree_sign"
+   ]
+  },
+  {
+   "id": "suea_kin_wua",
+   "th": "เสือกินวัว",
+   "en": "Tiger and cow",
+   "how": "A ring of friends opens for the cow and closes on the tiger.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 9.0,
+   "kids": [
+    "Klae",
+    "Pia",
+    "Thong",
+    "Mali",
+    "Suda",
+    "Kaew",
+    "Ko",
+    "Juk"
+   ],
+   "props": [
+    "cow_horns",
+    "rice_mortar",
+    "tiger_ears"
+   ]
+  },
+  {
+   "id": "krarok_ching_phrong",
+   "th": "กระรอกชิงโพรง",
+   "en": "Squirrels swap hollows",
+   "how": "Pairs form hollow trees; squirrels dash to a new hollow on the call.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 6.4,
+   "kids": [
+    "Thong",
+    "Suda",
+    "Klae",
+    "Kaew",
+    "Pia",
+    "Ko",
+    "Juk"
+   ],
+   "props": []
+  },
+  {
+   "id": "nam_khuen_nam_long",
+   "th": "น้ำขึ้นน้ำลง",
+   "en": "High tide, low tide",
+   "how": "The circle is the canal: jump in on \"low tide\", out on \"high tide\"; whoever is wrong is out.",
+   "cat": "jump",
+   "region": "ทั่วไทย",
+   "sec": 4.8,
+   "kids": [
+    "Klae",
+    "Mali",
+    "Ko",
+    "Pia",
+    "Thong",
+    "Kaew"
+   ],
+   "props": [
+    "ring_l"
+   ]
+  },
+  {
+   "id": "tae_hun",
+   "th": "แตะหุ่น / แปะแข็ง",
+   "en": "Freeze tag statues",
+   "how": "Freeze as a statue when tagged; the tagger pulls faces to make you laugh and move.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 9.0,
+   "kids": [
+    "Klae",
+    "Ko",
+    "Pia",
+    "Mali",
+    "Juk"
+   ],
+   "props": []
+  },
+  {
+   "id": "ti_kai",
+   "th": "ตีไก่ (หญ้าแพรก)",
+   "en": "Grass-stalk cockfight",
+   "how": "Strike each other's knotted grass heads in turn; the head that flies off has lost.",
+   "cat": "toy",
+   "region": "ทั่วไทย",
+   "sec": 2.6,
+   "kids": [
+    "Klae",
+    "Juk",
+    "Mali"
+   ],
+   "props": [
+    "grass_head",
+    "grass_patch"
+   ]
+  },
+  {
+   "id": "i_ka_hup_pik",
+   "th": "อีกาหุบปีก",
+   "en": "The crow folds its wings",
+   "how": "Touch the crow's open palm with one finger and pull away before the hand snaps shut.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 4.2,
+   "kids": [
+    "Thong",
+    "Mali",
+    "Ko",
+    "Aisha"
+   ],
+   "props": []
+  },
+  {
+   "id": "i_khit_i_khian",
+   "th": "อีขีดอีเขียน",
+   "en": "Flick the tamarind seeds",
+   "how": "Draw a line between two seeds, then flick one to hit the other; two to four can play.",
+   "cat": "ground",
+   "region": "ทั่วไทย",
+   "sec": 3.0,
+   "kids": [
+    "Pia",
+    "Klae",
+    "Juk"
+   ],
+   "props": [
+    "seed_one",
+    "small_tree"
+   ]
+  },
+  {
+   "id": "dom_dokmai",
+   "th": "ดมดอกไม้",
+   "en": "Sniff the flowers",
+   "how": "Blindfolded, hands behind your back, walk to the hanging garland and touch it with your nose.",
+   "cat": "contest",
+   "region": "ทั่วไทย",
+   "sec": 6.4,
+   "kids": [
+    "Kaew",
+    "Ko",
+    "Mali",
+    "Thong"
+   ],
+   "props": [
+    "blindfold_worn",
+    "flower_hang",
+    "pot_line_bare"
+   ]
+  },
+  {
+   "id": "kao_i_dontri",
+   "th": "เก้าอี้ดนตรี",
+   "en": "Musical chairs",
+   "how": "Dance round the chairs to the drum; when it stops, one chair is always missing.",
+   "cat": "circle",
+   "region": "ทั่วไทย",
+   "sec": 12.0,
+   "kids": [
+    "Mali",
+    "Juk",
+    "Pia",
+    "Thong",
+    "Suda",
+    "Klae",
+    "Ko"
+   ],
+   "props": [
+    "note_music",
+    "sack",
+    "small_chair"
+   ]
+  },
+  {
+   "id": "pao_ying_chup",
+   "th": "เป่ายิ้งฉุบ",
+   "en": "Pao ying chup (rock-paper-scissors)",
+   "how": "Chant \"pao ying chup!\" and show hammer, paper or scissors; used to pick sides for every other game.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 3.6,
+   "kids": [
+    "Klae",
+    "Mali",
+    "Ko",
+    "Aisha"
+   ],
+   "props": [
+    "sack"
+   ]
+  },
+  {
+   "id": "police_chap_khamoi",
+   "th": "โปลิศจับขโมย",
+   "en": "Cops and robbers",
+   "how": "The police side chases the robbers and marches everyone they catch into the chalk jail.",
+   "cat": "chase",
+   "region": "ทั่วไทย",
+   "sec": 5.4,
+   "kids": [
+    "Ko",
+    "Klae",
+    "Thong",
+    "Pia",
+    "Suda"
+   ],
+   "props": [
+    "home_square",
+    "police_cap"
+   ]
+  },
+  {
+   "id": "yok_yek",
+   "th": "โยกเยก",
+   "en": "Rocking song",
+   "how": "Sit sole to sole, hold hands and rock: \"yok-yek oei, nam thuam mek...\"",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 2.8,
+   "kids": [
+    "Juk",
+    "Klae",
+    "Pia"
+   ],
+   "props": []
+  },
+  {
+   "id": "maeng_mum",
+   "th": "แมงมุมขยุ้มหลังคา",
+   "en": "Spider on the roof",
+   "how": "Pinch the back of the next hand to build a spider, bob it up and down singing, then let it fly apart.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 4.0,
+   "kids": [
+    "Mali",
+    "Juk",
+    "Pia"
+   ],
+   "props": []
+  },
+  {
+   "id": "sak_sao",
+   "th": "ซักส้าว",
+   "en": "Sak sao swaying song",
+   "how": "Hold hands in pairs and swing them side to side to the \"sak sao oei\" rhyme, turning under the arms.",
+   "cat": "sing",
+   "region": "ทั่วไทย",
+   "sec": 3.2,
+   "kids": [
+    "Kaew",
+    "Thong",
+    "Mali",
+    "Klae"
+   ],
+   "props": [
+    "fish_trap"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "areca_palm",
+   "th": "ต้นหมาก",
+   "en": "Areca palms",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 13236,
+   "outline_tris": 13236,
+   "kb": 604,
+   "size": [
+    3.32,
+    2.16,
+    4.71
+   ]
+  },
+  {
+   "id": "areca_sled",
+   "th": "ลากกาบหมาก",
+   "en": "Areca-palm sheath sled",
+   "group": "props",
+   "kind": "props",
+   "tris": 5568,
+   "outline_tris": 5568,
+   "kb": 277,
+   "size": [
+    0.63,
+    1.6,
+    0.41
+   ]
+  },
+  {
+   "id": "bamboo_cannon",
+   "th": "สะโป้ก (ปืนใหญ่ไม้ไผ่)",
+   "en": "Bamboo cannon",
+   "group": "props",
+   "kind": "props",
+   "tris": 3026,
+   "outline_tris": 3026,
+   "kb": 231,
+   "size": [
+    1.01,
+    0.33,
+    0.44
+   ]
+  },
+  {
+   "id": "bamboo_clump",
+   "th": "กอไผ่",
+   "en": "Bamboo clump",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 30026,
+   "outline_tris": 30026,
+   "kb": 1168,
+   "size": [
+    3.86,
+    4.18,
+    5.3
+   ]
+  },
+  {
+   "id": "bamboo_copter",
+   "th": "กำหมุน / คอปเตอร์ไม้ไผ่",
+   "en": "Bamboo copter with pull string",
+   "group": "props",
+   "kind": "props",
+   "tris": 1730,
+   "outline_tris": 1730,
+   "kb": 143,
+   "size": [
+    0.25,
+    0.09,
+    0.22
+   ]
+  },
+  {
+   "id": "bamboo_fence",
+   "th": "รั้วไม้ไผ่",
+   "en": "Bamboo fence section",
+   "group": "environment",
+   "kind": "built",
+   "tris": 11506,
+   "outline_tris": 11506,
+   "kb": 654,
+   "size": [
+    2.08,
+    0.17,
+    0.9
+   ]
+  },
+  {
+   "id": "bamboo_gate",
+   "th": "ซุ้มประตูไม้ไผ่",
+   "en": "Bamboo gate arch",
+   "group": "environment",
+   "kind": "built",
+   "tris": 7180,
+   "outline_tris": 7180,
+   "kb": 456,
+   "size": [
+    2.79,
+    0.19,
+    2.25
+   ]
+  },
+  {
+   "id": "banana_boat",
+   "th": "เรือกาบกล้วย",
+   "en": "Banana-bark toy boat",
+   "group": "props",
+   "kind": "props",
+   "tris": 1700,
+   "outline_tris": 1700,
+   "kb": 137,
+   "size": [
+    0.26,
+    0.09,
+    0.2
+   ]
+  },
+  {
+   "id": "banana_clump",
+   "th": "กอกล้วย",
+   "en": "Banana clump",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 30984,
+   "outline_tris": 30984,
+   "kb": 1139,
+   "size": [
+    2.85,
+    2.77,
+    2.85
+   ]
+  },
+  {
+   "id": "banana_gun",
+   "th": "ปืนก้านกล้วย",
+   "en": "Banana-stalk clapper gun",
+   "group": "props",
+   "kind": "props",
+   "tris": 3560,
+   "outline_tris": 3560,
+   "kb": 200,
+   "size": [
+    0.92,
+    0.15,
+    0.1
+   ]
+  },
+  {
+   "id": "banana_horse",
+   "th": "ม้าก้านกล้วย",
+   "en": "Banana-stalk hobby horse",
+   "group": "props",
+   "kind": "props",
+   "tris": 7930,
+   "outline_tris": 7930,
+   "kb": 372,
+   "size": [
+    0.29,
+    1.48,
+    0.55
+   ]
+  },
+  {
+   "id": "band_line",
+   "th": "หนังยางขึงตึง",
+   "en": "Stretched band rope, 1.6 m",
+   "group": "props",
+   "kind": "set",
+   "tris": 5184,
+   "outline_tris": 5184,
+   "kb": 201,
+   "size": [
+    1.62,
+    0.03,
+    0.03
+   ]
+  },
+  {
+   "id": "band_one",
+   "th": "หนังยาง",
+   "en": "Single rubber band",
+   "group": "props",
+   "kind": "worn",
+   "tris": 288,
+   "outline_tris": 288,
+   "kb": 13,
+   "size": [
+    0.06,
+    0.06,
+    0.01
+   ]
+  },
+  {
+   "id": "band_rope",
+   "th": "กระโดดหนังยาง",
+   "en": "Braided rubber-band rope",
+   "group": "props",
+   "kind": "props",
+   "tris": 5280,
+   "outline_tris": 5280,
+   "kb": 281,
+   "size": [
+    0.29,
+    0.21,
+    0.02
+   ]
+  },
+  {
+   "id": "banyan",
+   "th": "ต้นไทรผูกผ้าสามสี",
+   "en": "Sacred banyan with ribbons",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 52480,
+   "outline_tris": 20104,
+   "kb": 2502,
+   "size": [
+    7.46,
+    5.4,
+    6.4
+   ]
+  },
+  {
+   "id": "base_deck",
+   "th": "ฐานชานบ้าน",
+   "en": "House-deck base",
+   "group": "bases",
+   "kind": "base",
+   "tris": 1752,
+   "outline_tris": 1752,
+   "kb": 144,
+   "size": [
+    2.8,
+    2.09,
+    0.46
+   ]
+  },
+  {
+   "id": "base_dirt_l",
+   "th": "ฐานลานดินใหญ่",
+   "en": "Large playground island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 5432,
+   "outline_tris": 5432,
+   "kb": 405,
+   "size": [
+    5.25,
+    3.94,
+    0.42
+   ]
+  },
+  {
+   "id": "base_dirt_m",
+   "th": "ฐานลานดินกลาง",
+   "en": "Medium playground island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 5428,
+   "outline_tris": 5428,
+   "kb": 405,
+   "size": [
+    3.74,
+    2.93,
+    0.42
+   ]
+  },
+  {
+   "id": "base_dirt_s",
+   "th": "ฐานลานดินเล็ก",
+   "en": "Small playground island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 5380,
+   "outline_tris": 5380,
+   "kb": 402,
+   "size": [
+    2.54,
+    2.16,
+    0.42
+   ]
+  },
+  {
+   "id": "base_grass_l",
+   "th": "ฐานสนามหญ้าใหญ่",
+   "en": "Large lawn island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4944,
+   "outline_tris": 4944,
+   "kb": 377,
+   "size": [
+    5.24,
+    3.91,
+    0.42
+   ]
+  },
+  {
+   "id": "base_grass_m",
+   "th": "ฐานสนามหญ้ากลาง",
+   "en": "Medium lawn island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4944,
+   "outline_tris": 4944,
+   "kb": 377,
+   "size": [
+    3.76,
+    2.96,
+    0.42
+   ]
+  },
+  {
+   "id": "base_grass_s",
+   "th": "ฐานสนามหญ้าเล็ก",
+   "en": "Small lawn island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4944,
+   "outline_tris": 4944,
+   "kb": 377,
+   "size": [
+    2.53,
+    2.13,
+    0.42
+   ]
+  },
+  {
+   "id": "base_path_l",
+   "th": "ฐานทางดิน",
+   "en": "Dirt-road island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 5364,
+   "outline_tris": 5364,
+   "kb": 401,
+   "size": [
+    5.35,
+    3.51,
+    0.42
+   ]
+  },
+  {
+   "id": "base_river_l",
+   "th": "ฐานริมคลอง",
+   "en": "Canal-side block",
+   "group": "bases",
+   "kind": "base",
+   "tris": 5498,
+   "outline_tris": 2220,
+   "kb": 311,
+   "size": [
+    5.88,
+    3.67,
+    0.42
+   ]
+  },
+  {
+   "id": "base_sand_m",
+   "th": "ฐานหาดทราย",
+   "en": "Beach island",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4944,
+   "outline_tris": 4944,
+   "kb": 288,
+   "size": [
+    3.92,
+    3.08,
+    0.42
+   ]
+  },
+  {
+   "id": "base_water_l",
+   "th": "ฐานน้ำใหญ่",
+   "en": "Open-water block, large",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4224,
+   "outline_tris": 1248,
+   "kb": 127,
+   "size": [
+    6.06,
+    3.1,
+    0.37
+   ]
+  },
+  {
+   "id": "base_water_m",
+   "th": "ฐานน้ำ",
+   "en": "Open-water block",
+   "group": "bases",
+   "kind": "base",
+   "tris": 4224,
+   "outline_tris": 1248,
+   "kb": 127,
+   "size": [
+    3.94,
+    2.94,
+    0.37
+   ]
+  },
+  {
+   "id": "basket",
+   "th": "ตะกร้าสาน",
+   "en": "Woven basket",
+   "group": "environment",
+   "kind": "built",
+   "tris": 1026,
+   "outline_tris": 1026,
+   "kb": 93,
+   "size": [
+    0.4,
+    0.4,
+    0.41
+   ]
+  },
+  {
+   "id": "betta_jars",
+   "th": "กัดปลา",
+   "en": "Two glass tanks of fighting fish, side by side",
+   "group": "props",
+   "kind": "props",
+   "tris": 11036,
+   "outline_tris": 10860,
+   "kb": 530,
+   "size": [
+    0.27,
+    0.1,
+    0.16
+   ]
+  },
+  {
+   "id": "blindfold",
+   "th": "ผ้าปิดตา",
+   "en": "Knotted blindfold cloth",
+   "group": "props",
+   "kind": "props",
+   "tris": 1348,
+   "outline_tris": 1348,
+   "kb": 89,
+   "size": [
+    0.16,
+    0.23,
+    0.05
+   ]
+  },
+  {
+   "id": "blindfold_worn",
+   "th": "ผ้าปิดตา (สวม)",
+   "en": "Blindfold worn on the head",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1232,
+   "outline_tris": 1232,
+   "kb": 88,
+   "size": [
+    0.4,
+    0.4,
+    0.14
+   ]
+  },
+  {
+   "id": "boat_wake",
+   "th": "คลื่นข้างเรือยาว",
+   "en": "Bow wave and wake for the long-boat (bow at -y)",
+   "group": "props",
+   "kind": "fx",
+   "tris": 856,
+   "outline_tris": 0,
+   "kb": 34,
+   "size": [
+    1.73,
+    4.55,
+    0.0
+   ]
+  },
+  {
+   "id": "boxing_gloves",
+   "th": "นวมมวยไทย",
+   "en": "Boxing gloves, red and blue",
+   "group": "props",
+   "kind": "props",
+   "tris": 10888,
+   "outline_tris": 10888,
+   "kb": 376,
+   "size": [
+    0.45,
+    0.21,
+    0.14
+   ]
+  },
+  {
+   "id": "broken_pot",
+   "th": "หม้อแตก",
+   "en": "Broken clay pot",
+   "group": "props",
+   "kind": "props",
+   "tris": 1662,
+   "outline_tris": 1662,
+   "kb": 104,
+   "size": [
+    0.39,
+    0.56,
+    0.14
+   ]
+  },
+  {
+   "id": "bunting",
+   "th": "ธงราว",
+   "en": "Festival bunting",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 694,
+   "outline_tris": 694,
+   "kb": 48,
+   "size": [
+    4.01,
+    0.03,
+    0.61
+   ]
+  },
+  {
+   "id": "bush",
+   "th": "พุ่มไม้",
+   "en": "Round bush",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 7640,
+   "outline_tris": 0,
+   "kb": 365,
+   "size": [
+    1.57,
+    1.1,
+    0.74
+   ]
+  },
+  {
+   "id": "candy_board",
+   "th": "กระดานแม่ค้า",
+   "en": "Vendor tray",
+   "group": "props",
+   "kind": "set",
+   "tris": 1500,
+   "outline_tris": 1500,
+   "kb": 101,
+   "size": [
+    0.46,
+    0.3,
+    0.05
+   ]
+  },
+  {
+   "id": "chedi",
+   "th": "เจดีย์",
+   "en": "White and gold chedi",
+   "group": "environment",
+   "kind": "temple",
+   "tris": 9376,
+   "outline_tris": 9376,
+   "kb": 339,
+   "size": [
+    4.0,
+    4.0,
+    5.65
+   ]
+  },
+  {
+   "id": "chick",
+   "th": "ลูกเจี๊ยบ",
+   "en": "Chick",
+   "group": "environment",
+   "kind": "animal",
+   "tris": 1852,
+   "outline_tris": 1852,
+   "kb": 68,
+   "size": [
+    0.07,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "id": "chicken_coop",
+   "th": "สุ่มไก่",
+   "en": "Bamboo chicken coop",
+   "group": "environment",
+   "kind": "built",
+   "tris": 7248,
+   "outline_tris": 7248,
+   "kb": 421,
+   "size": [
+    0.74,
+    0.74,
+    0.51
+   ]
+  },
+  {
+   "id": "chung_nang_sheet",
+   "th": "กระดานจูงนางเข้าห้อง (เขียนบนกระดาษ)",
+   "en": "Lead-the-lady spiral drawn on paper, with cowries",
+   "group": "props",
+   "kind": "set",
+   "tris": 5930,
+   "outline_tris": 2510,
+   "kb": 327,
+   "size": [
+    0.38,
+    0.38,
+    0.08
+   ]
+  },
+  {
+   "id": "clap_poles",
+   "th": "ลาวกระทบไม้",
+   "en": "Bamboo clapping poles",
+   "group": "props",
+   "kind": "props",
+   "tris": 2688,
+   "outline_tris": 2688,
+   "kb": 167,
+   "size": [
+    0.7,
+    1.7,
+    0.11
+   ]
+  },
+  {
+   "id": "clay_pot_stand",
+   "th": "หม้อน้ำดินเผา",
+   "en": "Drinking-water pot stand",
+   "group": "environment",
+   "kind": "built",
+   "tris": 7992,
+   "outline_tris": 7992,
+   "kb": 416,
+   "size": [
+    0.84,
+    0.43,
+    1.0
+   ]
+  },
+  {
+   "id": "cloth_ball",
+   "th": "ลูกช่วง",
+   "en": "Luk chuang cloth ball",
+   "group": "props",
+   "kind": "props",
+   "tris": 3136,
+   "outline_tris": 3136,
+   "kb": 168,
+   "size": [
+    0.18,
+    0.18,
+    0.16
+   ]
+  },
+  {
+   "id": "cloud_a",
+   "th": "ก้อนเมฆ ๑",
+   "en": "Cumulus cloud A",
+   "group": "environment",
+   "kind": "sky",
+   "tris": 4180,
+   "outline_tris": 0,
+   "kb": 91,
+   "size": [
+    4.5,
+    1.91,
+    1.91
+   ]
+  },
+  {
+   "id": "cloud_b",
+   "th": "ก้อนเมฆ ๒",
+   "en": "Cumulus cloud B",
+   "group": "environment",
+   "kind": "sky",
+   "tris": 1796,
+   "outline_tris": 0,
+   "kb": 40,
+   "size": [
+    3.1,
+    1.23,
+    1.23
+   ]
+  },
+  {
+   "id": "cloud_c",
+   "th": "ก้อนเมฆ ๓",
+   "en": "Towering cloud",
+   "group": "environment",
+   "kind": "sky",
+   "tris": 4880,
+   "outline_tris": 0,
+   "kb": 106,
+   "size": [
+    5.49,
+    2.3,
+    3.01
+   ]
+  },
+  {
+   "id": "coconut_ball",
+   "th": "ลูกบอลใบมะพร้าว",
+   "en": "Woven coconut-leaf ball",
+   "group": "props",
+   "kind": "props",
+   "tris": 10884,
+   "outline_tris": 10884,
+   "kb": 461,
+   "size": [
+    0.15,
+    0.12,
+    0.14
+   ]
+  },
+  {
+   "id": "coconut_palm",
+   "th": "ต้นมะพร้าว",
+   "en": "Coconut palm, leaning",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 11280,
+   "outline_tris": 11280,
+   "kb": 489,
+   "size": [
+    3.5,
+    3.81,
+    5.4
+   ]
+  },
+  {
+   "id": "coconut_palm_tall",
+   "th": "ต้นมะพร้าวสูง",
+   "en": "Coconut palm, tall",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 12456,
+   "outline_tris": 12456,
+   "kb": 535,
+   "size": [
+    4.06,
+    4.05,
+    7.09
+   ]
+  },
+  {
+   "id": "copter_fly",
+   "th": "กำหมุน (ลอย)",
+   "en": "Bamboo copter in flight",
+   "group": "props",
+   "kind": "worn",
+   "tris": 840,
+   "outline_tris": 840,
+   "kb": 62,
+   "size": [
+    0.25,
+    0.03,
+    0.19
+   ]
+  },
+  {
+   "id": "copter_tube",
+   "th": "กระบอกปล่อยกำหมุน",
+   "en": "Launch tube for the bamboo copter, with pull string hole",
+   "group": "props",
+   "kind": "worn",
+   "tris": 424,
+   "outline_tris": 424,
+   "kb": 42,
+   "size": [
+    0.03,
+    0.03,
+    0.17
+   ]
+  },
+  {
+   "id": "cow_horns",
+   "th": "เขาวัว (สวม)",
+   "en": "Cow horn headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1952,
+   "outline_tris": 1952,
+   "kb": 82,
+   "size": [
+    0.44,
+    0.31,
+    0.21
+   ]
+  },
+  {
+   "id": "cowrie_one",
+   "th": "หอยเบี้ย (หนึ่งตัว)",
+   "en": "Single cowrie",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1716,
+   "outline_tris": 1716,
+   "kb": 61,
+   "size": [
+    0.02,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "id": "cowries",
+   "th": "หอยเบี้ย",
+   "en": "Five cowries thrown like dice",
+   "group": "props",
+   "kind": "set",
+   "tris": 5580,
+   "outline_tris": 5580,
+   "kb": 191,
+   "size": [
+    0.09,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "id": "cricket_arena",
+   "th": "กัดจิ้งหรีด",
+   "en": "Cricket-fighting box",
+   "group": "props",
+   "kind": "props",
+   "tris": 5136,
+   "outline_tris": 5136,
+   "kb": 317,
+   "size": [
+    0.26,
+    0.19,
+    0.06
+   ]
+  },
+  {
+   "id": "croc_hat",
+   "th": "หมวกจระเข้ (สวม)",
+   "en": "Crocodile headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1884,
+   "outline_tris": 1884,
+   "kb": 85,
+   "size": [
+    0.32,
+    0.48,
+    0.09
+   ]
+  },
+  {
+   "id": "croton",
+   "th": "ต้นโกสน",
+   "en": "Croton shrub",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1548,
+   "outline_tris": 1548,
+   "kb": 145,
+   "size": [
+    0.75,
+    0.72,
+    0.75
+   ]
+  },
+  {
+   "id": "crow_wings",
+   "th": "ผ้าคลุมกา (สวม)",
+   "en": "Crow-crest headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1508,
+   "outline_tris": 1508,
+   "kb": 68,
+   "size": [
+    0.32,
+    0.42,
+    0.17
+   ]
+  },
+  {
+   "id": "crown",
+   "th": "มงกุฎดอกไม้",
+   "en": "Flower crown",
+   "group": "props",
+   "kind": "worn",
+   "tris": 420,
+   "outline_tris": 420,
+   "kb": 22,
+   "size": [
+    0.36,
+    0.35,
+    0.05
+   ]
+  },
+  {
+   "id": "deck_long",
+   "th": "ชานริมน้ำ",
+   "en": "Long river deck",
+   "group": "props",
+   "kind": "base",
+   "tris": 3420,
+   "outline_tris": 3420,
+   "kb": 245,
+   "size": [
+    8.1,
+    3.99,
+    1.1
+   ]
+  },
+  {
+   "id": "dust_puff",
+   "th": "ฝุ่นฟุ้ง",
+   "en": "Dust puffs",
+   "group": "props",
+   "kind": "fx",
+   "tris": 840,
+   "outline_tris": 840,
+   "kb": 30,
+   "size": [
+    0.26,
+    0.11,
+    0.09
+   ]
+  },
+  {
+   "id": "earth_drum",
+   "th": "กลองดิน",
+   "en": "Earth drum",
+   "group": "props",
+   "kind": "props",
+   "tris": 1090,
+   "outline_tris": 1090,
+   "kb": 169,
+   "size": [
+    0.46,
+    0.36,
+    0.17
+   ]
+  },
+  {
+   "id": "eggs_nest",
+   "th": "ไข่กา (กาฟักไข่)",
+   "en": "Pretend crow eggs",
+   "group": "props",
+   "kind": "props",
+   "tris": 1728,
+   "outline_tris": 1728,
+   "kb": 60,
+   "size": [
+    0.23,
+    0.22,
+    0.07
+   ]
+  },
+  {
+   "id": "finger_snake",
+   "th": "งูกินนิ้ว",
+   "en": "Woven finger-trap snake",
+   "group": "props",
+   "kind": "props",
+   "tris": 1416,
+   "outline_tris": 1416,
+   "kb": 66,
+   "size": [
+    0.28,
+    0.07,
+    0.03
+   ]
+  },
+  {
+   "id": "fish_one",
+   "th": "ปลาตะเพียนใบลาน (ตัวเดียว)",
+   "en": "Woven palm fish, single",
+   "group": "props",
+   "kind": "worn",
+   "tris": 3416,
+   "outline_tris": 3416,
+   "kb": 157,
+   "size": [
+    0.16,
+    0.02,
+    0.14
+   ]
+  },
+  {
+   "id": "fish_trap",
+   "th": "ไซดักปลา (โพงพาง)",
+   "en": "Bamboo fish trap",
+   "group": "props",
+   "kind": "props",
+   "tris": 6524,
+   "outline_tris": 6524,
+   "kb": 355,
+   "size": [
+    0.47,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "id": "fishing_net",
+   "th": "ยอยกปลา",
+   "en": "Lift net (yo)",
+   "group": "environment",
+   "kind": "built",
+   "tris": 14590,
+   "outline_tris": 14590,
+   "kb": 738,
+   "size": [
+    3.17,
+    1.92,
+    2.69
+   ]
+  },
+  {
+   "id": "flag_pole",
+   "th": "ธงทิว",
+   "en": "Tall festival flag",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 1527,
+   "outline_tris": 1527,
+   "kb": 131,
+   "size": [
+    0.52,
+    0.14,
+    3.31
+   ]
+  },
+  {
+   "id": "flower_hang",
+   "th": "พวงดอกไม้แขวน",
+   "en": "Hanging jasmine and rose garland (pivot at top)",
+   "group": "props",
+   "kind": "set",
+   "tris": 2624,
+   "outline_tris": 2624,
+   "kb": 99,
+   "size": [
+    0.18,
+    0.07,
+    1.11
+   ]
+  },
+  {
+   "id": "flowers_marigold",
+   "th": "ดาวเรือง",
+   "en": "Marigolds",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 4816,
+   "outline_tris": 4816,
+   "kb": 208,
+   "size": [
+    0.38,
+    0.39,
+    0.35
+   ]
+  },
+  {
+   "id": "flowers_pink",
+   "th": "ดอกบานไม่รู้โรย",
+   "en": "Globe amaranth",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1520,
+   "outline_tris": 1520,
+   "kb": 66,
+   "size": [
+    0.33,
+    0.38,
+    0.32
+   ]
+  },
+  {
+   "id": "flowers_white",
+   "th": "ดอกหญ้าขาว",
+   "en": "White wildflowers",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1098,
+   "outline_tris": 1098,
+   "kb": 51,
+   "size": [
+    0.33,
+    0.26,
+    0.25
+   ]
+  },
+  {
+   "id": "foam_ring",
+   "th": "ฟองน้ำรอบวัตถุ",
+   "en": "Foam ring",
+   "group": "props",
+   "kind": "fx",
+   "tris": 96,
+   "outline_tris": 0,
+   "kb": 5,
+   "size": [
+    2.16,
+    2.11,
+    0.0
+   ]
+  },
+  {
+   "id": "frangipani",
+   "th": "ต้นลีลาวดี",
+   "en": "Frangipani tree",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 23392,
+   "outline_tris": 23392,
+   "kb": 963,
+   "size": [
+    2.78,
+    2.59,
+    2.7
+   ]
+  },
+  {
+   "id": "glove_blue_L",
+   "th": "นวม (สวม)",
+   "en": "Boxing glove, blue, L",
+   "group": "props",
+   "kind": "worn",
+   "tris": 704,
+   "outline_tris": 704,
+   "kb": 35,
+   "size": [
+    0.11,
+    0.08,
+    0.11
+   ]
+  },
+  {
+   "id": "glove_blue_R",
+   "th": "นวม (สวม)",
+   "en": "Boxing glove, blue, R",
+   "group": "props",
+   "kind": "worn",
+   "tris": 704,
+   "outline_tris": 704,
+   "kb": 35,
+   "size": [
+    0.11,
+    0.08,
+    0.11
+   ]
+  },
+  {
+   "id": "glove_red_L",
+   "th": "นวม (สวม)",
+   "en": "Boxing glove, red, L",
+   "group": "props",
+   "kind": "worn",
+   "tris": 704,
+   "outline_tris": 704,
+   "kb": 35,
+   "size": [
+    0.11,
+    0.08,
+    0.11
+   ]
+  },
+  {
+   "id": "glove_red_R",
+   "th": "นวม (สวม)",
+   "en": "Boxing glove, red, R",
+   "group": "props",
+   "kind": "worn",
+   "tris": 704,
+   "outline_tris": 704,
+   "kb": 35,
+   "size": [
+    0.11,
+    0.08,
+    0.11
+   ]
+  },
+  {
+   "id": "grass_head",
+   "th": "หญ้าตีไก่",
+   "en": "Fighting grass stalk (head at top, grip at origin)",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2684,
+   "outline_tris": 2684,
+   "kb": 125,
+   "size": [
+    0.12,
+    0.04,
+    0.29
+   ]
+  },
+  {
+   "id": "grass_patch",
+   "th": "กอหญ้าตีไก่",
+   "en": "Clump of fighting grass",
+   "group": "props",
+   "kind": "set",
+   "tris": 21604,
+   "outline_tris": 21604,
+   "kb": 987,
+   "size": [
+    0.3,
+    0.31,
+    0.4
+   ]
+  },
+  {
+   "id": "grass_tuft_a",
+   "th": "กอหญ้า ๑",
+   "en": "Grass tuft A",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 66,
+   "outline_tris": 66,
+   "kb": 5,
+   "size": [
+    0.21,
+    0.15,
+    0.21
+   ]
+  },
+  {
+   "id": "grass_tuft_b",
+   "th": "กอหญ้า ๒",
+   "en": "Grass tuft B",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 120,
+   "outline_tris": 120,
+   "kb": 8,
+   "size": [
+    0.32,
+    0.37,
+    0.29
+   ]
+  },
+  {
+   "id": "grass_tuft_c",
+   "th": "หญ้าแห้ง",
+   "en": "Dry grass tuft",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 78,
+   "outline_tris": 78,
+   "kb": 6,
+   "size": [
+    0.21,
+    0.28,
+    0.28
+   ]
+  },
+  {
+   "id": "greasy_pole",
+   "th": "ปีนเสาน้ำมัน",
+   "en": "Greasy pole with prizes",
+   "group": "props",
+   "kind": "props",
+   "tris": 8580,
+   "outline_tris": 8580,
+   "kb": 422,
+   "size": [
+    0.62,
+    0.57,
+    3.62
+   ]
+  },
+  {
+   "id": "hammock",
+   "th": "เปลญวน",
+   "en": "Hammock",
+   "group": "environment",
+   "kind": "built",
+   "tris": 5320,
+   "outline_tris": 5320,
+   "kb": 308,
+   "size": [
+    3.4,
+    0.74,
+    1.8
+   ]
+  },
+  {
+   "id": "haystack",
+   "th": "กองฟาง",
+   "en": "Haystack",
+   "group": "environment",
+   "kind": "built",
+   "tris": 2524,
+   "outline_tris": 2524,
+   "kb": 296,
+   "size": [
+    2.68,
+    2.7,
+    2.51
+   ]
+  },
+  {
+   "id": "held_cloth_blue",
+   "th": "ผ้า (ถือ)",
+   "en": "Hand cloth, blue",
+   "group": "props",
+   "kind": "worn",
+   "tris": 540,
+   "outline_tris": 540,
+   "kb": 33,
+   "size": [
+    0.1,
+    0.14,
+    0.28
+   ]
+  },
+  {
+   "id": "held_cloth_red",
+   "th": "ผ้า (ถือ)",
+   "en": "Hand cloth, red",
+   "group": "props",
+   "kind": "worn",
+   "tris": 540,
+   "outline_tris": 540,
+   "kb": 33,
+   "size": [
+    0.1,
+    0.14,
+    0.28
+   ]
+  },
+  {
+   "id": "held_cloth_yellow",
+   "th": "ผ้า (ถือ)",
+   "en": "Hand cloth, yellow",
+   "group": "props",
+   "kind": "worn",
+   "tris": 540,
+   "outline_tris": 540,
+   "kb": 33,
+   "size": [
+    0.1,
+    0.14,
+    0.28
+   ]
+  },
+  {
+   "id": "hen",
+   "th": "แม่ไก่",
+   "en": "Mother hen",
+   "group": "environment",
+   "kind": "animal",
+   "tris": 7562,
+   "outline_tris": 7562,
+   "kb": 284,
+   "size": [
+    0.32,
+    0.44,
+    0.36
+   ]
+  },
+  {
+   "id": "hibiscus_bush",
+   "th": "พุ่มชบา",
+   "en": "Hibiscus bush",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 9032,
+   "outline_tris": 240,
+   "kb": 439,
+   "size": [
+    1.32,
+    0.94,
+    0.88
+   ]
+  },
+  {
+   "id": "hill_far",
+   "th": "ทิวเขาไกล",
+   "en": "Limestone hills, far",
+   "group": "environment",
+   "kind": "sky",
+   "tris": 5694,
+   "outline_tris": 0,
+   "kb": 131,
+   "size": [
+    20.0,
+    3.2,
+    2.95
+   ]
+  },
+  {
+   "id": "hill_near",
+   "th": "เนินเขาเขียว",
+   "en": "Green hills, near",
+   "group": "environment",
+   "kind": "sky",
+   "tris": 3614,
+   "outline_tris": 0,
+   "kb": 84,
+   "size": [
+    20.0,
+    3.2,
+    1.7
+   ]
+  },
+  {
+   "id": "hinge_pole",
+   "th": "ไม้กระทบ (ลำเดียว)",
+   "en": "Clapping pole, single",
+   "group": "props",
+   "kind": "worn",
+   "tris": 729,
+   "outline_tris": 729,
+   "kb": 81,
+   "size": [
+    0.05,
+    1.9,
+    0.05
+   ]
+  },
+  {
+   "id": "home_square",
+   "th": "บ้าน (หลักสี่มุม)",
+   "en": "Home square",
+   "group": "props",
+   "kind": "line",
+   "tris": 94,
+   "outline_tris": 0,
+   "kb": 5,
+   "size": [
+    0.64,
+    0.65,
+    0.0
+   ]
+  },
+  {
+   "id": "home_tree_sign",
+   "th": "ป้ายบ้าน",
+   "en": "Home marker flag",
+   "group": "props",
+   "kind": "set",
+   "tris": 384,
+   "outline_tris": 384,
+   "kb": 57,
+   "size": [
+    0.25,
+    0.04,
+    0.75
+   ]
+  },
+  {
+   "id": "hoop_stick",
+   "th": "ตีลูกล้อ",
+   "en": "Rolling hoop and stick",
+   "group": "props",
+   "kind": "props",
+   "tris": 10072,
+   "outline_tris": 10072,
+   "kb": 394,
+   "size": [
+    0.5,
+    0.21,
+    0.4
+   ]
+  },
+  {
+   "id": "hoop_wheel",
+   "th": "วงล้อ",
+   "en": "Hoop, axle along X",
+   "group": "props",
+   "kind": "worn",
+   "tris": 9720,
+   "outline_tris": 9720,
+   "kb": 327,
+   "size": [
+    0.03,
+    0.4,
+    0.41
+   ]
+  },
+  {
+   "id": "hum_top",
+   "th": "ลูกข่างโว้",
+   "en": "Humming bamboo top",
+   "group": "props",
+   "kind": "props",
+   "tris": 2156,
+   "outline_tris": 2156,
+   "kb": 164,
+   "size": [
+    0.11,
+    0.11,
+    0.19
+   ]
+  },
+  {
+   "id": "itak",
+   "th": "อีตัก",
+   "en": "Tamarind seeds and leaf scoop",
+   "group": "props",
+   "kind": "props",
+   "tris": 5136,
+   "outline_tris": 5136,
+   "kb": 223,
+   "size": [
+    0.24,
+    0.17,
+    0.04
+   ]
+  },
+  {
+   "id": "ixora_hedge",
+   "th": "รั้วดอกเข็ม",
+   "en": "Ixora hedge",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 16686,
+   "outline_tris": 510,
+   "kb": 821,
+   "size": [
+    2.24,
+    0.69,
+    0.49
+   ]
+  },
+  {
+   "id": "jump_rope",
+   "th": "กระโดดเชือก",
+   "en": "Long skipping rope",
+   "group": "props",
+   "kind": "props",
+   "tris": 11836,
+   "outline_tris": 11836,
+   "kb": 580,
+   "size": [
+    0.37,
+    0.36,
+    0.03
+   ]
+  },
+  {
+   "id": "kala_pair",
+   "th": "เดินกะลา",
+   "en": "Coconut-shell stilts, pair",
+   "group": "props",
+   "kind": "props",
+   "tris": 9920,
+   "outline_tris": 9920,
+   "kb": 529,
+   "size": [
+    0.34,
+    0.23,
+    0.09
+   ]
+  },
+  {
+   "id": "kala_shoe",
+   "th": "กะลา (ข้างเดียว)",
+   "en": "Coconut-shell stilt, single (rope up)",
+   "group": "props",
+   "kind": "props",
+   "tris": 5428,
+   "outline_tris": 5428,
+   "kb": 308,
+   "size": [
+    0.12,
+    0.12,
+    0.36
+   ]
+  },
+  {
+   "id": "kala_worn",
+   "th": "กะลา (กำลังเดิน)",
+   "en": "Coconut shell with long cord",
+   "group": "props",
+   "kind": "worn",
+   "tris": 7732,
+   "outline_tris": 7732,
+   "kb": 422,
+   "size": [
+    0.12,
+    0.12,
+    0.54
+   ]
+  },
+  {
+   "id": "kite_chula",
+   "th": "ว่าวจุฬา",
+   "en": "Chula kite (male, five-pointed star)",
+   "group": "props",
+   "kind": "props",
+   "tris": 4434,
+   "outline_tris": 4434,
+   "kb": 278,
+   "size": [
+    0.92,
+    0.21,
+    1.15
+   ]
+  },
+  {
+   "id": "kite_dui_dui",
+   "th": "ว่าวดุ๊ยดุ่ย",
+   "en": "Humming dui-dui kite",
+   "group": "props",
+   "kind": "props",
+   "tris": 3646,
+   "outline_tris": 3070,
+   "kb": 264,
+   "size": [
+    0.7,
+    0.05,
+    0.94
+   ]
+  },
+  {
+   "id": "kite_pakpao",
+   "th": "ว่าวปักเป้า",
+   "en": "Pakpao kite (female, diamond with tail)",
+   "group": "props",
+   "kind": "props",
+   "tris": 2220,
+   "outline_tris": 1836,
+   "kb": 192,
+   "size": [
+    0.35,
+    0.12,
+    0.99
+   ]
+  },
+  {
+   "id": "kite_reel",
+   "th": "หลอดป่านว่าว",
+   "en": "Kite line reel",
+   "group": "props",
+   "kind": "props",
+   "tris": 3186,
+   "outline_tris": 3186,
+   "kb": 271,
+   "size": [
+    0.15,
+    0.23,
+    0.18
+   ]
+  },
+  {
+   "id": "kite_snake",
+   "th": "ว่าวงู",
+   "en": "Snake kite with long tail",
+   "group": "props",
+   "kind": "props",
+   "tris": 2276,
+   "outline_tris": 1376,
+   "kb": 161,
+   "size": [
+    0.23,
+    0.04,
+    1.16
+   ]
+  },
+  {
+   "id": "kite_wao_bulan",
+   "th": "ว่าววงเดือน",
+   "en": "Southern moon kite (wao bulan)",
+   "group": "props",
+   "kind": "props",
+   "tris": 4494,
+   "outline_tris": 3270,
+   "kb": 410,
+   "size": [
+    0.9,
+    0.05,
+    0.72
+   ]
+  },
+  {
+   "id": "klong_khaek",
+   "th": "กลองแขก",
+   "en": "Klong khaek, laced barrel drum on a cradle",
+   "group": "props",
+   "kind": "festival",
+   "tris": 4832,
+   "outline_tris": 4832,
+   "kb": 280,
+   "size": [
+    0.63,
+    0.28,
+    0.35
+   ]
+  },
+  {
+   "id": "klong_yao",
+   "th": "กลองยาว",
+   "en": "Klong yao long drum",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 3092,
+   "outline_tris": 3092,
+   "kb": 214,
+   "size": [
+    0.35,
+    0.28,
+    0.76
+   ]
+  },
+  {
+   "id": "krabi_held",
+   "th": "กระบี่ (ถือ)",
+   "en": "Krabi, grip at origin",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1390,
+   "outline_tris": 1390,
+   "kb": 121,
+   "size": [
+    0.04,
+    0.08,
+    0.73
+   ]
+  },
+  {
+   "id": "krabi_rack",
+   "th": "กระบี่กระบอง",
+   "en": "Krabi-krabong weapon rack",
+   "group": "props",
+   "kind": "props",
+   "tris": 11336,
+   "outline_tris": 11336,
+   "kb": 587,
+   "size": [
+    0.76,
+    0.35,
+    1.0
+   ]
+  },
+  {
+   "id": "krabi_sword",
+   "th": "กระบี่",
+   "en": "Krabi curved sword",
+   "group": "props",
+   "kind": "props",
+   "tris": 1390,
+   "outline_tris": 1390,
+   "kb": 121,
+   "size": [
+    0.69,
+    0.26,
+    0.08
+   ]
+  },
+  {
+   "id": "kradong",
+   "th": "กระด้ง (ผีนางด้ง)",
+   "en": "Winnowing tray",
+   "group": "props",
+   "kind": "props",
+   "tris": 7120,
+   "outline_tris": 7120,
+   "kb": 317,
+   "size": [
+    0.51,
+    0.51,
+    0.05
+   ]
+  },
+  {
+   "id": "krae",
+   "th": "แคร่ไม้ไผ่",
+   "en": "Bamboo daybed",
+   "group": "environment",
+   "kind": "built",
+   "tris": 7496,
+   "outline_tris": 7496,
+   "kb": 365,
+   "size": [
+    2.02,
+    1.05,
+    0.45
+   ]
+  },
+  {
+   "id": "kwang_beetle",
+   "th": "ชนกว่าง",
+   "en": "Two rhinoceros beetles locking horns on a sugar-cane log",
+   "group": "props",
+   "kind": "props",
+   "tris": 12290,
+   "outline_tris": 12290,
+   "kb": 598,
+   "size": [
+    0.5,
+    0.19,
+    0.12
+   ]
+  },
+  {
+   "id": "land_boat",
+   "th": "แข่งเรือบก",
+   "en": "Land-boat team skis",
+   "group": "props",
+   "kind": "props",
+   "tris": 5872,
+   "outline_tris": 5872,
+   "kb": 315,
+   "size": [
+    0.3,
+    1.58,
+    0.07
+   ]
+  },
+  {
+   "id": "lantern",
+   "th": "โคมล้านนา",
+   "en": "Lanna lantern",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 1728,
+   "outline_tris": 1728,
+   "kb": 132,
+   "size": [
+    0.34,
+    0.34,
+    0.72
+   ]
+  },
+  {
+   "id": "lantern_pole",
+   "th": "เสาแขวนโคม",
+   "en": "Bamboo pole with a hanging Lanna lantern",
+   "group": "props",
+   "kind": "festival",
+   "tris": 2606,
+   "outline_tris": 2606,
+   "kb": 228,
+   "size": [
+    0.74,
+    0.39,
+    2.12
+   ]
+  },
+  {
+   "id": "leaf_stall",
+   "th": "แผงใบตองเล่นขายของ",
+   "en": "Play shop: bamboo bench under a banana-leaf roof",
+   "group": "props",
+   "kind": "set",
+   "tris": 14402,
+   "outline_tris": 14402,
+   "kb": 975,
+   "size": [
+    1.45,
+    0.85,
+    1.46
+   ]
+  },
+  {
+   "id": "leg_tie",
+   "th": "ผ้ามัดขา",
+   "en": "Leg tie (three-legged race)",
+   "group": "props",
+   "kind": "set",
+   "tris": 704,
+   "outline_tris": 704,
+   "kb": 45,
+   "size": [
+    0.2,
+    0.14,
+    0.08
+   ]
+  },
+  {
+   "id": "lime_one",
+   "th": "มะนาว",
+   "en": "Lime for pick-up sticks",
+   "group": "props",
+   "kind": "worn",
+   "tris": 336,
+   "outline_tris": 336,
+   "kb": 14,
+   "size": [
+    0.04,
+    0.04,
+    0.05
+   ]
+  },
+  {
+   "id": "line_2m",
+   "th": "เส้นบนพื้น",
+   "en": "Chalk line, 2 m",
+   "group": "props",
+   "kind": "line",
+   "tris": 80,
+   "outline_tris": 0,
+   "kb": 4,
+   "size": [
+    2.0,
+    0.05,
+    0.0
+   ]
+  },
+  {
+   "id": "log_bench",
+   "th": "ม้านั่งขอนไม้",
+   "en": "Log bench",
+   "group": "environment",
+   "kind": "built",
+   "tris": 608,
+   "outline_tris": 608,
+   "kb": 212,
+   "size": [
+    1.51,
+    0.26,
+    0.41
+   ]
+  },
+  {
+   "id": "long_boat",
+   "th": "แข่งเรือยาว",
+   "en": "Racing long boat with garlanded prow",
+   "group": "props",
+   "kind": "props",
+   "tris": 13532,
+   "outline_tris": 13532,
+   "kb": 640,
+   "size": [
+    0.35,
+    4.54,
+    0.78
+   ]
+  },
+  {
+   "id": "lotus_patch",
+   "th": "กอบัว",
+   "en": "Lotus patch",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 4660,
+   "outline_tris": 4660,
+   "kb": 205,
+   "size": [
+    1.38,
+    1.19,
+    0.42
+   ]
+  },
+  {
+   "id": "mai_hueng",
+   "th": "ไม้หึ่ง",
+   "en": "Mai hueng tip-cat sticks",
+   "group": "props",
+   "kind": "props",
+   "tris": 1064,
+   "outline_tris": 1064,
+   "kb": 130,
+   "size": [
+    0.48,
+    0.22,
+    0.06
+   ]
+  },
+  {
+   "id": "mai_sok",
+   "th": "ไม้ศอก",
+   "en": "Mai sok forearm guards",
+   "group": "props",
+   "kind": "props",
+   "tris": 2904,
+   "outline_tris": 2904,
+   "kb": 186,
+   "size": [
+    0.22,
+    0.26,
+    0.07
+   ]
+  },
+  {
+   "id": "mak_kep",
+   "th": "หมากเก็บ",
+   "en": "Five jack stones",
+   "group": "props",
+   "kind": "props",
+   "tris": 6400,
+   "outline_tris": 6400,
+   "kb": 270,
+   "size": [
+    0.12,
+    0.1,
+    0.03
+   ]
+  },
+  {
+   "id": "mak_kep_sticks",
+   "th": "หมากเก็บไม้",
+   "en": "Pick-up sticks with a lime",
+   "group": "props",
+   "kind": "props",
+   "tris": 1456,
+   "outline_tris": 1456,
+   "kb": 95,
+   "size": [
+    0.22,
+    0.13,
+    0.05
+   ]
+  },
+  {
+   "id": "mak_khum",
+   "th": "หมากขุม / หมากหลุม",
+   "en": "Southern Thai mancala board",
+   "group": "props",
+   "kind": "props",
+   "tris": 30580,
+   "outline_tris": 30580,
+   "kb": 1200,
+   "size": [
+    0.8,
+    0.18,
+    0.09
+   ]
+  },
+  {
+   "id": "makhos_set",
+   "th": "หมากฮอส",
+   "en": "Makhos (Thai checkers) with bottle caps",
+   "group": "props",
+   "kind": "props",
+   "tris": 19820,
+   "outline_tris": 19820,
+   "kb": 1047,
+   "size": [
+    0.38,
+    0.38,
+    0.04
+   ]
+  },
+  {
+   "id": "makruk_bia",
+   "th": "ตัวหมากรุก: เบี้ย",
+   "en": "Makruk piece: Pawn/shell",
+   "group": "props",
+   "kind": "props",
+   "tris": 880,
+   "outline_tris": 880,
+   "kb": 84,
+   "size": [
+    0.06,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "id": "makruk_khon",
+   "th": "ตัวหมากรุก: โคน",
+   "en": "Makruk piece: Bishop/nobleman",
+   "group": "props",
+   "kind": "props",
+   "tris": 1800,
+   "outline_tris": 1800,
+   "kb": 121,
+   "size": [
+    0.06,
+    0.03,
+    0.03
+   ]
+  },
+  {
+   "id": "makruk_khun",
+   "th": "ตัวหมากรุก: ขุน",
+   "en": "Makruk piece: King",
+   "group": "props",
+   "kind": "props",
+   "tris": 2232,
+   "outline_tris": 2232,
+   "kb": 141,
+   "size": [
+    0.06,
+    0.03,
+    0.05
+   ]
+  },
+  {
+   "id": "makruk_ma",
+   "th": "ตัวหมากรุก: ม้า",
+   "en": "Makruk piece: Knight/horse",
+   "group": "props",
+   "kind": "props",
+   "tris": 2448,
+   "outline_tris": 2448,
+   "kb": 161,
+   "size": [
+    0.06,
+    0.03,
+    0.04
+   ]
+  },
+  {
+   "id": "makruk_met",
+   "th": "ตัวหมากรุก: เม็ด",
+   "en": "Makruk piece: Counsellor",
+   "group": "props",
+   "kind": "props",
+   "tris": 2232,
+   "outline_tris": 2232,
+   "kb": 142,
+   "size": [
+    0.06,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "id": "makruk_ruea",
+   "th": "ตัวหมากรุก: เรือ",
+   "en": "Makruk piece: Rook/boat",
+   "group": "props",
+   "kind": "props",
+   "tris": 1512,
+   "outline_tris": 1512,
+   "kb": 112,
+   "size": [
+    0.06,
+    0.03,
+    0.02
+   ]
+  },
+  {
+   "id": "makruk_set",
+   "th": "หมากรุกไทย",
+   "en": "Makruk (Thai chess) set",
+   "group": "props",
+   "kind": "props",
+   "tris": 25376,
+   "outline_tris": 23432,
+   "kb": 1144,
+   "size": [
+    0.4,
+    0.4,
+    0.09
+   ]
+  },
+  {
+   "id": "mango_cocks",
+   "th": "ไก่ชนมะม่วง",
+   "en": "Mango-seed fighting cocks",
+   "group": "props",
+   "kind": "props",
+   "tris": 2176,
+   "outline_tris": 2176,
+   "kb": 334,
+   "size": [
+    0.23,
+    0.03,
+    0.09
+   ]
+  },
+  {
+   "id": "mango_tree",
+   "th": "ต้นมะม่วง",
+   "en": "Mango tree",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 26186,
+   "outline_tris": 10426,
+   "kb": 1214,
+   "size": [
+    3.84,
+    3.61,
+    4.66
+   ]
+  },
+  {
+   "id": "marble_one",
+   "th": "ลูกแก้ว",
+   "en": "Single marble",
+   "group": "props",
+   "kind": "worn",
+   "tris": 456,
+   "outline_tris": 456,
+   "kb": 18,
+   "size": [
+    0.03,
+    0.03,
+    0.03
+   ]
+  },
+  {
+   "id": "marbles",
+   "th": "ดีดลูกแก้ว",
+   "en": "Glass marbles",
+   "group": "props",
+   "kind": "props",
+   "tris": 6146,
+   "outline_tris": 6146,
+   "kb": 229,
+   "size": [
+    0.15,
+    0.12,
+    0.04
+   ]
+  },
+  {
+   "id": "market_stall",
+   "th": "แผงขายของ",
+   "en": "Market stall",
+   "group": "environment",
+   "kind": "built",
+   "tris": 12876,
+   "outline_tris": 12876,
+   "kb": 692,
+   "size": [
+    2.36,
+    1.63,
+    2.17
+   ]
+  },
+  {
+   "id": "mat",
+   "th": "เสื่อกก",
+   "en": "Woven reed mat",
+   "group": "environment",
+   "kind": "built",
+   "tris": 540,
+   "outline_tris": 540,
+   "kb": 53,
+   "size": [
+    1.7,
+    1.15,
+    0.01
+   ]
+  },
+  {
+   "id": "mongkol",
+   "th": "มงคลและประเจียด",
+   "en": "Muay Thai headband and armband",
+   "group": "props",
+   "kind": "props",
+   "tris": 2684,
+   "outline_tris": 2684,
+   "kb": 147,
+   "size": [
+    0.31,
+    0.35,
+    0.04
+   ]
+  },
+  {
+   "id": "mongkol_worn",
+   "th": "มงคล (สวม)",
+   "en": "Mongkol headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2220,
+   "outline_tris": 2220,
+   "kb": 132,
+   "size": [
+    0.32,
+    0.38,
+    0.09
+   ]
+  },
+  {
+   "id": "mud_bowl",
+   "th": "หลุมปลาไหล / บ่อโคลน",
+   "en": "Mud puddle",
+   "group": "props",
+   "kind": "set",
+   "tris": 468,
+   "outline_tris": 0,
+   "kb": 19,
+   "size": [
+    0.99,
+    0.77,
+    0.01
+   ]
+  },
+  {
+   "id": "ngob_hat",
+   "th": "งอบ",
+   "en": "Ngob farmer hat",
+   "group": "environment",
+   "kind": "built",
+   "tris": 992,
+   "outline_tris": 992,
+   "kb": 88,
+   "size": [
+    0.53,
+    0.53,
+    0.15
+   ]
+  },
+  {
+   "id": "nipa_ring",
+   "th": "สังเวียนมวยตับจาก",
+   "en": "Nipa-leaf boxing ring",
+   "group": "props",
+   "kind": "set",
+   "tris": 4856,
+   "outline_tris": 4856,
+   "kb": 304,
+   "size": [
+    3.38,
+    3.47,
+    1.01
+   ]
+  },
+  {
+   "id": "note_music",
+   "th": "โน้ตเพลง",
+   "en": "Song notes",
+   "group": "props",
+   "kind": "fx",
+   "tris": 880,
+   "outline_tris": 880,
+   "kb": 37,
+   "size": [
+    0.28,
+    0.02,
+    0.21
+   ]
+  },
+  {
+   "id": "ox_cart",
+   "th": "เกวียน",
+   "en": "Ox cart",
+   "group": "environment",
+   "kind": "built",
+   "tris": 10280,
+   "outline_tris": 10280,
+   "kb": 583,
+   "size": [
+    1.67,
+    3.18,
+    1.44
+   ]
+  },
+  {
+   "id": "paddle",
+   "th": "พาย",
+   "en": "Long-boat paddle",
+   "group": "props",
+   "kind": "props",
+   "tris": 968,
+   "outline_tris": 968,
+   "kb": 91,
+   "size": [
+    0.08,
+    0.67,
+    0.03
+   ]
+  },
+  {
+   "id": "paddle_held",
+   "th": "พาย (ถือ)",
+   "en": "Paddle along +Z",
+   "group": "props",
+   "kind": "worn",
+   "tris": 968,
+   "outline_tris": 968,
+   "kb": 91,
+   "size": [
+    0.1,
+    0.03,
+    0.84
+   ]
+  },
+  {
+   "id": "paper_umbrella",
+   "th": "ร่มบ่อสร้าง",
+   "en": "Bo Sang paper umbrella",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 3172,
+   "outline_tris": 3172,
+   "kb": 274,
+   "size": [
+    1.13,
+    0.88,
+    1.01
+   ]
+  },
+  {
+   "id": "pebble_one",
+   "th": "หมาก/เบี้ย",
+   "en": "Single jack stone",
+   "group": "props",
+   "kind": "worn",
+   "tris": 320,
+   "outline_tris": 320,
+   "kb": 44,
+   "size": [
+    0.03,
+    0.03,
+    0.03
+   ]
+  },
+  {
+   "id": "pebbles",
+   "th": "กรวด",
+   "en": "Pebbles",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 10460,
+   "outline_tris": 10460,
+   "kb": 447,
+   "size": [
+    0.33,
+    0.35,
+    0.04
+   ]
+  },
+  {
+   "id": "pick_sticks",
+   "th": "ไม้หมากเก็บ",
+   "en": "Ten pick-up sticks",
+   "group": "props",
+   "kind": "set",
+   "tris": 1120,
+   "outline_tris": 1120,
+   "kb": 82,
+   "size": [
+    0.22,
+    0.12,
+    0.03
+   ]
+  },
+  {
+   "id": "pier",
+   "th": "ท่าน้ำ",
+   "en": "Wooden pier",
+   "group": "environment",
+   "kind": "built",
+   "tris": 2636,
+   "outline_tris": 2636,
+   "kb": 186,
+   "size": [
+    1.36,
+    3.09,
+    1.07
+   ]
+  },
+  {
+   "id": "pin_rotor",
+   "th": "ใบกังหัน",
+   "en": "Pinwheel rotor, axle along Y",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2544,
+   "outline_tris": 2544,
+   "kb": 100,
+   "size": [
+    0.26,
+    0.03,
+    0.26
+   ]
+  },
+  {
+   "id": "pin_stick",
+   "th": "ด้ามกังหัน",
+   "en": "Pinwheel stick",
+   "group": "props",
+   "kind": "worn",
+   "tris": 304,
+   "outline_tris": 304,
+   "kb": 37,
+   "size": [
+    0.01,
+    0.05,
+    0.37
+   ]
+  },
+  {
+   "id": "pinwheel",
+   "th": "กังหันใบมะพร้าว",
+   "en": "Palm-leaf pinwheel",
+   "group": "props",
+   "kind": "props",
+   "tris": 2848,
+   "outline_tris": 2848,
+   "kb": 135,
+   "size": [
+    0.26,
+    0.05,
+    0.49
+   ]
+  },
+  {
+   "id": "pole_rest",
+   "th": "หมอนรองไม้",
+   "en": "Pole rest",
+   "group": "props",
+   "kind": "worn",
+   "tris": 369,
+   "outline_tris": 369,
+   "kb": 52,
+   "size": [
+    0.7,
+    0.06,
+    0.06
+   ]
+  },
+  {
+   "id": "police_cap",
+   "th": "หมวกตำรวจ (สวม)",
+   "en": "Toy police cap, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1456,
+   "outline_tris": 1456,
+   "kb": 71,
+   "size": [
+    0.37,
+    0.4,
+    0.13
+   ]
+  },
+  {
+   "id": "pop_gun",
+   "th": "ปืนโพละ",
+   "en": "Bamboo pop gun with seed pellets",
+   "group": "props",
+   "kind": "props",
+   "tris": 2948,
+   "outline_tris": 2948,
+   "kb": 185,
+   "size": [
+    0.59,
+    0.11,
+    0.05
+   ]
+  },
+  {
+   "id": "post_one",
+   "th": "หลักไม้",
+   "en": "Home post",
+   "group": "props",
+   "kind": "set",
+   "tris": 1915,
+   "outline_tris": 1915,
+   "kb": 160,
+   "size": [
+    0.16,
+    0.16,
+    0.95
+   ]
+  },
+  {
+   "id": "pot_hang",
+   "th": "หม้อแขวน",
+   "en": "Clay pot hanging from a cord (pivot at top)",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2188,
+   "outline_tris": 2188,
+   "kb": 113,
+   "size": [
+    0.23,
+    0.23,
+    0.62
+   ]
+  },
+  {
+   "id": "pot_line",
+   "th": "ราวแขวนหม้อ",
+   "en": "Hanging pot line",
+   "group": "props",
+   "kind": "set",
+   "tris": 5602,
+   "outline_tris": 5602,
+   "kb": 317,
+   "size": [
+    2.02,
+    0.22,
+    1.75
+   ]
+  },
+  {
+   "id": "pot_line_bare",
+   "th": "ราวแขวนหม้อ (ราวเปล่า)",
+   "en": "Hanging rail for pots",
+   "group": "props",
+   "kind": "set",
+   "tris": 2762,
+   "outline_tris": 2762,
+   "kb": 177,
+   "size": [
+    2.02,
+    0.12,
+    1.75
+   ]
+  },
+  {
+   "id": "prajiad_L",
+   "th": "ประเจียด (ผ้าผูกแขน)",
+   "en": "Prajiad boxing armband, L",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1104,
+   "outline_tris": 1104,
+   "kb": 56,
+   "size": [
+    0.06,
+    0.09,
+    0.08
+   ]
+  },
+  {
+   "id": "prajiad_R",
+   "th": "ประเจียด (ผ้าผูกแขน)",
+   "en": "Prajiad boxing armband, R",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1104,
+   "outline_tris": 1104,
+   "kb": 56,
+   "size": [
+    0.06,
+    0.09,
+    0.08
+   ]
+  },
+  {
+   "id": "pull_grip",
+   "th": "ไม้จับเชือก",
+   "en": "Pull-string grip",
+   "group": "props",
+   "kind": "worn",
+   "tris": 288,
+   "outline_tris": 288,
+   "kb": 58,
+   "size": [
+    0.07,
+    0.02,
+    0.02
+   ]
+  },
+  {
+   "id": "push_handle",
+   "th": "ด้ามวงล้อ",
+   "en": "Push-wheel fork, unit along +Z",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2072,
+   "outline_tris": 2072,
+   "kb": 120,
+   "size": [
+    0.17,
+    0.05,
+    0.62
+   ]
+  },
+  {
+   "id": "push_wheel",
+   "th": "วงล้อไม้มีด้าม",
+   "en": "Push-wheel disc, axle along X",
+   "group": "props",
+   "kind": "worn",
+   "tris": 3056,
+   "outline_tris": 3056,
+   "kb": 190,
+   "size": [
+    0.08,
+    0.24,
+    0.24
+   ]
+  },
+  {
+   "id": "rabbit_ears",
+   "th": "หูกระต่าย (สวม)",
+   "en": "Rabbit-ear headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2840,
+   "outline_tris": 2840,
+   "kb": 112,
+   "size": [
+    0.32,
+    0.31,
+    0.27
+   ]
+  },
+  {
+   "id": "rain_tree",
+   "th": "ต้นจามจุรี (ก้ามปู)",
+   "en": "Giant rain tree",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 60560,
+   "outline_tris": 16992,
+   "kb": 2872,
+   "size": [
+    10.47,
+    6.68,
+    8.35
+   ]
+  },
+  {
+   "id": "reeds",
+   "th": "ต้นธูปฤๅษี",
+   "en": "Cattail reeds",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1560,
+   "outline_tris": 1560,
+   "kb": 65,
+   "size": [
+    0.61,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "id": "relay_cloth",
+   "th": "ผ้าวิ่งเปี้ยว",
+   "en": "Relay cloths, red and blue",
+   "group": "props",
+   "kind": "props",
+   "tris": 2752,
+   "outline_tris": 2752,
+   "kb": 122,
+   "size": [
+    0.36,
+    0.26,
+    0.06
+   ]
+  },
+  {
+   "id": "relay_post",
+   "th": "หลักวิ่งเปี้ยว",
+   "en": "Wing priao post with flag",
+   "group": "props",
+   "kind": "props",
+   "tris": 3584,
+   "outline_tris": 3584,
+   "kb": 214,
+   "size": [
+    0.4,
+    0.21,
+    1.0
+   ]
+  },
+  {
+   "id": "rice_barn",
+   "th": "ยุ้งข้าว",
+   "en": "Rice barn",
+   "group": "environment",
+   "kind": "built",
+   "tris": 11880,
+   "outline_tris": 11880,
+   "kb": 886,
+   "size": [
+    3.14,
+    3.45,
+    3.97
+   ]
+  },
+  {
+   "id": "rice_clump",
+   "th": "กอข้าวเขียว",
+   "en": "Green rice clump",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 96,
+   "outline_tris": 96,
+   "kb": 7,
+   "size": [
+    0.18,
+    0.21,
+    0.4
+   ]
+  },
+  {
+   "id": "rice_gold",
+   "th": "กอข้าวรวงทอง",
+   "en": "Golden rice clump",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1996,
+   "outline_tris": 1996,
+   "kb": 98,
+   "size": [
+    0.48,
+    0.48,
+    0.39
+   ]
+  },
+  {
+   "id": "rice_mortar",
+   "th": "ครกตำข้าว",
+   "en": "Wooden rice mortar with pestles",
+   "group": "props",
+   "kind": "props",
+   "tris": 2976,
+   "outline_tris": 2976,
+   "kb": 165,
+   "size": [
+    0.73,
+    0.37,
+    0.95
+   ]
+  },
+  {
+   "id": "rice_stubble",
+   "th": "ตอซังข้าว",
+   "en": "Rice stubble",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 54,
+   "outline_tris": 54,
+   "kb": 5,
+   "size": [
+    0.08,
+    0.06,
+    0.11
+   ]
+  },
+  {
+   "id": "ring_l",
+   "th": "วงกลมบนพื้น",
+   "en": "Chalk ring r=1.25",
+   "group": "props",
+   "kind": "line",
+   "tris": 314,
+   "outline_tris": 0,
+   "kb": 13,
+   "size": [
+    2.54,
+    2.54,
+    0.0
+   ]
+  },
+  {
+   "id": "ring_m",
+   "th": "วงกลมบนพื้น",
+   "en": "Chalk ring r=0.8",
+   "group": "props",
+   "kind": "line",
+   "tris": 200,
+   "outline_tris": 0,
+   "kb": 9,
+   "size": [
+    1.64,
+    1.64,
+    0.0
+   ]
+  },
+  {
+   "id": "ring_s",
+   "th": "วงกลมบนพื้น",
+   "en": "Chalk ring r=0.45",
+   "group": "props",
+   "kind": "line",
+   "tris": 112,
+   "outline_tris": 0,
+   "kb": 5,
+   "size": [
+    0.94,
+    0.94,
+    0.0
+   ]
+  },
+  {
+   "id": "rock_a",
+   "th": "ก้อนหิน ๑",
+   "en": "Boulder",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 3104,
+   "outline_tris": 3104,
+   "kb": 153,
+   "size": [
+    1.31,
+    0.77,
+    0.56
+   ]
+  },
+  {
+   "id": "rock_b",
+   "th": "ก้อนหิน ๒",
+   "en": "Flat rock",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 1488,
+   "outline_tris": 1488,
+   "kb": 91,
+   "size": [
+    0.99,
+    0.71,
+    0.22
+   ]
+  },
+  {
+   "id": "rooster",
+   "th": "ไก่ชน",
+   "en": "Rooster",
+   "group": "environment",
+   "kind": "animal",
+   "tris": 9728,
+   "outline_tris": 9728,
+   "kb": 363,
+   "size": [
+    0.43,
+    0.68,
+    0.5
+   ]
+  },
+  {
+   "id": "rope_arc",
+   "th": "เชือกแกว่ง",
+   "en": "Swinging rope, 2.2 m span",
+   "group": "props",
+   "kind": "set",
+   "tris": 8100,
+   "outline_tris": 8100,
+   "kb": 396,
+   "size": [
+    2.21,
+    0.02,
+    0.62
+   ]
+  },
+  {
+   "id": "row_boat",
+   "th": "เรือพาย",
+   "en": "Wooden row boat",
+   "group": "environment",
+   "kind": "built",
+   "tris": 3704,
+   "outline_tris": 3704,
+   "kb": 222,
+   "size": [
+    2.69,
+    0.76,
+    0.51
+   ]
+  },
+  {
+   "id": "rubber_bands",
+   "th": "เป่ากบ (หนังยาง)",
+   "en": "Rubber bands for pao kop",
+   "group": "props",
+   "kind": "props",
+   "tris": 5616,
+   "outline_tris": 5616,
+   "kb": 276,
+   "size": [
+    0.2,
+    0.13,
+    0.05
+   ]
+  },
+  {
+   "id": "saba",
+   "th": "เล่นสะบ้า",
+   "en": "Saba seeds and stands",
+   "group": "props",
+   "kind": "props",
+   "tris": 10524,
+   "outline_tris": 10524,
+   "kb": 483,
+   "size": [
+    0.43,
+    0.3,
+    0.09
+   ]
+  },
+  {
+   "id": "saba_one",
+   "th": "ลูกสะบ้า",
+   "en": "Single saba seed",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1380,
+   "outline_tris": 1380,
+   "kb": 48,
+   "size": [
+    0.08,
+    0.08,
+    0.03
+   ]
+  },
+  {
+   "id": "sack",
+   "th": "วิ่งกระสอบ",
+   "en": "Rice sack for the sack race",
+   "group": "props",
+   "kind": "props",
+   "tris": 5076,
+   "outline_tris": 5076,
+   "kb": 265,
+   "size": [
+    0.38,
+    0.31,
+    0.43
+   ]
+  },
+  {
+   "id": "sack_worn",
+   "th": "กระสอบ (สวม)",
+   "en": "Sack worn to the waist",
+   "group": "props",
+   "kind": "worn",
+   "tris": 5076,
+   "outline_tris": 5076,
+   "kb": 265,
+   "size": [
+    0.38,
+    0.31,
+    0.44
+   ]
+  },
+  {
+   "id": "sala",
+   "th": "ศาลาไทย",
+   "en": "Riverside sala pavilion",
+   "group": "environment",
+   "kind": "built",
+   "tris": 22456,
+   "outline_tris": 22456,
+   "kb": 1360,
+   "size": [
+    4.1,
+    4.0,
+    4.64
+   ]
+  },
+  {
+   "id": "scarecrow",
+   "th": "หุ่นไล่กา",
+   "en": "Scarecrow",
+   "group": "environment",
+   "kind": "built",
+   "tris": 3614,
+   "outline_tris": 3614,
+   "kb": 235,
+   "size": [
+    1.36,
+    0.61,
+    1.53
+   ]
+  },
+  {
+   "id": "sea_boxing",
+   "th": "มวยทะเล",
+   "en": "Sea-boxing pole on trestles",
+   "group": "props",
+   "kind": "props",
+   "tris": 6992,
+   "outline_tris": 6992,
+   "kb": 384,
+   "size": [
+    2.1,
+    0.73,
+    0.95
+   ]
+  },
+  {
+   "id": "seed_one",
+   "th": "เม็ดมะขาม",
+   "en": "Single tamarind seed",
+   "group": "props",
+   "kind": "worn",
+   "tris": 120,
+   "outline_tris": 120,
+   "kb": 6,
+   "size": [
+    0.03,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "id": "seeds_scatter",
+   "th": "เม็ดมะขามโปรย",
+   "en": "Scattered tamarind seeds",
+   "group": "props",
+   "kind": "set",
+   "tris": 2040,
+   "outline_tris": 2040,
+   "kb": 71,
+   "size": [
+    0.32,
+    0.26,
+    0.01
+   ]
+  },
+  {
+   "id": "shield_held",
+   "th": "โล่ (ถือ)",
+   "en": "Round shield, grip at origin",
+   "group": "props",
+   "kind": "worn",
+   "tris": 3008,
+   "outline_tris": 3008,
+   "kb": 169,
+   "size": [
+    0.33,
+    0.33,
+    0.07
+   ]
+  },
+  {
+   "id": "shields",
+   "th": "โล่และดั้ง",
+   "en": "Round shield and tall shield",
+   "group": "props",
+   "kind": "props",
+   "tris": 4468,
+   "outline_tris": 4468,
+   "kb": 259,
+   "size": [
+    0.5,
+    0.23,
+    0.57
+   ]
+  },
+  {
+   "id": "signpost",
+   "th": "ป้ายไม้",
+   "en": "Wooden signpost",
+   "group": "environment",
+   "kind": "built",
+   "tris": 152,
+   "outline_tris": 152,
+   "kb": 56,
+   "size": [
+    0.92,
+    0.18,
+    1.3
+   ]
+  },
+  {
+   "id": "ski",
+   "th": "ไม้เรือบก (ข้างเดียว)",
+   "en": "Land-boat ski, single",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2136,
+   "outline_tris": 2136,
+   "kb": 149,
+   "size": [
+    0.11,
+    1.7,
+    0.09
+   ]
+  },
+  {
+   "id": "slingshot",
+   "th": "หนังสติ๊ก",
+   "en": "Slingshot with clay pellets",
+   "group": "props",
+   "kind": "props",
+   "tris": 3264,
+   "outline_tris": 3264,
+   "kb": 206,
+   "size": [
+    0.24,
+    0.22,
+    0.17
+   ]
+  },
+  {
+   "id": "slingshot_held",
+   "th": "หนังสติ๊ก (ยิง)",
+   "en": "Slingshot drawn, grip at origin",
+   "group": "props",
+   "kind": "worn",
+   "tris": 1116,
+   "outline_tris": 1116,
+   "kb": 114,
+   "size": [
+    0.09,
+    0.19,
+    0.18
+   ]
+  },
+  {
+   "id": "small_chair",
+   "th": "เก้าอี้ไม้เด็ก",
+   "en": "Small wooden chair",
+   "group": "props",
+   "kind": "set",
+   "tris": 1088,
+   "outline_tris": 1088,
+   "kb": 102,
+   "size": [
+    0.3,
+    0.29,
+    0.59
+   ]
+  },
+  {
+   "id": "small_tree",
+   "th": "ต้นไม้ (โพรงกระรอก)",
+   "en": "Little shade tree",
+   "group": "props",
+   "kind": "nature",
+   "tris": 12848,
+   "outline_tris": 3568,
+   "kb": 641,
+   "size": [
+    1.75,
+    1.56,
+    2.39
+   ]
+  },
+  {
+   "id": "smash_pot",
+   "th": "ปิดตาตีหม้อ",
+   "en": "Clay pot, stick and blindfold",
+   "group": "props",
+   "kind": "props",
+   "tris": 5316,
+   "outline_tris": 5316,
+   "kb": 318,
+   "size": [
+    0.59,
+    0.57,
+    0.19
+   ]
+  },
+  {
+   "id": "smash_pot_small",
+   "th": "หม้อดินใบเล็ก",
+   "en": "Small clay target pot",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2108,
+   "outline_tris": 2108,
+   "kb": 109,
+   "size": [
+    0.15,
+    0.15,
+    0.12
+   ]
+  },
+  {
+   "id": "smoke_puff",
+   "th": "ควัน",
+   "en": "Cannon smoke puff",
+   "group": "props",
+   "kind": "fx",
+   "tris": 5120,
+   "outline_tris": 5120,
+   "kb": 172,
+   "size": [
+    0.29,
+    0.19,
+    0.24
+   ]
+  },
+  {
+   "id": "snake_tail",
+   "th": "หางงู (งูกินหาง)",
+   "en": "Cloth snake tail",
+   "group": "props",
+   "kind": "props",
+   "tris": 1192,
+   "outline_tris": 1192,
+   "kb": 79,
+   "size": [
+    0.27,
+    0.12,
+    0.15
+   ]
+  },
+  {
+   "id": "spin_top",
+   "th": "ลูกข่าง",
+   "en": "Turned wooden top with cord",
+   "group": "props",
+   "kind": "props",
+   "tris": 720,
+   "outline_tris": 720,
+   "kb": 87,
+   "size": [
+    0.09,
+    0.09,
+    0.17
+   ]
+  },
+  {
+   "id": "spin_top_set",
+   "th": "เล่นลูกข่าง",
+   "en": "Tops with throwing cord",
+   "group": "props",
+   "kind": "props",
+   "tris": 11736,
+   "outline_tris": 11736,
+   "kb": 620,
+   "size": [
+    0.16,
+    0.37,
+    0.14
+   ]
+  },
+  {
+   "id": "spiral_board",
+   "th": "จูงนางเข้าห้อง",
+   "en": "Lead-the-lady spiral race board",
+   "group": "props",
+   "kind": "props",
+   "tris": 4424,
+   "outline_tris": 1628,
+   "kb": 260,
+   "size": [
+    0.33,
+    0.33,
+    0.05
+   ]
+  },
+  {
+   "id": "spirit_house",
+   "th": "ศาลพระภูมิ",
+   "en": "Spirit house",
+   "group": "environment",
+   "kind": "built",
+   "tris": 7952,
+   "outline_tris": 7952,
+   "kb": 429,
+   "size": [
+    0.62,
+    1.21,
+    1.9
+   ]
+  },
+  {
+   "id": "splash",
+   "th": "น้ำกระเซ็น",
+   "en": "Water splash",
+   "group": "props",
+   "kind": "fx",
+   "tris": 2752,
+   "outline_tris": 2320,
+   "kb": 112,
+   "size": [
+    0.67,
+    0.66,
+    0.43
+   ]
+  },
+  {
+   "id": "stepping_stones",
+   "th": "ทางหินแผ่น",
+   "en": "Stepping stones",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 7584,
+   "outline_tris": 7584,
+   "kb": 337,
+   "size": [
+    2.54,
+    0.61,
+    0.09
+   ]
+  },
+  {
+   "id": "stick",
+   "th": "ไม้ตี",
+   "en": "Hitting stick",
+   "group": "props",
+   "kind": "worn",
+   "tris": 340,
+   "outline_tris": 340,
+   "kb": 59,
+   "size": [
+    0.04,
+    0.04,
+    0.55
+   ]
+  },
+  {
+   "id": "stick_long",
+   "th": "ไม้พลอง",
+   "en": "Quarterstaff, centred",
+   "group": "props",
+   "kind": "worn",
+   "tris": 696,
+   "outline_tris": 696,
+   "kb": 86,
+   "size": [
+    0.03,
+    0.03,
+    1.08
+   ]
+  },
+  {
+   "id": "stilt",
+   "th": "ไม้โถกเถก (ข้างเดียว)",
+   "en": "Bamboo stilt, single",
+   "group": "props",
+   "kind": "props",
+   "tris": 2204,
+   "outline_tris": 2204,
+   "kb": 119,
+   "size": [
+    0.06,
+    0.14,
+    0.88
+   ]
+  },
+  {
+   "id": "stilt_house",
+   "th": "เรือนไทยใต้ถุนสูง",
+   "en": "Thai stilt house",
+   "group": "environment",
+   "kind": "built",
+   "tris": 42798,
+   "outline_tris": 42798,
+   "kb": 2455,
+   "size": [
+    5.34,
+    6.84,
+    5.7
+   ]
+  },
+  {
+   "id": "stilt_house_thatch",
+   "th": "บ้านมุงจาก",
+   "en": "Thatched country house",
+   "group": "environment",
+   "kind": "built",
+   "tris": 42690,
+   "outline_tris": 42690,
+   "kb": 2466,
+   "size": [
+    4.44,
+    6.44,
+    4.85
+   ]
+  },
+  {
+   "id": "stilts_pair",
+   "th": "เดินโถกเถก / โก๋งเก๋ง",
+   "en": "Bamboo stilts, pair",
+   "group": "props",
+   "kind": "props",
+   "tris": 4408,
+   "outline_tris": 4408,
+   "kb": 215,
+   "size": [
+    0.24,
+    0.14,
+    0.88
+   ]
+  },
+  {
+   "id": "string",
+   "th": "เชือกป่าน (ยืดได้)",
+   "en": "Unit string along +Z (scale Z)",
+   "group": "props",
+   "kind": "set",
+   "tris": 20,
+   "outline_tris": 0,
+   "kb": 2,
+   "size": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "sugar_cane",
+   "th": "กออ้อย",
+   "en": "Sugar cane",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 4448,
+   "outline_tris": 4448,
+   "kb": 224,
+   "size": [
+    1.24,
+    1.29,
+    2.92
+   ]
+  },
+  {
+   "id": "sugar_palm",
+   "th": "ต้นตาลโตนด",
+   "en": "Sugar palm",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 11988,
+   "outline_tris": 6684,
+   "kb": 474,
+   "size": [
+    3.68,
+    3.9,
+    7.08
+   ]
+  },
+  {
+   "id": "swing",
+   "th": "โล้ชิงช้า",
+   "en": "Rope-and-plank swing",
+   "group": "props",
+   "kind": "props",
+   "tris": 9572,
+   "outline_tris": 9572,
+   "kb": 510,
+   "size": [
+    0.42,
+    0.13,
+    1.5
+   ]
+  },
+  {
+   "id": "swing_frame",
+   "th": "เสาชิงช้า",
+   "en": "Bamboo swing frame",
+   "group": "props",
+   "kind": "set",
+   "tris": 5020,
+   "outline_tris": 5020,
+   "kb": 306,
+   "size": [
+    2.2,
+    1.13,
+    2.01
+   ]
+  },
+  {
+   "id": "swing_seat",
+   "th": "ที่นั่งชิงช้า",
+   "en": "Swing seat with ropes (pivot at top)",
+   "group": "props",
+   "kind": "set",
+   "tris": 7740,
+   "outline_tris": 7740,
+   "kb": 419,
+   "size": [
+    0.44,
+    0.15,
+    1.61
+   ]
+  },
+  {
+   "id": "takraw",
+   "th": "ลูกตะกร้อ",
+   "en": "Rattan takraw ball",
+   "group": "props",
+   "kind": "props",
+   "tris": 13320,
+   "outline_tris": 13320,
+   "kb": 647,
+   "size": [
+    0.13,
+    0.13,
+    0.13
+   ]
+  },
+  {
+   "id": "takraw_hoop",
+   "th": "ห่วงชัยตะกร้อลอดห่วง",
+   "en": "Three-ring takraw hoop with net",
+   "group": "props",
+   "kind": "props",
+   "tris": 12964,
+   "outline_tris": 12964,
+   "kb": 576,
+   "size": [
+    0.44,
+    0.39,
+    0.84
+   ]
+  },
+  {
+   "id": "takraw_net",
+   "th": "ตาข่ายตะกร้อ",
+   "en": "Takraw net with bamboo posts",
+   "group": "props",
+   "kind": "set",
+   "tris": 7382,
+   "outline_tris": 7382,
+   "kb": 376,
+   "size": [
+    0.08,
+    2.18,
+    1.3
+   ]
+  },
+  {
+   "id": "takraw_ring_high",
+   "th": "ห่วงตะกร้อแขวน",
+   "en": "Hanging takraw hoop on a pole",
+   "group": "props",
+   "kind": "set",
+   "tris": 4906,
+   "outline_tris": 4906,
+   "kb": 254,
+   "size": [
+    0.84,
+    0.33,
+    2.25
+   ]
+  },
+  {
+   "id": "tangte_chalk",
+   "th": "ช่องตั้งเต",
+   "en": "Hopscotch chalk grid (ground decal)",
+   "group": "props",
+   "kind": "props",
+   "tris": 2384,
+   "outline_tris": 0,
+   "kb": 88,
+   "size": [
+    0.57,
+    1.89,
+    0.0
+   ]
+  },
+  {
+   "id": "taro",
+   "th": "ต้นบอน",
+   "en": "Elephant-ear taro",
+   "group": "environment",
+   "kind": "nature",
+   "tris": 3984,
+   "outline_tris": 3984,
+   "kb": 154,
+   "size": [
+    1.15,
+    1.13,
+    0.77
+   ]
+  },
+  {
+   "id": "ti_court",
+   "th": "สนามตี่จับ",
+   "en": "Ti chap court",
+   "group": "props",
+   "kind": "line",
+   "tris": 524,
+   "outline_tris": 0,
+   "kb": 21,
+   "size": [
+    3.46,
+    2.15,
+    0.0
+   ]
+  },
+  {
+   "id": "tiger_ears",
+   "th": "หูเสือ (สวม)",
+   "en": "Tiger-ear headband, worn",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2024,
+   "outline_tris": 2024,
+   "kb": 80,
+   "size": [
+    0.32,
+    0.31,
+    0.13
+   ]
+  },
+  {
+   "id": "tiger_pig_board",
+   "th": "เสือกินหมู / เสือตกถัง",
+   "en": "Tiger-and-pigs board game",
+   "group": "props",
+   "kind": "props",
+   "tris": 14732,
+   "outline_tris": 13004,
+   "kb": 629,
+   "size": [
+    0.32,
+    0.32,
+    0.06
+   ]
+  },
+  {
+   "id": "tile_marker",
+   "th": "เบี้ยตั้งเต",
+   "en": "Hopscotch tile marker",
+   "group": "props",
+   "kind": "props",
+   "tris": 68,
+   "outline_tris": 68,
+   "kb": 29,
+   "size": [
+    0.08,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "id": "tin_car",
+   "th": "รถกระป๋อง",
+   "en": "Tin-can pull car",
+   "group": "props",
+   "kind": "props",
+   "tris": 6780,
+   "outline_tris": 6780,
+   "kb": 295,
+   "size": [
+    0.34,
+    0.15,
+    0.11
+   ]
+  },
+  {
+   "id": "tin_car_only",
+   "th": "รถกระป๋อง (ไม่มีเชือก)",
+   "en": "Tin-can car without string",
+   "group": "props",
+   "kind": "worn",
+   "tris": 3930,
+   "outline_tris": 3930,
+   "kb": 159,
+   "size": [
+    0.16,
+    0.11,
+    0.11
+   ]
+  },
+  {
+   "id": "toey_court",
+   "th": "สนามเตย (ตี่ล่องหน)",
+   "en": "Toey grid court",
+   "group": "props",
+   "kind": "line",
+   "tris": 680,
+   "outline_tris": 0,
+   "kb": 27,
+   "size": [
+    3.05,
+    2.05,
+    0.0
+   ]
+  },
+  {
+   "id": "top_one",
+   "th": "ลูกข่าง (หมุน)",
+   "en": "Single spinning top",
+   "group": "props",
+   "kind": "worn",
+   "tris": 720,
+   "outline_tris": 720,
+   "kb": 87,
+   "size": [
+    0.09,
+    0.09,
+    0.17
+   ]
+  },
+  {
+   "id": "toy_ball",
+   "th": "ลูกบอลยาง",
+   "en": "Striped rubber ball (origin at centre)",
+   "group": "props",
+   "kind": "set",
+   "tris": 1520,
+   "outline_tris": 1520,
+   "kb": 58,
+   "size": [
+    0.2,
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "id": "toy_kitchen",
+   "th": "หม้อข้าวหม้อแกง (เล่นขายของ)",
+   "en": "Toy clay kitchen set",
+   "group": "props",
+   "kind": "props",
+   "tris": 6184,
+   "outline_tris": 6184,
+   "kb": 374,
+   "size": [
+    0.33,
+    0.22,
+    0.18
+   ]
+  },
+  {
+   "id": "tree_stump",
+   "th": "ตอไม้",
+   "en": "Tree stump",
+   "group": "props",
+   "kind": "set",
+   "tris": 1126,
+   "outline_tris": 1126,
+   "kb": 195,
+   "size": [
+    0.62,
+    0.65,
+    0.35
+   ]
+  },
+  {
+   "id": "tug_line",
+   "th": "เชือกชักเย่อ (ตึง)",
+   "en": "Tug rope, taut, 3.6 m",
+   "group": "props",
+   "kind": "worn",
+   "tris": 6356,
+   "outline_tris": 6356,
+   "kb": 318,
+   "size": [
+    3.62,
+    0.06,
+    0.18
+   ]
+  },
+  {
+   "id": "tug_rope",
+   "th": "ชักเย่อ",
+   "en": "Tug-of-war rope with centre cloth",
+   "group": "props",
+   "kind": "props",
+   "tris": 7344,
+   "outline_tris": 7344,
+   "kb": 363,
+   "size": [
+    3.36,
+    0.21,
+    0.07
+   ]
+  },
+  {
+   "id": "tumbler_0",
+   "th": "ตุ๊กตาล้มลุก (ตัวเดียว)",
+   "en": "Tumbler doll 1",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2142,
+   "outline_tris": 2142,
+   "kb": 81,
+   "size": [
+    0.14,
+    0.14,
+    0.22
+   ]
+  },
+  {
+   "id": "tumbler_1",
+   "th": "ตุ๊กตาล้มลุก (ตัวเดียว)",
+   "en": "Tumbler doll 2",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2142,
+   "outline_tris": 2142,
+   "kb": 81,
+   "size": [
+    0.12,
+    0.12,
+    0.18
+   ]
+  },
+  {
+   "id": "tumbler_2",
+   "th": "ตุ๊กตาล้มลุก (ตัวเดียว)",
+   "en": "Tumbler doll 3",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2142,
+   "outline_tris": 2142,
+   "kb": 81,
+   "size": [
+    0.1,
+    0.1,
+    0.15
+   ]
+  },
+  {
+   "id": "tumbler_dolls",
+   "th": "ตุ๊กตาล้มลุก",
+   "en": "Tumbling dolls",
+   "group": "props",
+   "kind": "props",
+   "tris": 6426,
+   "outline_tris": 6426,
+   "kb": 238,
+   "size": [
+    0.18,
+    0.17,
+    0.16
+   ]
+  },
+  {
+   "id": "tung",
+   "th": "ตุงล้านนา",
+   "en": "Lanna tung banner",
+   "group": "environment",
+   "kind": "festival",
+   "tris": 2510,
+   "outline_tris": 2510,
+   "kb": 185,
+   "size": [
+    0.69,
+    0.06,
+    2.72
+   ]
+  },
+  {
+   "id": "twig",
+   "th": "ไม้หึ่งสั้น",
+   "en": "Short tip-cat stick",
+   "group": "props",
+   "kind": "worn",
+   "tris": 216,
+   "outline_tris": 216,
+   "kb": 55,
+   "size": [
+    0.18,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "id": "twisted_cloth",
+   "th": "ลูกตูม (มอญซ่อนผ้า)",
+   "en": "Twisted cloth for Mon Son Pha",
+   "group": "props",
+   "kind": "props",
+   "tris": 3404,
+   "outline_tris": 3404,
+   "kb": 176,
+   "size": [
+    0.45,
+    0.12,
+    0.07
+   ]
+  },
+  {
+   "id": "ubosot",
+   "th": "อุโบสถ (วัด)",
+   "en": "Temple ordination hall",
+   "group": "environment",
+   "kind": "temple",
+   "tris": 31820,
+   "outline_tris": 31820,
+   "kb": 1702,
+   "size": [
+    7.9,
+    5.61,
+    6.1
+   ]
+  },
+  {
+   "id": "water_jar",
+   "th": "โอ่งมังกรกับขัน",
+   "en": "Dragon water jar with dipper",
+   "group": "environment",
+   "kind": "built",
+   "tris": 4340,
+   "outline_tris": 4340,
+   "kb": 266,
+   "size": [
+    0.84,
+    0.84,
+    0.76
+   ]
+  },
+  {
+   "id": "watermelons",
+   "th": "แตงโม (ขายแตงโม)",
+   "en": "Watermelons",
+   "group": "props",
+   "kind": "props",
+   "tris": 3494,
+   "outline_tris": 3494,
+   "kb": 142,
+   "size": [
+    0.41,
+    0.28,
+    0.24
+   ]
+  },
+  {
+   "id": "wheel_toy",
+   "th": "กลิ้งวงล้อไม้",
+   "en": "Wooden push wheel on a stick",
+   "group": "props",
+   "kind": "props",
+   "tris": 5368,
+   "outline_tris": 5368,
+   "kb": 321,
+   "size": [
+    0.18,
+    0.66,
+    0.59
+   ]
+  },
+  {
+   "id": "wooden_bridge",
+   "th": "สะพานไม้ข้ามคลอง",
+   "en": "Canal foot-bridge",
+   "group": "environment",
+   "kind": "built",
+   "tris": 4548,
+   "outline_tris": 4548,
+   "kb": 291,
+   "size": [
+    3.75,
+    1.06,
+    1.49
+   ]
+  },
+  {
+   "id": "wot",
+   "th": "โหวด",
+   "en": "Wot, Isaan pan pipe",
+   "group": "props",
+   "kind": "props",
+   "tris": 2172,
+   "outline_tris": 2172,
+   "kb": 134,
+   "size": [
+    0.21,
+    0.24,
+    0.09
+   ]
+  },
+  {
+   "id": "wot_up",
+   "th": "โหวด (ตั้ง)",
+   "en": "Wot pan pipe, upright",
+   "group": "props",
+   "kind": "worn",
+   "tris": 2172,
+   "outline_tris": 2172,
+   "kb": 134,
+   "size": [
+    0.07,
+    0.07,
+    0.31
+   ]
+  },
+  {
+   "id": "woven_fish_mobile",
+   "th": "ปลาตะเพียนใบลาน",
+   "en": "Woven palm-leaf fish mobile",
+   "group": "props",
+   "kind": "props",
+   "tris": 21848,
+   "outline_tris": 21848,
+   "kb": 1012,
+   "size": [
+    0.36,
+    0.07,
+    0.48
+   ]
+  }
+ ],
+ "kids": [
+  {
+   "id": "Juk",
+   "th": "จุก",
+   "en": "Topknot boy in red wrap"
+  },
+  {
+   "id": "Klae",
+   "th": "แกละ",
+   "en": "Two-tuft boy in green wrap"
+  },
+  {
+   "id": "Ko",
+   "th": "โก๊ะ",
+   "en": "Single-tuft boy in indigo shirt"
+  },
+  {
+   "id": "Pia",
+   "th": "เปีย",
+   "en": "Girl with plaits, purple wrap"
+  },
+  {
+   "id": "Mali",
+   "th": "มะลิ",
+   "en": "Topknot girl in pink sash"
+  },
+  {
+   "id": "Kaew",
+   "th": "แก้ว",
+   "en": "Northern girl in teenjok skirt"
+  },
+  {
+   "id": "Thong",
+   "th": "ทอง",
+   "en": "Short-haired boy in teal shirt"
+  },
+  {
+   "id": "Suda",
+   "th": "สุดา",
+   "en": "Bobbed-hair girl in yellow top"
+  },
+  {
+   "id": "Aisha",
+   "th": "ไอชา",
+   "en": "Southern girl in batik and hijab"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "th": "ยืนนิ่ง",
+   "en": "Idle",
+   "sec": 3.0
+  },
+  {
+   "id": "walk",
+   "th": "เดิน",
+   "en": "Walk",
+   "sec": 0.9
+  },
+  {
+   "id": "run",
+   "th": "วิ่ง",
+   "en": "Run",
+   "sec": 0.6
+  },
+  {
+   "id": "cheer",
+   "th": "กระโดดเชียร์",
+   "en": "Cheer",
+   "sec": 0.8
+  },
+  {
+   "id": "clap",
+   "th": "ปรบมือ",
+   "en": "Clap",
+   "sec": 0.6
+  },
+  {
+   "id": "sit",
+   "th": "นั่งขัดสมาธิ",
+   "en": "Sit cross-legged",
+   "sec": 3.0
+  },
+  {
+   "id": "sit_play",
+   "th": "นั่งเล่นกับพื้น",
+   "en": "Sit and play on the ground",
+   "sec": 1.6
+  },
+  {
+   "id": "side_sit",
+   "th": "นั่งพับเพียบ",
+   "en": "Polite side sit",
+   "sec": 3.0
+  },
+  {
+   "id": "squat",
+   "th": "นั่งยอง",
+   "en": "Squat",
+   "sec": 2.0
+  },
+  {
+   "id": "squat_play",
+   "th": "นั่งยองเล่น",
+   "en": "Squat and flick",
+   "sec": 1.4
+  },
+  {
+   "id": "kneel",
+   "th": "คุกเข่า",
+   "en": "Kneel",
+   "sec": 2.0
+  },
+  {
+   "id": "tug",
+   "th": "ดึงชักเย่อ",
+   "en": "Tug of war",
+   "sec": 1.2
+  },
+  {
+   "id": "kala_walk",
+   "th": "เดินกะลา",
+   "en": "Coconut-shell walk",
+   "sec": 0.9
+  },
+  {
+   "id": "stilt_walk",
+   "th": "เดินไม้โถกเถก",
+   "en": "Stilt walk",
+   "sec": 1.3
+  },
+  {
+   "id": "horse_run",
+   "th": "ขี่ม้าก้านกล้วย",
+   "en": "Banana-horse gallop",
+   "sec": 0.62
+  },
+  {
+   "id": "hoop_run",
+   "th": "วิ่งตีลูกล้อ",
+   "en": "Hoop run",
+   "sec": 0.6
+  },
+  {
+   "id": "throw",
+   "th": "โยน",
+   "en": "Throw overarm",
+   "sec": 1.4
+  },
+  {
+   "id": "toss_up",
+   "th": "โยนขึ้นรับ",
+   "en": "Underhand toss",
+   "sec": 1.2
+  },
+  {
+   "id": "kick",
+   "th": "เตะตะกร้อ",
+   "en": "Takraw inside kick",
+   "sec": 1.1
+  },
+  {
+   "id": "hop",
+   "th": "กระโดดขาเดียว",
+   "en": "One-leg hop",
+   "sec": 0.7
+  },
+  {
+   "id": "jump",
+   "th": "กระโดดเชือก",
+   "en": "Rope jump",
+   "sec": 0.9
+  },
+  {
+   "id": "sack_hop",
+   "th": "กระโดดกระสอบ",
+   "en": "Sack hop",
+   "sec": 0.7
+  },
+  {
+   "id": "rope_turn",
+   "th": "แกว่งเชือก",
+   "en": "Turn the long rope",
+   "sec": 0.9
+  },
+  {
+   "id": "kite",
+   "th": "ชักว่าว",
+   "en": "Fly a kite",
+   "sec": 2.4
+  },
+  {
+   "id": "arch",
+   "th": "ทำซุ้ม",
+   "en": "Bridge arch",
+   "sec": 1.6
+  },
+  {
+   "id": "chain",
+   "th": "เกาะเอวเดินตามกัน",
+   "en": "Hold waist and follow",
+   "sec": 0.9
+  },
+  {
+   "id": "hands_ring",
+   "th": "จับมือเป็นวง",
+   "en": "Hold hands in a ring",
+   "sec": 1.1
+  },
+  {
+   "id": "sneak",
+   "th": "ย่องแอบ",
+   "en": "Sneak",
+   "sec": 1.4
+  },
+  {
+   "id": "cover_eyes",
+   "th": "ปิดตานับ",
+   "en": "Cover eyes and count",
+   "sec": 2.0
+  },
+  {
+   "id": "blind_walk",
+   "th": "คลำทาง",
+   "en": "Blindfold groping walk",
+   "sec": 1.6
+  },
+  {
+   "id": "swing_stick",
+   "th": "เงื้อไม้ตี",
+   "en": "Raise and swing a stick",
+   "sec": 1.6
+  },
+  {
+   "id": "box_guard",
+   "th": "ตั้งการ์ดมวย",
+   "en": "Boxing guard and jab",
+   "sec": 1.2
+  },
+  {
+   "id": "row",
+   "th": "พายเรือ",
+   "en": "Paddle a boat",
+   "sec": 1.3
+  },
+  {
+   "id": "spin_cast",
+   "th": "ขว้างลูกข่าง",
+   "en": "Throw a top",
+   "sec": 1.5
+  },
+  {
+   "id": "point",
+   "th": "ชี้",
+   "en": "Point and count",
+   "sec": 1.4
+  },
+  {
+   "id": "lie_shout",
+   "th": "นอนคว่ำดู",
+   "en": "Lie on tummy and watch",
+   "sec": 2.0
+  },
+  {
+   "id": "ride_back",
+   "th": "ขี่คอ/ขี่หลัง",
+   "en": "Piggyback rider",
+   "sec": 1.2
+  },
+  {
+   "id": "carry_back",
+   "th": "ให้ขี่หลัง",
+   "en": "Piggyback carrier",
+   "sec": 0.9
+  },
+  {
+   "id": "ram_wong",
+   "th": "รำวง",
+   "en": "Ram wong dance",
+   "sec": 2.4
+  },
+  {
+   "id": "ram_walk",
+   "th": "รำวง (เดินรำ)",
+   "en": "Ram wong, dancing forward",
+   "sec": 2.4
+  },
+  {
+   "id": "drum",
+   "th": "ตีกลอง",
+   "en": "Beat the drum",
+   "sec": 0.7
+  },
+  {
+   "id": "climb",
+   "th": "ปีนเสา",
+   "en": "Climb a pole",
+   "sec": 1.4
+  },
+  {
+   "id": "slip",
+   "th": "ตกน้ำ/หงายหลัง",
+   "en": "Tumble backwards",
+   "sec": 1.6
+  },
+  {
+   "id": "swing_ride",
+   "th": "โล้ชิงช้า",
+   "en": "Ride a swing",
+   "sec": 2.2
+  },
+  {
+   "id": "wai",
+   "th": "ไหว้",
+   "en": "Wai greeting",
+   "sec": 2.6
+  },
+  {
+   "id": "hide",
+   "th": "หมอบซ่อน",
+   "en": "Crouch and hide",
+   "sec": 2.2
+  },
+  {
+   "id": "sit_edge",
+   "th": "นั่งห้อยขา",
+   "en": "Sit on an edge",
+   "sec": 2.4
+  }
+ ]
+}
