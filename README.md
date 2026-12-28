@@ -7,12 +7,15 @@ Original 3D models for games.
 | [capybara](capybara) | Three rigged and animated cartoon capybaras: adult, pup and chonk |
 | [animals](animals) | Thai elephant and swamp buffalo, each in a realistic and a cel-shaded cartoon version: rigged, animated, three levels of detail |
 | [thai-games](thai-games) | 96 Thai traditional games (การละเล่นไทย) as animated cel-shaded sets: 9 rigged kids with 47 moves, 270 props and scenery pieces, a browser viewer, and toon shaders for three.js, Godot and Unity |
+| [dogs-and-cats](dogs-and-cats) | 404 dog breeds and 106 cat breeds, each realistic and cel-shaded cartoon: 1,020 models, all rigged, 40 behaviours each, two levels of detail, with a browser viewer |
 
 ![The three capybaras](capybara/previews/capybaras.png)
 
 ![The elephants and buffaloes](animals/renders/lineup.jpg)
 
 ![Thai traditional games in a village yard](thai-games/renders/hero/village.webp)
+
+![Dogs and cats in both styles](dogs-and-cats/renders/lineup.jpg)
 
 ## Licence
 
