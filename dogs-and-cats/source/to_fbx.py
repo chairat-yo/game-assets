@@ -9,6 +9,9 @@ for f in files:
         if x not in rig and x not in mesh and x.type=='MESH': bpy.data.objects.remove(x)       # the importer's own bone shape
     for i in bpy.data.images:
         if i.packed_file and i.size[0]: e={'JPEG':'jpg','PNG':'png'}.get(i.file_format,'png'); i.filepath_raw=os.path.join(o,'%s_%s.%s'%(n,i.name.split('.')[0],e)); i.save()
+    for x in mesh:
+        if x.name not in bpy.context.view_layer.objects: bpy.context.scene.collection.objects.link(x)       # Blender puts LOD1 into a switched-off collection, and the exporter would leave it out
+    bpy.context.view_layer.update()
     for x in bpy.data.objects: x.hide_set(False); x.hide_viewport=False
     bpy.ops.export_scene.fbx(filepath=os.path.join(o,n+'.fbx'),object_types={'ARMATURE','MESH'},add_leaf_bones=False,bake_anim=True,bake_anim_use_all_actions=True,bake_anim_use_nla_strips=False,bake_anim_force_startend_keying=True,bake_anim_simplify_factor=0.,colors_type='SRGB',path_mode='RELATIVE',use_armature_deform_only=False,mesh_smooth_type='FACE')
     print('%s: %d meshes %s, %d bones, %d clips, %.1f MB'%(n,len(mesh),[(x.name,len(x.data.polygons)) for x in mesh],len(rig[0].data.bones),len(bpy.data.actions),os.path.getsize(os.path.join(o,n+'.fbx'))/1e6),flush=True)
