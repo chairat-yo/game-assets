@@ -22,7 +22,10 @@ A breed is a line of numbers and coat layers in `pets/breeds_dogs.py` or `pets/b
 
 The scripts are Bash scripts; Git Bash on Windows runs them. Python comes from Blender 5.3 (it brings numpy and image writing);
 set `BLENDER` if Blender is not where `blender.sh` expects it, and see `py.sh`. Blender itself never opens for a normal build.
-Written and tested on Windows on Arm; on another processor rebuild `kern` for it (`kern/build.sh`, needs Rust).
+Written and tested on Windows on Arm only.
+
+**First, once:** compile the Rust part, because `kern.dll` is not in the repository. `kern/build.sh` does it on Windows on Arm (needs Rust and the
+Visual Studio build tools). On an Intel or AMD PC run `cargo build --release` in `kern` from a normal command prompt instead; that has not been tried.
 
 ```bash
 ./py.sh build.py                                        # every breed in both styles into ../models (hours)
