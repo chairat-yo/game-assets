@@ -1,0 +1,6 @@
+# work files of the build, several gigabytes
+source/work/
+source/kern/target/
+__pycache__/
+*.pyc
+*.blend1

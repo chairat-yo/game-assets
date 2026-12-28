@@ -5,8 +5,11 @@ Original 3D models for games.
 | Folder | Contents |
 |---|---|
 | [capybara](capybara) | Three rigged and animated cartoon capybaras: adult, pup and chonk |
+| [animals](animals) | Thai elephant and swamp buffalo, each in a realistic and a cel-shaded cartoon version: rigged, animated, three levels of detail |
 
 ![The three capybaras](capybara/previews/capybaras.png)
+
+![The elephants and buffaloes](animals/renders/lineup.jpg)
 
 ## Licence
 

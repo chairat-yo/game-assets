@@ -1,0 +1,89 @@
+{
+ "key": "elephant",
+ "name": "Elephant",
+ "thai": "ช้างไทย",
+ "style": "realistic",
+ "height": 2.846,
+ "length": 3.904,
+ "width": 1.51,
+ "tris": [
+  79488,
+  18776,
+  4594
+ ],
+ "bones": 63,
+ "clips": {
+  "Idle": {
+   "seconds": 8.0,
+   "loop": true
+  },
+  "Walk": {
+   "seconds": 1.7,
+   "loop": true,
+   "speed": 1.038
+  },
+  "Run": {
+   "seconds": 0.9333,
+   "loop": true,
+   "speed": 3.02
+  },
+  "Eat": {
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Trumpet": {
+   "seconds": 3.0,
+   "loop": false
+  },
+  "Attack": {
+   "seconds": 1.7,
+   "loop": false
+  },
+  "Hit": {
+   "seconds": 0.9333,
+   "loop": false
+  },
+  "Death": {
+   "seconds": 3.6,
+   "loop": false
+  }
+ },
+ "sockets": {
+  "Seat": [
+   "Socket_Seat",
+   [
+    0.0,
+    2.652,
+    1.18
+   ]
+  ],
+  "TrunkTip": [
+   "Socket_TrunkTip",
+   [
+    0.0,
+    0.12,
+    1.89
+   ]
+  ],
+  "Mouth": [
+   "Socket_Mouth",
+   [
+    0.0,
+    1.34,
+    1.64
+   ]
+  ]
+ },
+ "materials": [
+  "M_elephant_Head",
+  "M_elephant_Body",
+  "M_elephant_Hair"
+ ],
+ "files_mb": {
+  "elephant_LOD0.glb": 26.2,
+  "elephant_LOD1.glb": 7.5,
+  "elephant_LOD2.glb": 2.5,
+  "elephant.fbx": 12.0,
+  "elephant.blend": 6.7
+ }
+}

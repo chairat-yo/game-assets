@@ -1,0 +1,346 @@
+{
+ "units": "metres",
+ "up": "+Y",
+ "forward": "+Z",
+ "fps": 30,
+ "animals": [
+  {
+   "key": "elephant",
+   "name": "Elephant",
+   "thai": "ช้างไทย",
+   "style": "realistic",
+   "height": 2.846,
+   "length": 3.904,
+   "width": 1.51,
+   "tris": [
+    79488,
+    18776,
+    4594
+   ],
+   "bones": 63,
+   "clips": {
+    "Idle": {
+     "seconds": 8.0,
+     "loop": true
+    },
+    "Walk": {
+     "seconds": 1.7,
+     "loop": true,
+     "speed": 1.038
+    },
+    "Run": {
+     "seconds": 0.9333,
+     "loop": true,
+     "speed": 3.02
+    },
+    "Eat": {
+     "seconds": 6.0,
+     "loop": true
+    },
+    "Trumpet": {
+     "seconds": 3.0,
+     "loop": false
+    },
+    "Attack": {
+     "seconds": 1.7,
+     "loop": false
+    },
+    "Hit": {
+     "seconds": 0.9333,
+     "loop": false
+    },
+    "Death": {
+     "seconds": 3.6,
+     "loop": false
+    }
+   },
+   "sockets": {
+    "Seat": [
+     "Socket_Seat",
+     [
+      0.0,
+      2.652,
+      1.18
+     ]
+    ],
+    "TrunkTip": [
+     "Socket_TrunkTip",
+     [
+      0.0,
+      0.12,
+      1.89
+     ]
+    ],
+    "Mouth": [
+     "Socket_Mouth",
+     [
+      0.0,
+      1.34,
+      1.64
+     ]
+    ]
+   },
+   "materials": [
+    "M_elephant_Head",
+    "M_elephant_Body",
+    "M_elephant_Hair"
+   ],
+   "files_mb": {
+    "elephant_LOD0.glb": 26.2,
+    "elephant_LOD1.glb": 7.5,
+    "elephant_LOD2.glb": 2.5,
+    "elephant.fbx": 12.0,
+    "elephant.blend": 6.7
+   }
+  },
+  {
+   "key": "buffalo",
+   "name": "Buffalo",
+   "thai": "ควายไทย",
+   "style": "realistic",
+   "height": 1.626,
+   "length": 2.417,
+   "width": 1.067,
+   "tris": [
+    122878,
+    18840,
+    4500
+   ],
+   "bones": 51,
+   "clips": {
+    "Idle": {
+     "seconds": 8.0,
+     "loop": true
+    },
+    "Walk": {
+     "seconds": 1.2667,
+     "loop": true,
+     "speed": 0.984
+    },
+    "Run": {
+     "seconds": 0.5667,
+     "loop": true,
+     "speed": 4.073
+    },
+    "Graze": {
+     "seconds": 6.0,
+     "loop": true
+    },
+    "Bellow": {
+     "seconds": 3.0,
+     "loop": false
+    },
+    "Attack": {
+     "seconds": 1.3333,
+     "loop": false
+    },
+    "Hit": {
+     "seconds": 0.7333,
+     "loop": false
+    },
+    "Death": {
+     "seconds": 3.6,
+     "loop": false
+    }
+   },
+   "sockets": {
+    "Seat": [
+     "Socket_Seat",
+     [
+      0.0,
+      1.332,
+      0.1
+     ]
+    ],
+    "Mouth": [
+     "Socket_Mouth",
+     [
+      0.0,
+      0.902,
+      1.431
+     ]
+    ]
+   },
+   "materials": [
+    "M_buffalo_Head",
+    "M_buffalo_Body",
+    "M_buffalo_Hair"
+   ],
+   "files_mb": {
+    "buffalo_LOD0.glb": 37.5,
+    "buffalo_LOD1.glb": 8.0,
+    "buffalo_LOD2.glb": 2.5,
+    "buffalo.fbx": 14.4,
+    "buffalo.blend": 7.7
+   }
+  },
+  {
+   "key": "elephant_toon",
+   "name": "Elephant (cartoon)",
+   "thai": "ช้างไทย (การ์ตูน)",
+   "style": "cel-shaded",
+   "height": 1.781,
+   "length": 2.293,
+   "width": 1.504,
+   "tris": [
+    140510,
+    28310,
+    8492
+   ],
+   "bones": 63,
+   "clips": {
+    "Idle": {
+     "seconds": 8.0,
+     "loop": true
+    },
+    "Walk": {
+     "seconds": 1.1,
+     "loop": true,
+     "speed": 0.673
+    },
+    "Run": {
+     "seconds": 0.6667,
+     "loop": true,
+     "speed": 1.879
+    },
+    "Eat": {
+     "seconds": 6.0,
+     "loop": true
+    },
+    "Trumpet": {
+     "seconds": 3.0,
+     "loop": false
+    },
+    "Attack": {
+     "seconds": 1.7,
+     "loop": false
+    },
+    "Hit": {
+     "seconds": 0.9333,
+     "loop": false
+    },
+    "Death": {
+     "seconds": 3.6,
+     "loop": false
+    }
+   },
+   "sockets": {
+    "Seat": [
+     "Socket_Seat",
+     [
+      0.0,
+      1.748,
+      0.5
+     ]
+    ],
+    "TrunkTip": [
+     "Socket_TrunkTip",
+     [
+      0.0,
+      0.115,
+      1.185
+     ]
+    ],
+    "Mouth": [
+     "Socket_Mouth",
+     [
+      0.0,
+      0.77,
+      0.93
+     ]
+    ]
+   },
+   "materials": [
+    "M_elephant_toon_Body",
+    "M_elephant_toon_Outline"
+   ],
+   "files_mb": {
+    "elephant_toon_LOD0.glb": 8.2,
+    "elephant_toon_LOD1.glb": 2.6,
+    "elephant_toon_LOD2.glb": 1.5,
+    "elephant_toon.fbx": 16.9,
+    "elephant_toon.blend": 10.2
+   }
+  },
+  {
+   "key": "buffalo_toon",
+   "name": "Buffalo (cartoon)",
+   "thai": "ควายไทย (การ์ตูน)",
+   "style": "cel-shaded",
+   "height": 1.537,
+   "length": 1.912,
+   "width": 1.161,
+   "tris": [
+    125118,
+    25382,
+    7613
+   ],
+   "bones": 51,
+   "clips": {
+    "Idle": {
+     "seconds": 8.0,
+     "loop": true
+    },
+    "Walk": {
+     "seconds": 0.9333,
+     "loop": true,
+     "speed": 0.821
+    },
+    "Run": {
+     "seconds": 0.5,
+     "loop": true,
+     "speed": 2.736
+    },
+    "Graze": {
+     "seconds": 6.0,
+     "loop": true
+    },
+    "Bellow": {
+     "seconds": 3.0,
+     "loop": false
+    },
+    "Attack": {
+     "seconds": 1.3333,
+     "loop": false
+    },
+    "Hit": {
+     "seconds": 0.7333,
+     "loop": false
+    },
+    "Death": {
+     "seconds": 3.6,
+     "loop": false
+    }
+   },
+   "sockets": {
+    "Seat": [
+     "Socket_Seat",
+     [
+      0.0,
+      1.182,
+      0.02
+     ]
+    ],
+    "Mouth": [
+     "Socket_Mouth",
+     [
+      0.0,
+      0.728,
+      0.904
+     ]
+    ]
+   },
+   "materials": [
+    "M_buffalo_toon_Body",
+    "M_buffalo_toon_Outline"
+   ],
+   "files_mb": {
+    "buffalo_toon_LOD0.glb": 7.3,
+    "buffalo_toon_LOD1.glb": 2.3,
+    "buffalo_toon_LOD2.glb": 1.2,
+    "buffalo_toon.fbx": 14.6,
+    "buffalo_toon.blend": 8.6
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "key": "elephant_toon",
+ "name": "Elephant (cartoon)",
+ "thai": "ช้างไทย (การ์ตูน)",
+ "style": "cel-shaded",
+ "height": 1.781,
+ "length": 2.293,
+ "width": 1.504,
+ "tris": [
+  140510,
+  28310,
+  8492
+ ],
+ "bones": 63,
+ "clips": {
+  "Idle": {
+   "seconds": 8.0,
+   "loop": true
+  },
+  "Walk": {
+   "seconds": 1.1,
+   "loop": true,
+   "speed": 0.673
+  },
+  "Run": {
+   "seconds": 0.6667,
+   "loop": true,
+   "speed": 1.879
+  },
+  "Eat": {
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Trumpet": {
+   "seconds": 3.0,
+   "loop": false
+  },
+  "Attack": {
+   "seconds": 1.7,
+   "loop": false
+  },
+  "Hit": {
+   "seconds": 0.9333,
+   "loop": false
+  },
+  "Death": {
+   "seconds": 3.6,
+   "loop": false
+  }
+ },
+ "sockets": {
+  "Seat": [
+   "Socket_Seat",
+   [
+    0.0,
+    1.748,
+    0.5
+   ]
+  ],
+  "TrunkTip": [
+   "Socket_TrunkTip",
+   [
+    0.0,
+    0.115,
+    1.185
+   ]
+  ],
+  "Mouth": [
+   "Socket_Mouth",
+   [
+    0.0,
+    0.77,
+    0.93
+   ]
+  ]
+ },
+ "materials": [
+  "M_elephant_toon_Body",
+  "M_elephant_toon_Outline"
+ ],
+ "files_mb": {
+  "elephant_toon_LOD0.glb": 8.2,
+  "elephant_toon_LOD1.glb": 2.6,
+  "elephant_toon_LOD2.glb": 1.5,
+  "elephant_toon.fbx": 16.9,
+  "elephant_toon.blend": 10.2
+ }
+}

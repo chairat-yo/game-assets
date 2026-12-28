@@ -1,0 +1,80 @@
+{
+ "key": "buffalo_toon",
+ "name": "Buffalo (cartoon)",
+ "thai": "ควายไทย (การ์ตูน)",
+ "style": "cel-shaded",
+ "height": 1.537,
+ "length": 1.912,
+ "width": 1.161,
+ "tris": [
+  125118,
+  25382,
+  7613
+ ],
+ "bones": 51,
+ "clips": {
+  "Idle": {
+   "seconds": 8.0,
+   "loop": true
+  },
+  "Walk": {
+   "seconds": 0.9333,
+   "loop": true,
+   "speed": 0.821
+  },
+  "Run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 2.736
+  },
+  "Graze": {
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Bellow": {
+   "seconds": 3.0,
+   "loop": false
+  },
+  "Attack": {
+   "seconds": 1.3333,
+   "loop": false
+  },
+  "Hit": {
+   "seconds": 0.7333,
+   "loop": false
+  },
+  "Death": {
+   "seconds": 3.6,
+   "loop": false
+  }
+ },
+ "sockets": {
+  "Seat": [
+   "Socket_Seat",
+   [
+    0.0,
+    1.182,
+    0.02
+   ]
+  ],
+  "Mouth": [
+   "Socket_Mouth",
+   [
+    0.0,
+    0.728,
+    0.904
+   ]
+  ]
+ },
+ "materials": [
+  "M_buffalo_toon_Body",
+  "M_buffalo_toon_Outline"
+ ],
+ "files_mb": {
+  "buffalo_toon_LOD0.glb": 7.3,
+  "buffalo_toon_LOD1.glb": 2.3,
+  "buffalo_toon_LOD2.glb": 1.2,
+  "buffalo_toon.fbx": 14.6,
+  "buffalo_toon.blend": 8.6
+ }
+}

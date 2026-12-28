@@ -1,0 +1,81 @@
+{
+ "key": "buffalo",
+ "name": "Buffalo",
+ "thai": "ควายไทย",
+ "style": "realistic",
+ "height": 1.626,
+ "length": 2.417,
+ "width": 1.067,
+ "tris": [
+  122878,
+  18840,
+  4500
+ ],
+ "bones": 51,
+ "clips": {
+  "Idle": {
+   "seconds": 8.0,
+   "loop": true
+  },
+  "Walk": {
+   "seconds": 1.2667,
+   "loop": true,
+   "speed": 0.984
+  },
+  "Run": {
+   "seconds": 0.5667,
+   "loop": true,
+   "speed": 4.073
+  },
+  "Graze": {
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Bellow": {
+   "seconds": 3.0,
+   "loop": false
+  },
+  "Attack": {
+   "seconds": 1.3333,
+   "loop": false
+  },
+  "Hit": {
+   "seconds": 0.7333,
+   "loop": false
+  },
+  "Death": {
+   "seconds": 3.6,
+   "loop": false
+  }
+ },
+ "sockets": {
+  "Seat": [
+   "Socket_Seat",
+   [
+    0.0,
+    1.332,
+    0.1
+   ]
+  ],
+  "Mouth": [
+   "Socket_Mouth",
+   [
+    0.0,
+    0.902,
+    1.431
+   ]
+  ]
+ },
+ "materials": [
+  "M_buffalo_Head",
+  "M_buffalo_Body",
+  "M_buffalo_Hair"
+ ],
+ "files_mb": {
+  "buffalo_LOD0.glb": 37.5,
+  "buffalo_LOD1.glb": 8.0,
+  "buffalo_LOD2.glb": 2.5,
+  "buffalo.fbx": 14.4,
+  "buffalo.blend": 7.7
+ }
+}
