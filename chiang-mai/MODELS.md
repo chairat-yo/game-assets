@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-228 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+233 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
@@ -30,6 +30,7 @@
 | Shophouse B | ตึกแถว ข (ปูนปั้น) | `Shophouse_B` | 4.0 × 12.8 × 9.4 | 114k / 93k / 53k |
 | Shophouse C | ตึกแถว ค (ระเบียง) | `Shophouse_C` | 4.1 × 12.6 × 12.8 | 126k / 115k / 60k |
 | Shophouse D | ตึกแถว ง (ปรับปรุงใหม่) | `Shophouse_D` | 4.0 × 12.6 × 9.4 | 62k / 69k / 82k |
+| Nimman café | คาเฟ่ย่านนิมมาน | `NimmanCafe` | 11.7 × 10.2 × 10.1 | 115k / 100k / 68k |
 | Nimman mall | ตรอกอิฐย่านนิมมาน | `NimmanMall` | 28.1 × 28.6 × 26.9 | 81k / 117k / 90k |
 | Colonial house | เรือนไม้สักพ่อค้าไม้ | `ColonialHouse` | 17.7 × 14.4 × 14.3 | 82k / 91k / 57k |
 | Condo block | คอนโดมิเนียมยุค 90 | `CondoBlock` | 26.7 × 21.0 × 75.0 | 113k / 197k / 122k |
@@ -165,6 +166,7 @@
 | Road: junction | สี่แยก | `Road_Junction` | 7.0 × 7.0 × 0.09 | 6.9k / 20k / 24k |
 | Pavement: straight | ทางเท้า ช่วง 4 เมตร | `Pavement_Straight` | 4.0 × 2.4 × 0.36 | 6.7k / 7.6k / 17k |
 | Pavement: red white | ทางเท้า ขอบขาวแดง (ห้ามจอด) | `Pavement_RedWhite` | 4.0 × 2.7 × 0.36 | 7.0k / 7.9k / 17k |
+| Road: lane | ซอยคอนกรีต ช่วง 8 เมตร | `Road_Lane` | 4.0 × 8.0 × 0.23 | 2.2k / 10k / 24k |
 | River: water | ผิวน้ำแม่ปิง 16 x 16 เมตร | `River_Water` | 16.0 × 16.0 × 0.06 | 20k / 20k / 63k |
 | River: bank | ตลิ่งแม่น้ำปิง ช่วง 8 เมตร | `River_Bank` | 8.5 × 5.0 × 3.2 | 27k / 27k / 26k |
 | Ground: grass | สนามหญ้า 16 x 16 เมตร | `Ground_Grass` | 16.1 × 16.1 × 0.36 | 63k / 63k / 334k |
@@ -232,6 +234,9 @@
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
 | Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
 | Tung flag pole | เสาตุง | `TungPole` | 1.5 × 0.67 × 4.8 | 12k / 13k / 12k |
+| Bo Sang Umbrella A | ร่มบ่อสร้าง (กาง) | `BoSangUmbrella_A` | 1.1 × 0.90 × 0.91 | 7.7k / 5.8k / 16k |
+| Bo Sang Umbrella B | ร่มบ่อสร้าง (หุบครึ่ง) | `BoSangUmbrella_B` | 0.74 × 0.74 × 0.95 | 8.6k / 6.7k / 15k |
+| Bo Sang Umbrella C | ร่มบ่อสร้างแขวน | `BoSangUmbrella_C` | 2.2 × 0.73 × 1.0 | 46k / 30k / 23k |
 | Offering tree | ต้นผึ้งและต้นเงิน | `OfferingTree` | 0.79 × 0.76 × 1.8 | 40k / 25k / 31k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
 | Incense burner | กระถางธูป | `IncenseBurner` | 0.51 × 0.45 × 0.65 | 20k / 18k / 16k |

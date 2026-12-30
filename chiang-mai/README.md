@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 13 of 16 places with 228 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 14 of 16 places with 233 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -83,6 +83,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/chediluang_normal.jpg) | ![horror](renders/places/chediluang_horror.jpg) | ![stylish](renders/places/chediluang_stylish.jpg) |
+
+### Old town street · ถนนเมืองเก่า
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/oldtown_normal.jpg) | ![horror](renders/places/oldtown_horror.jpg) | ![stylish](renders/places/oldtown_stylish.jpg) |
 
 ## The three moods
 
