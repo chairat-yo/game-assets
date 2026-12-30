@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-233 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+243 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
@@ -15,6 +15,14 @@
 | Wat Phan Tao: viharn | หอคำหลวง วิหารวัดพันเตา | `WatPhanTao_Viharn` | 12.0 × 30.5 × 15.4 | 487k / 469k / 127k |
 | Wat Chiang Man: viharn | วิหารวัดเชียงมั่น | `WatChiangMan_Viharn` | 19.9 × 43.0 × 17.5 | 648k / 638k / 138k |
 | Wat Chedi Luang: city pillar | หออินทขีล ศาลหลักเมือง | `WatChediLuang_CityPillar` | 15.3 × 20.3 × 13.2 | 381k / 365k / 60k |
+
+## Doi Suthep
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Doi Suthep: chedi | พระธาตุดอยสุเทพ | `DoiSuthep_Chedi` | 17.6 × 17.6 × 21.7 | 685k / 684k / 245k |
+| Doi Suthep: viharn | วิหารวัดพระธาตุดอยสุเทพ | `DoiSuthep_Viharn` | 13.1 × 20.6 × 11.8 | 424k / 402k / 148k |
+| Doi Suthep: cloister | ระเบียงคดวัดพระธาตุดอยสุเทพ ช่วง 4 เมตร | `DoiSuthep_Cloister` | 4.0 × 4.8 × 4.5 | 22k / 53k / 14k |
 
 ## Suan Dok
 
@@ -134,6 +142,7 @@
 | Grass tuft B | กอหญ้าคา | `GrassTuft_B` | 1.2 × 1.1 × 0.95 | 4.6k / 5.0k / 3.4k |
 | Wild flowers | ดอกไม้ป่าริมทาง | `WildFlowers` | 1.4 × 1.1 × 0.68 | 5.6k / 3.9k / 15k |
 | Verbena patch | ทุ่งดอกเวอร์บีน่า ม่อนแจ่ม | `VerbenaPatch` | 2.5 × 2.4 × 1.1 | 11k / 7.9k / 80k |
+| Marigold pot | กระถางดาวเรือง | `MarigoldPot` | 0.48 × 0.52 × 0.62 | 8.7k / 5.2k / 16k |
 | Canna bed | แปลงพุทธรักษา | `CannaBed` | 2.1 × 1.2 × 1.3 | 13k / 7.1k / 22k |
 | Bougainvillea | เฟื่องฟ้าพาดกำแพง | `Bougainvillea` | 8.2 × 6.2 × 3.9 | 49k / 21k / 42k |
 | Hedge segment | รั้วต้นไม้ ช่วง 2 เมตร | `HedgeSegment` | 2.2 × 0.85 × 1.2 | 13k / 4.5k / 66k |
@@ -171,6 +180,7 @@
 | River: bank | ตลิ่งแม่น้ำปิง ช่วง 8 เมตร | `River_Bank` | 8.5 × 5.0 × 3.2 | 27k / 27k / 26k |
 | Ground: grass | สนามหญ้า 16 x 16 เมตร | `Ground_Grass` | 16.1 × 16.1 × 0.36 | 63k / 63k / 334k |
 | Ground: forest | พื้นป่า 16 x 16 เมตร | `Ground_Forest` | 16.1 × 16.3 × 0.53 | 17k / 17k / 113k |
+| Ground: temple tile | ลานกระเบื้องเคลือบ วัดพระธาตุดอยสุเทพ 4 x 4 เมตร | `Ground_TempleTile` | 4.0 × 4.0 × 0.01 | 200 / 4.8k / 26k |
 | Plaza: paver | ลานปูหิน 8 x 8 เมตร | `Plaza_Paver` | 8.0 × 8.1 × 0.16 | 16k / 19k / 31k |
 | Hyacinth raft | แพผักตบชวา ยาว 5 เมตร | `HyacinthRaft` | 6.6 × 4.2 × 0.60 | 21k / 20k / 30k |
 | Pavement: ramp | ทางเท้า ทางรถเข้าออก 4 เมตร | `Pavement_Ramp` | 4.0 × 2.4 × 0.25 | 4.0k / 5.5k / 17k |
@@ -229,6 +239,9 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Lanna Lantern A | โคมดาวล้านนา | `LannaLantern_A` | 0.56 × 0.19 × 1.1 | 1.2k / 852 / 1.4k |
+| Lanna Lantern B | โคมแปดเหลี่ยม | `LannaLantern_B` | 0.38 × 0.38 × 1.3 | 1.6k / 1.4k / 3.8k |
+| Lanna Lantern C | โคมตุงไส้หมู | `LannaLantern_C` | 0.30 × 0.30 × 0.93 | 3.3k / 2.0k / 3.8k |
 | Lantern string | สายโคมล้านนา | `LanternString` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
 | Sky lantern | โคมลอย | `SkyLantern` | 0.59 × 0.56 × 1.0 | 14k / 22k / 4.0k |
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
@@ -237,6 +250,7 @@
 | Bo Sang Umbrella A | ร่มบ่อสร้าง (กาง) | `BoSangUmbrella_A` | 1.1 × 0.90 × 0.91 | 7.7k / 5.8k / 16k |
 | Bo Sang Umbrella B | ร่มบ่อสร้าง (หุบครึ่ง) | `BoSangUmbrella_B` | 0.74 × 0.74 × 0.95 | 8.6k / 6.7k / 15k |
 | Bo Sang Umbrella C | ร่มบ่อสร้างแขวน | `BoSangUmbrella_C` | 2.2 × 0.73 × 1.0 | 46k / 30k / 23k |
+| Gong | ฆ้อง | `Gong` | 1.4 × 0.48 × 1.6 | 35k / 29k / 20k |
 | Offering tree | ต้นผึ้งและต้นเงิน | `OfferingTree` | 0.79 × 0.76 × 1.8 | 40k / 25k / 31k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
 | Incense burner | กระถางธูป | `IncenseBurner` | 0.51 × 0.45 × 0.65 | 20k / 18k / 16k |
@@ -347,5 +361,6 @@
 |---|---|---|---|---|
 | Temple cloister | ระเบียงคด ช่วง 4 เมตร | `TempleCloister` | 4.1 × 4.8 × 4.5 | 34k / 63k / 14k |
 | Temple wall | กำแพงวัด ช่วง 4 เมตร | `TempleWall` | 4.0 × 0.96 × 2.2 | 39k / 45k / 26k |
+| Temple bell row | ราวระฆัง | `TempleBellRow` | 6.4 × 0.49 × 2.6 | 44k / 66k / 21k |
 | Jar plant | กระถางมังกรลายครามปลูกเฟื่องฟ้า | `JarPlant` | 0.89 × 0.88 × 1.9 | 11k / 8.8k / 24k |
 | Jar plant B | โอ่งมังกรเคลือบน้ำตาลปลูกลีลาวดี | `JarPlant_B` | 0.86 × 0.96 × 1.6 | 10k / 8.6k / 24k |
