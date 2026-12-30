@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-68 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+92 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## City
 
@@ -10,7 +10,12 @@
 | Shophouse B | ตึกแถว ข (ปูนปั้น) | `Shophouse_B` | 4.0 × 12.8 × 9.4 | 114k / 93k / 53k |
 | Shophouse C | ตึกแถว ค (ระเบียง) | `Shophouse_C` | 4.1 × 12.6 × 12.8 | 126k / 115k / 60k |
 | Shophouse D | ตึกแถว ง (ปรับปรุงใหม่) | `Shophouse_D` | 4.0 × 12.6 × 9.4 | 62k / 69k / 82k |
+| Colonial house | เรือนไม้สักพ่อค้าไม้ | `ColonialHouse` | 17.7 × 14.4 × 14.3 | 82k / 91k / 57k |
+| Watergate tower | หอประตูระบายน้ำเหมืองฝาย | `WatergateTower` | 14.0 × 6.8 × 14.0 | 14k / 30k / 40k |
+| Backdrop: wall | กำแพงบ้านฉากหลัง | `Backdrop_Wall` | 12.8 × 3.2 × 4.5 | 4.1k / 3.3k / 31k |
 | Shophouse E | ตึกแถว จ (สีครีม ระเบียงเหล็ก) | `Shophouse_E` | 4.0 × 13.0 × 11.8 | 140k / 115k / 60k |
+| Shophouse F | ตึกแถว ฉ (สีฟ้าอ่อน บานเกล็ด) | `Shophouse_F` | 4.0 × 12.9 × 8.8 | 69k / 74k / 82k |
+| Shophouse G | ตึกแถว ช (ปูนเปลือย) | `Shophouse_G` | 4.0 × 12.7 × 14.1 | 111k / 113k / 49k |
 | Shophouse H | ตึกแถว ซ (หน้าไม้สัก) | `Shophouse_H` | 4.0 × 12.9 × 11.5 | 115k / 113k / 53k |
 | Shophouse I | ตึกแถว ฌ (สีเหลืองเก่า หน้าต่างโค้ง) | `Shophouse_I` | 4.0 × 12.6 × 9.2 | 86k / 88k / 82k |
 
@@ -20,6 +25,15 @@
 |---|---|---|---|---|
 | San Pa Khoi: wood shops | เรือนแถวไม้สันป่าข่อย | `SanPaKhoi_WoodShops` | 18.6 × 12.5 × 13.4 | 116k / 111k / 78k |
 
+## Bridges
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Iron bridge | ขัวเหล็ก | `IronBridge` | 20.1 × 11.0 × 10.4 | 33k / 45k / 58k |
+| Iron bridge: end | ขัวเหล็ก (คอสะพาน) | `IronBridge_End` | 6.9 × 10.9 × 10.0 | 6.4k / 12k / 25k |
+| Nawarat bridge | สะพานนวรัฐ | `NawaratBridge` | 20.1 × 13.9 × 12.6 | 36k / 34k / 121k |
+| Nawarat bridge: end | สะพานนวรัฐ (หอหัวสะพาน) | `NawaratBridge_End` | 8.2 × 17.3 × 14.1 | 28k / 31k / 65k |
+
 ## Nature
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
@@ -28,7 +42,10 @@
 | Yang Na B | ต้นยางนา ถนนเชียงใหม่-ลำพูน ต้นที่ 2 | `YangNa_B` | 15.4 × 15.2 × 35.9 | 97k / 96k / 43k |
 | Rain tree | ต้นจามจุรี (ฉำฉา) | `RainTree` | 34.7 × 32.9 × 14.4 | 185k / 159k / 57k |
 | Bodhi tree | ต้นศรีมหาโพธิ์กับไม้ค้ำ | `BodhiTree` | 17.3 × 17.3 × 18.2 | 133k / 111k / 85k |
+| Banyan tree | ต้นไทรย้อย | `BanyanTree` | 28.4 × 30.6 × 16.0 | 166k / 150k / 57k |
 | Teak tree | ต้นสัก | `TeakTree` | 13.4 × 12.7 × 23.4 | 82k / 57k / 68k |
+| Golden shower | ต้นราชพฤกษ์ (คูน) | `GoldenShower` | 10.9 × 11.7 × 10.6 | 71k / 68k / 65k |
+| Flame tree | ต้นหางนกยูงฝรั่ง | `FlameTree` | 18.2 × 17.8 × 9.8 | 124k / 100k / 89k |
 | Frangipani | ต้นลีลาวดี (ลั่นทม) | `Frangipani` | 4.4 × 4.4 × 4.5 | 60k / 49k / 100k |
 | Coconut palm | ต้นมะพร้าว | `CoconutPalm` | 8.0 × 8.2 × 17.3 | 37k / 26k / 27k |
 | Sugar palm | ต้นตาลโตนด | `SugarPalm` | 4.5 × 4.6 × 15.7 | 57k / 55k / 20k |
@@ -36,6 +53,7 @@
 | Banana plant | ต้นกล้วย | `BananaPlant` | 3.7 × 3.8 × 5.2 | 22k / 14k / 30k |
 | Bamboo clump | กอไผ่ | `BambooClump` | 11.6 × 12.2 × 11.4 | 94k / 60k / 48k |
 | Tree fern | ต้นเฟิร์นยักษ์ ดอยอินทนนท์ | `TreeFern` | 4.4 × 3.8 × 5.1 | 23k / 17k / 19k |
+| Dead tree B | ต้นไม้ตายหักโค่น | `DeadTree_B` | 6.4 × 5.1 × 3.5 | 22k / 23k / 20k |
 | Grass tuft A | กอหญ้าเตี้ย | `GrassTuft_A` | 0.71 × 0.66 × 0.27 | 3.7k / 3.1k / 1.4k |
 | Grass tuft B | กอหญ้าคา | `GrassTuft_B` | 1.2 × 1.1 × 0.95 | 4.6k / 5.0k / 3.4k |
 | Wild flowers | ดอกไม้ป่าริมทาง | `WildFlowers` | 1.4 × 1.1 × 0.68 | 5.6k / 3.9k / 15k |
@@ -50,10 +68,14 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Water hyacinth | ผักตบชวา | `WaterHyacinth` | 1.8 × 1.3 × 0.53 | 5.8k / 4.6k / 15k |
 | Leaf litter | ใบไม้ร่วง 2x2 เมตร | `LeafLitter` | 2.8 × 2.9 × 0.05 | 2.6k / 3.5k / 5.2k |
 | Road: straight | ถนนสองเลน ช่วงตรง 8 เมตร | `Road_Straight` | 7.0 × 8.0 × 0.18 | 7.8k / 22k / 17k |
+| River: water | ผิวน้ำแม่ปิง 16 x 16 เมตร | `River_Water` | 16.0 × 16.0 × 0.06 | 20k / 20k / 63k |
+| River: bank | ตลิ่งแม่น้ำปิง ช่วง 8 เมตร | `River_Bank` | 8.5 × 5.0 × 3.2 | 27k / 27k / 26k |
 | Ground: grass | สนามหญ้า 16 x 16 เมตร | `Ground_Grass` | 16.1 × 16.1 × 0.36 | 63k / 63k / 334k |
 | Ground: forest | พื้นป่า 16 x 16 เมตร | `Ground_Forest` | 16.1 × 16.3 × 0.53 | 17k / 17k / 113k |
+| Hyacinth raft | แพผักตบชวา ยาว 5 เมตร | `HyacinthRaft` | 6.6 × 4.2 × 0.60 | 21k / 20k / 30k |
 
 ## Street
 
@@ -61,6 +83,7 @@
 |---|---|---|---|---|
 | Power pole | เสาไฟฟ้า | `PowerPole` | 3.1 × 1.9 × 11.1 | 40k / 43k / 26k |
 | Cable span | สายไฟระหว่างเสา | `CableSpan` | 12.0 × 0.23 × 1.9 | 18k / 20k / 15k |
+| Street lamp Lanna | เสาไฟล้านนา | `StreetLampLanna` | 1.9 × 0.54 × 5.2 | 40k / 46k / 19k |
 | Bench | ม้านั่ง | `Bench` | 1.5 × 0.51 × 0.82 | 2.9k / 4.4k / 6.9k |
 | Road sign set | ป้ายจราจร | `RoadSignSet` | 5.5 × 0.32 × 3.0 | 32k / 35k / 17k |
 | Spirit house | ศาลพระภูมิ | `SpiritHouse` | 1.2 × 1.3 × 2.2 | 45k / 46k / 21k |
@@ -69,12 +92,15 @@
 | Pot plants | กระถางต้นไม้ | `PotPlants` | 2.2 × 0.97 × 0.93 | 23k / 17k / 25k |
 | Power pole plain | เสาไฟฟ้าไม่มีหม้อแปลง | `PowerPolePlain` | 3.1 × 1.9 × 11.1 | 31k / 34k / 26k |
 | Cable span high | สายไฟแรงสูงระหว่างเสา | `CableSpanHigh` | 12.0 × 1.4 × 0.22 | 498 / 498 / 28k |
+| Street lamp: lantern | เสาไฟโคมเดี่ยว | `StreetLamp_Lantern` | 0.46 × 0.46 × 3.3 | 33k / 35k / 18k |
 
 ## Festival and craft
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
 | Sky lantern | โคมลอย | `SkyLantern` | 0.59 × 0.56 × 1.0 | 14k / 22k / 4.0k |
+| Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
+| Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
 
 ## Horror
@@ -83,6 +109,7 @@
 |---|---|---|---|---|
 | Paper talisman | ยันต์กระดาษ | `PaperTalisman` | 0.66 × 0.14 × 0.80 | 4.1k / 4.4k / 12k |
 | Tilted spirit house | ศาลพระภูมิร้าง | `TiltedSpiritHouse` | 2.2 × 2.0 × 2.4 | 66k / 66k / 30k |
+| Broken lantern | โคมแตก | `BrokenLantern` | 1.1 × 0.89 × 0.42 | 2.2k / 2.2k / 19k |
 | Ghostly swing | ชิงช้าร้าง | `GhostlySwing` | 3.2 × 1.7 × 2.7 | 12k / 8.8k / 15k |
 
 ## Vehicles
@@ -94,6 +121,8 @@
 | Scooter | รถมอเตอร์ไซค์ | `Scooter` | 0.70 × 1.9 × 1.4 | 65k / 70k / 30k |
 | Bicycle | จักรยาน | `Bicycle` | 0.63 × 1.9 × 1.1 | 38k / 41k / 20k |
 | Food cart | รถเข็นขายอาหาร | `FoodCart` | 2.5 × 1.8 × 2.6 | 72k / 64k / 44k |
+| Scorpion tail boat | เรือหางแมงป่อง | `ScorpionTailBoat` | 2.3 × 12.7 × 3.1 | 160k / 125k / 19k |
+| Bamboo raft | แพไม้ไผ่ | `BambooRaft` | 1.4 × 7.3 × 0.38 | 65k / 48k / 20k |
 | Ox cart | เกวียนล้านนา | `OxCart` | 2.1 × 4.1 × 1.7 | 31k / 26k / 22k |
 | Pickup truck | รถกระบะ | `PickupTruck` | 2.2 × 5.4 × 1.9 | 97k / 122k / 66k |
 | City car | รถเก๋ง | `CityCar` | 2.1 × 4.0 × 1.6 | 99k / 123k / 50k |

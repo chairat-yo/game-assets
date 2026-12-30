@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 2 of 16 places with 68 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 3 of 16 places with 92 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -17,6 +17,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/yangna_normal.jpg) | ![horror](renders/places/yangna_horror.jpg) | ![stylish](renders/places/yangna_stylish.jpg) |
+
+### Ping river · แม่น้ำปิง
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/ping_normal.jpg) | ![horror](renders/places/ping_horror.jpg) | ![stylish](renders/places/ping_stylish.jpg) |
 
 ## The three moods
 
