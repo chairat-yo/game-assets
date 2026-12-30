@@ -1,16 +1,20 @@
 # Every model of the Chiang Mai kit
 
-218 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+228 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Wat Chedi Luang: great chedi | พระธาตุเจดีย์หลวง | `WatChediLuang_GreatChedi` | 61.0 × 61.0 × 44.6 | 674k / 675k / 380k |
 | Wat Lok Moli: chedi | เจดีย์วัดโลกโมฬี | `WatLokMoli_Chedi` | 15.2 × 20.2 × 29.3 | 197k / 205k / 75k |
 | City Wall: straight | กำแพงเมือง ช่วงตรง | `CityWall_Straight` | 4.0 × 1.8 × 4.9 | 38k / 57k / 58k |
 | Tha Phae gate | ประตูท่าแพ | `ThaPhaeGate` | 26.4 × 4.2 × 5.8 | 359k / 389k / 226k |
 | City Wall: bastion | แจ่งเมือง (ป้อมมุม) | `CityWall_Bastion` | 15.6 × 8.9 × 6.5 | 287k / 334k / 89k |
+| Wat Phra Singh: viharn luang | วิหารหลวง วัดพระสิงห์ | `WatPhraSingh_ViharnLuang` | 21.2 × 57.9 × 21.2 | 696k / 675k / 299k |
 | Wat Phan Tao: viharn | หอคำหลวง วิหารวัดพันเตา | `WatPhanTao_Viharn` | 12.0 × 30.5 × 15.4 | 487k / 469k / 127k |
+| Wat Chiang Man: viharn | วิหารวัดเชียงมั่น | `WatChiangMan_Viharn` | 19.9 × 43.0 × 17.5 | 648k / 638k / 138k |
+| Wat Chedi Luang: city pillar | หออินทขีล ศาลหลักเมือง | `WatChediLuang_CityPillar` | 15.3 × 20.3 × 13.2 | 381k / 365k / 60k |
 
 ## Suan Dok
 
@@ -228,7 +232,9 @@
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
 | Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
 | Tung flag pole | เสาตุง | `TungPole` | 1.5 × 0.67 × 4.8 | 12k / 13k / 12k |
+| Offering tree | ต้นผึ้งและต้นเงิน | `OfferingTree` | 0.79 × 0.76 × 1.8 | 40k / 25k / 31k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
+| Incense burner | กระถางธูป | `IncenseBurner` | 0.51 × 0.45 × 0.65 | 20k / 18k / 16k |
 | Lantern string B | สายโคมล้านนา ข | `LanternString_B` | 6.1 × 0.33 × 1.3 | 22k / 17k / 17k |
 | Lantern string C | สายโคมล้านนา ค (แดงขาว) | `LanternString_C` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
 | Lantern string D | สายโคมล้านนา ง (เหลืองชมพู) | `LanternString_D` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
@@ -329,3 +335,12 @@
 | Forest path module | ทางเดินในป่า วัดอุโมงค์ | `ForestPathModule` | 3.3 × 6.0 × 0.43 | 62k / 54k / 52k |
 | Wat Umong: tunnel mound | เนินอุโมงค์ วัดอุโมงค์ | `WatUmong_TunnelMound` | 31.0 × 24.0 × 5.6 | 601k / 533k / 189k |
 | Wat Umong: chedi | เจดีย์วัดอุโมงค์ | `WatUmong_Chedi` | 14.7 × 14.7 × 19.2 | 350k / 482k / 100k |
+
+## Temple kit
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Temple cloister | ระเบียงคด ช่วง 4 เมตร | `TempleCloister` | 4.1 × 4.8 × 4.5 | 34k / 63k / 14k |
+| Temple wall | กำแพงวัด ช่วง 4 เมตร | `TempleWall` | 4.0 × 0.96 × 2.2 | 39k / 45k / 26k |
+| Jar plant | กระถางมังกรลายครามปลูกเฟื่องฟ้า | `JarPlant` | 0.89 × 0.88 × 1.9 | 11k / 8.8k / 24k |
+| Jar plant B | โอ่งมังกรเคลือบน้ำตาลปลูกลีลาวดี | `JarPlant_B` | 0.86 × 0.96 × 1.6 | 10k / 8.6k / 24k |

@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 12 of 16 places with 218 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 13 of 16 places with 228 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -77,6 +77,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/thaphae_normal.jpg) | ![horror](renders/places/thaphae_horror.jpg) | ![stylish](renders/places/thaphae_stylish.jpg) |
+
+### Wat Chedi Luang · วัดเจดีย์หลวง
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/chediluang_normal.jpg) | ![horror](renders/places/chediluang_horror.jpg) | ![stylish](renders/places/chediluang_stylish.jpg) |
 
 ## The three moods
 
