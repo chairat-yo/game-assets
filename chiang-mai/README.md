@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 5 of 16 places with 125 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 6 of 16 places with 148 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -35,6 +35,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/monjam_normal.jpg) | ![horror](renders/places/monjam_horror.jpg) | ![stylish](renders/places/monjam_stylish.jpg) |
+
+### Kad Suan Kaew · กาดสวนแก้ว
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/kadsuankaew_normal.jpg) | ![horror](renders/places/kadsuankaew_horror.jpg) | ![stylish](renders/places/kadsuankaew_stylish.jpg) |
 
 ## The three moods
 
