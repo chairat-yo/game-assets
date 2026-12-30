@@ -402,6 +402,6 @@ def build(st, name, kw):
 if __name__ == '__main__':
     kw = dict(x.split('=', 1) for x in ARG if '=' in x); st, name, path = [x for x in ARG if '=' not in x][:3]
     for k in st:
-        s, c = build(k, name, kw); os.makedirs('work/used', exist_ok=True); json.dump(dict(models=sorted({q[0] for q in s.M}), mats=sorted({m.name.split('.')[0] for m in bpy.data.materials if m.users and m.name.startswith('MI_CM_')})), open(f'work/used/{name}_{k}.json', 'w'))
+        s, c = build(k, name, kw); os.makedirs('work/used', exist_ok=True); json.dump(dict(models=sorted({q[0].split('#')[0] for q in s.M}), mats=sorted({m.name.split('.')[0] for m in bpy.data.materials if m.users and m.name.startswith('MI_CM_')})), open(f'work/used/{name}_{k}.json', 'w'))
         if 'only' in kw: continue
         gate(); t = time.time(); p = path.replace('@', k); EX = dict(N=-.36, H=1.92, S=.68)[k] + SC[name].get('ev', {}).get(k, 0); Q.render(os.path.abspath(p), int(kw.get('w', 960)), int(kw.get('h', 540)), int(kw.get('spp', 24)), float(kw.get('expo', EX)), eng=kw.get('eng', 'BLENDER_EEVEE')); print('done', p, round(time.time() - t), 's', flush=True)
