@@ -1,12 +1,16 @@
 # Every model of the Chiang Mai kit
 
-210 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+218 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
 | Wat Lok Moli: chedi | เจดีย์วัดโลกโมฬี | `WatLokMoli_Chedi` | 15.2 × 20.2 × 29.3 | 197k / 205k / 75k |
+| City Wall: straight | กำแพงเมือง ช่วงตรง | `CityWall_Straight` | 4.0 × 1.8 × 4.9 | 38k / 57k / 58k |
+| Tha Phae gate | ประตูท่าแพ | `ThaPhaeGate` | 26.4 × 4.2 × 5.8 | 359k / 389k / 226k |
+| City Wall: bastion | แจ่งเมือง (ป้อมมุม) | `CityWall_Bastion` | 15.6 × 8.9 × 6.5 | 287k / 334k / 89k |
+| Wat Phan Tao: viharn | หอคำหลวง วิหารวัดพันเตา | `WatPhanTao_Viharn` | 12.0 × 30.5 × 15.4 | 487k / 469k / 127k |
 
 ## Suan Dok
 
@@ -119,6 +123,7 @@
 | Banana plant | ต้นกล้วย | `BananaPlant` | 3.7 × 3.8 × 5.2 | 22k / 14k / 30k |
 | Bamboo clump | กอไผ่ | `BambooClump` | 11.6 × 12.2 × 11.4 | 94k / 60k / 48k |
 | Tree fern | ต้นเฟิร์นยักษ์ ดอยอินทนนท์ | `TreeFern` | 4.4 × 3.8 × 5.1 | 23k / 17k / 19k |
+| Dead tree A | ต้นไม้ตายยืนต้น 1 | `DeadTree_A` | 8.9 × 7.9 × 10.4 | 73k / 70k / 18k |
 | Dead tree B | ต้นไม้ตายหักโค่น | `DeadTree_B` | 6.4 × 5.1 × 3.5 | 22k / 23k / 20k |
 | Grass tuft A | กอหญ้าเตี้ย | `GrassTuft_A` | 0.71 × 0.66 × 0.27 | 3.7k / 3.1k / 1.4k |
 | Grass tuft B | กอหญ้าคา | `GrassTuft_B` | 1.2 × 1.1 × 0.95 | 4.6k / 5.0k / 3.4k |
@@ -153,6 +158,7 @@
 | Leaf litter | ใบไม้ร่วง 2x2 เมตร | `LeafLitter` | 2.8 × 2.9 × 0.05 | 2.6k / 3.5k / 5.2k |
 | Road: straight | ถนนสองเลน ช่วงตรง 8 เมตร | `Road_Straight` | 7.0 × 8.0 × 0.18 | 7.8k / 22k / 17k |
 | Road: crossing | ถนน ช่วงทางม้าลาย | `Road_Crossing` | 7.0 × 8.0 × 0.12 | 5.7k / 19k / 22k |
+| Road: junction | สี่แยก | `Road_Junction` | 7.0 × 7.0 × 0.09 | 6.9k / 20k / 24k |
 | Pavement: straight | ทางเท้า ช่วง 4 เมตร | `Pavement_Straight` | 4.0 × 2.4 × 0.36 | 6.7k / 7.6k / 17k |
 | Pavement: red white | ทางเท้า ขอบขาวแดง (ห้ามจอด) | `Pavement_RedWhite` | 4.0 × 2.7 × 0.36 | 7.0k / 7.9k / 17k |
 | River: water | ผิวน้ำแม่ปิง 16 x 16 เมตร | `River_Water` | 16.0 × 16.0 × 0.06 | 20k / 20k / 63k |
@@ -180,6 +186,7 @@
 | Litter bin | ถังขยะ | `LitterBin` | 1.5 × 0.55 × 1.0 | 3.8k / 5.0k / 15k |
 | Traffic signals | สัญญาณไฟจราจร | `TrafficSignals` | 3.9 × 0.69 × 6.2 | 7.7k / 11k / 27k |
 | Road sign set | ป้ายจราจร | `RoadSignSet` | 5.5 × 0.32 × 3.0 | 32k / 35k / 17k |
+| Barrier | แผงเหล็กกั้น | `Barrier` | 2.1 × 0.56 × 1.1 | 6.7k / 7.9k / 13k |
 | Post box | ตู้ไปรษณีย์ | `PostBox` | 0.43 × 0.38 × 1.4 | 1.3k / 2.6k / 25k |
 | Phone booth | ตู้โทรศัพท์ | `PhoneBooth` | 0.99 × 1.0 × 2.2 | 3.1k / 5.0k / 15k |
 | Spirit house | ศาลพระภูมิ | `SpiritHouse` | 1.2 × 1.3 × 2.2 | 45k / 46k / 21k |
@@ -220,6 +227,7 @@
 | Sky lantern | โคมลอย | `SkyLantern` | 0.59 × 0.56 × 1.0 | 14k / 22k / 4.0k |
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
 | Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
+| Tung flag pole | เสาตุง | `TungPole` | 1.5 × 0.67 × 4.8 | 12k / 13k / 12k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
 | Lantern string B | สายโคมล้านนา ข | `LanternString_B` | 6.1 × 0.33 × 1.3 | 22k / 17k / 17k |
 | Lantern string C | สายโคมล้านนา ค (แดงขาว) | `LanternString_C` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
