@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-243 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+247 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
@@ -22,6 +22,10 @@
 |---|---|---|---|---|
 | Doi Suthep: chedi | พระธาตุดอยสุเทพ | `DoiSuthep_Chedi` | 17.6 × 17.6 × 21.7 | 685k / 684k / 245k |
 | Doi Suthep: viharn | วิหารวัดพระธาตุดอยสุเทพ | `DoiSuthep_Viharn` | 13.1 × 20.6 × 11.8 | 424k / 402k / 148k |
+| Doi Suthep: Naga stair | บันไดนาค ช่วง 6 เมตร | `DoiSuthep_NagaStair` | 5.8 × 6.3 × 4.8 | 182k / 186k / 27k |
+| Doi Suthep: Naga stair foot | หัวพญานาค เชิงบันไดดอยสุเทพ | `DoiSuthep_NagaStairFoot` | 8.6 × 5.4 × 6.4 | 680k / 664k / 69k |
+| Doi Suthep: Naga tail | หางพญานาค ปลายบันไดดอยสุเทพ | `DoiSuthep_NagaTail` | 5.8 × 1.9 × 3.2 | 72k / 68k / 32k |
+| Doi Suthep: stair gate | ซุ้มประตูวัดพระธาตุดอยสุเทพ ปลายบันไดนาค | `DoiSuthep_StairGate` | 8.3 × 4.5 × 9.5 | 626k / 617k / 55k |
 | Doi Suthep: cloister | ระเบียงคดวัดพระธาตุดอยสุเทพ ช่วง 4 เมตร | `DoiSuthep_Cloister` | 4.0 × 4.8 × 4.5 | 22k / 53k / 14k |
 
 ## Suan Dok

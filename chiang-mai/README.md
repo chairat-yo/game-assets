@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 15 of 16 places with 243 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 16 of 16 places with 247 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -95,6 +95,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/goldchedi_normal.jpg) | ![horror](renders/places/goldchedi_horror.jpg) | ![stylish](renders/places/goldchedi_stylish.jpg) |
+
+### The naga stairs of Doi Suthep · บันไดนาค ดอยสุเทพ
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/doisuthep_normal.jpg) | ![horror](renders/places/doisuthep_horror.jpg) | ![stylish](renders/places/doisuthep_stylish.jpg) |
 
 ## The three moods
 
