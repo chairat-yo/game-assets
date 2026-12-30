@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 9 of 16 places with 191 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 10 of 16 places with 198 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -59,6 +59,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/warorot_normal.jpg) | ![horror](renders/places/warorot_horror.jpg) | ![stylish](renders/places/warorot_stylish.jpg) |
+
+### San Pa Khoi market · กาดสันป่าข่อย
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/sanpakhoi_normal.jpg) | ![horror](renders/places/sanpakhoi_horror.jpg) | ![stylish](renders/places/sanpakhoi_stylish.jpg) |
 
 ## The three moods
 

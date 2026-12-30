@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-191 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+198 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
@@ -26,6 +26,7 @@
 | Colonial house | เรือนไม้สักพ่อค้าไม้ | `ColonialHouse` | 17.7 × 14.4 × 14.3 | 82k / 91k / 57k |
 | Condo block | คอนโดมิเนียมยุค 90 | `CondoBlock` | 26.7 × 21.0 × 75.0 | 113k / 197k / 122k |
 | Night bazaar arcade | ไนท์บาซาร์ อาคารร้านค้า | `NightBazaarArcade` | 19.0 × 13.1 × 5.8 | 120k / 51k / 108k |
+| Old cinema | โรงภาพยนตร์เก่า | `OldCinema` | 18.8 × 25.2 × 16.2 | 55k / 60k / 48k |
 | Gas station | ปั๊มน้ำมันเก่า | `GasStation` | 18.0 × 14.0 × 6.5 | 87k / 70k / 51k |
 | Watergate tower | หอประตูระบายน้ำเหมืองฝาย | `WatergateTower` | 14.0 × 6.8 × 14.0 | 14k / 30k / 40k |
 | Backdrop: shop row | แถวตึกฉากหลัง | `Backdrop_ShopRow` | 24.0 × 10.7 × 17.1 | 12k / 11k / 64k |
@@ -79,7 +80,14 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| San Pa Khoi market | ตลาดสันป่าข่อย | `SanPaKhoiMarket` | 24.9 × 15.7 × 7.0 | 343k / 142k / 258k |
 | San Pa Khoi: wood shops | เรือนแถวไม้สันป่าข่อย | `SanPaKhoi_WoodShops` | 18.6 × 12.5 × 13.4 | 116k / 111k / 78k |
+
+## Railway Station
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Railway station | สถานีรถไฟเชียงใหม่ | `RailwayStation` | 49.8 × 19.1 × 23.1 | 115k / 156k / 74k |
 
 ## Bridges
 
@@ -209,6 +217,9 @@
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
 | Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
 | Candle rack | ราวเทียน | `CandleRack` | 1.4 × 0.45 × 0.80 | 26k / 19k / 21k |
+| Lantern string B | สายโคมล้านนา ข | `LanternString_B` | 6.1 × 0.33 × 1.3 | 22k / 17k / 17k |
+| Lantern string C | สายโคมล้านนา ค (แดงขาว) | `LanternString_C` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
+| Lantern string D | สายโคมล้านนา ง (เหลืองชมพู) | `LanternString_D` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
 
 ## Horror
 
@@ -221,6 +232,7 @@
 | Ghostly swing | ชิงช้าร้าง | `GhostlySwing` | 3.2 × 1.7 × 2.7 | 12k / 8.8k / 15k |
 | Abandoned stall | แผงร้าง | `AbandonedStall` | 2.9 × 2.5 × 2.7 | 20k / 21k / 40k |
 | Rusty wheelchair | รถเข็นคนไข้เก่า | `RustyWheelchair` | 0.81 × 1.1 × 0.98 | 11k / 13k / 17k |
+| Old television | โทรทัศน์เก่า | `OldTV` | 0.88 × 0.63 × 1.2 | 5.5k / 5.8k / 13k |
 
 ## Vehicles
 
