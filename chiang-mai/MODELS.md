@@ -1,6 +1,12 @@
 # Every model of the Chiang Mai kit
 
-175 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+191 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+
+## Old City
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Wat Lok Moli: chedi | เจดีย์วัดโลกโมฬี | `WatLokMoli_Chedi` | 15.2 × 20.2 × 29.3 | 197k / 205k / 75k |
 
 ## Suan Dok
 
@@ -19,6 +25,7 @@
 | Nimman mall | ตรอกอิฐย่านนิมมาน | `NimmanMall` | 28.1 × 28.6 × 26.9 | 81k / 117k / 90k |
 | Colonial house | เรือนไม้สักพ่อค้าไม้ | `ColonialHouse` | 17.7 × 14.4 × 14.3 | 82k / 91k / 57k |
 | Condo block | คอนโดมิเนียมยุค 90 | `CondoBlock` | 26.7 × 21.0 × 75.0 | 113k / 197k / 122k |
+| Night bazaar arcade | ไนท์บาซาร์ อาคารร้านค้า | `NightBazaarArcade` | 19.0 × 13.1 × 5.8 | 120k / 51k / 108k |
 | Gas station | ปั๊มน้ำมันเก่า | `GasStation` | 18.0 × 14.0 × 6.5 | 87k / 70k / 51k |
 | Watergate tower | หอประตูระบายน้ำเหมืองฝาย | `WatergateTower` | 14.0 × 6.8 × 14.0 | 14k / 30k / 40k |
 | Backdrop: shop row | แถวตึกฉากหลัง | `Backdrop_ShopRow` | 24.0 × 10.7 × 17.1 | 12k / 11k / 64k |
@@ -59,6 +66,14 @@
 | Ang Kaew: pavilion | ศาลาริมน้ำ อ่างแก้ว | `AngKaew_Pavilion` | 7.8 × 10.2 × 8.3 | 17k / 24k / 29k |
 | Ang Kaew: embankment | คันหินริมอ่างแก้ว | `AngKaew_Embankment` | 8.9 × 8.2 × 2.0 | 143k / 148k / 16k |
 | Ang Kaew: walkway | สะพานทางเดินสู่ศาลา อ่างแก้ว | `AngKaew_Walkway` | 1.7 × 4.0 × 2.5 | 2.0k / 2.8k / 18k |
+
+## Kad Luang
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Warorot market | กาดหลวง ตลาดวโรรส | `WarorotMarket` | 51.7 × 38.6 × 24.6 | 388k / 406k / 295k |
+| Warorot market: atrium | โถงกลางตลาดวโรรส | `WarorotMarket_Atrium` | 22.5 × 15.7 × 17.8 | 407k / 140k / 122k |
+| Lamyai footbridge | สะพานลอยตลาดต้นลำไย | `LamyaiFootbridge` | 17.5 × 14.7 × 8.3 | 81k / 47k / 67k |
 
 ## San Pa Khoi
 
@@ -157,9 +172,12 @@
 | Phone booth | ตู้โทรศัพท์ | `PhoneBooth` | 0.99 × 1.0 × 2.2 | 3.1k / 5.0k / 15k |
 | Spirit house | ศาลพระภูมิ | `SpiritHouse` | 1.2 × 1.3 × 2.2 | 45k / 46k / 21k |
 | Vending fridge | ตู้แช่เครื่องดื่ม | `VendingFridge` | 0.62 × 0.70 × 1.9 | 7.5k / 5.6k / 18k |
+| Plastic stool | เก้าอี้พลาสติก | `PlasticStool` | 0.36 × 0.36 × 0.44 | 2.9k / 2.8k / 4.5k |
 | Plastic table | โต๊ะพลาสติก | `PlasticTable` | 0.82 × 0.82 × 0.86 | 2.5k / 2.6k / 7.1k |
 | Wood stool table | โต๊ะและม้านั่งไม้ | `WoodStoolTable` | 1.1 × 1.6 × 0.83 | 5.2k / 4.9k / 13k |
 | Parasol | ร่มแม่ค้า | `Parasol` | 2.6 × 2.6 × 2.5 | 3.3k / 4.2k / 16k |
+| Crate stack | ลังซ้อนกัน | `CrateStack` | 1.8 × 0.45 × 0.83 | 14k / 13k / 3.5k |
+| Oil drum | ถังน้ำมัน 200 ลิตร | `OilDrum` | 0.60 × 0.60 × 0.89 | 2.3k / 3.2k / 9.1k |
 | Fence bamboo | รั้วไม้ไผ่ | `FenceBamboo` | 2.0 × 0.15 × 1.4 | 18k / 14k / 4.8k |
 | Pot large | โอ่งมังกร | `PotLarge` | 0.73 × 0.75 × 0.98 | 40k / 40k / 9.7k |
 | Pot plants | กระถางต้นไม้ | `PotPlants` | 2.2 × 0.97 × 0.93 | 23k / 17k / 25k |
@@ -172,14 +190,21 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Produce set | ผลไม้และผักรวม | `ProduceSet` | 1.1 × 0.58 × 0.35 | 37k / 31k / 15k |
 | Stall fruit | แผงผลไม้ | `StallFruit` | 2.8 × 2.3 × 2.8 | 116k / 66k / 46k |
 | Stall flowers | แผงดอกไม้กาดหลวง | `StallFlowers` | 3.5 × 2.4 × 2.5 | 89k / 62k / 79k |
 | Stall food | แผงไส้อั่วและของย่าง | `StallFood` | 2.8 × 2.2 × 2.8 | 88k / 34k / 39k |
+| Stall clothes | แผงผ้าชาวเขา | `StallClothes` | 2.8 × 2.3 × 2.6 | 38k / 28k / 31k |
+| Stall textile | แผงผ้าซิ่นและผ้าทอ | `StallTextile` | 2.8 × 2.1 × 2.7 | 41k / 33k / 55k |
+| Clay pots | หม้อดินเผา | `ClayPots` | 0.89 × 0.41 × 0.37 | 24k / 23k / 15k |
+| Basket set | เครื่องจักสาน | `BasketSet` | 1.6 × 0.68 × 0.46 | 43k / 40k / 29k |
+| Stall lantern | แผงโคมล้านนา | `StallLantern` | 2.5 × 1.5 × 2.4 | 63k / 21k / 34k |
 
 ## Festival and craft
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Lantern string | สายโคมล้านนา | `LanternString` | 6.1 × 0.32 × 1.2 | 22k / 15k / 17k |
 | Sky lantern | โคมลอย | `SkyLantern` | 0.59 × 0.56 × 1.0 | 14k / 22k / 4.0k |
 | Krathong A | กระทงใบตอง | `Krathong_A` | 0.26 × 0.26 × 0.24 | 46k / 37k / 25k |
 | Krathong B | กระทงดอกกล้วยไม้ | `Krathong_B` | 0.25 × 0.25 × 0.27 | 24k / 21k / 14k |
@@ -192,6 +217,7 @@
 | Paper talisman | ยันต์กระดาษ | `PaperTalisman` | 0.66 × 0.14 × 0.80 | 4.1k / 4.4k / 12k |
 | Tilted spirit house | ศาลพระภูมิร้าง | `TiltedSpiritHouse` | 2.2 × 2.0 × 2.4 | 66k / 66k / 30k |
 | Broken lantern | โคมแตก | `BrokenLantern` | 1.1 × 0.89 × 0.42 | 2.2k / 2.2k / 19k |
+| Overturned cart | รถเข็นคว่ำ | `OverturnedCart` | 4.8 × 3.5 × 1.8 | 66k / 65k / 75k |
 | Ghostly swing | ชิงช้าร้าง | `GhostlySwing` | 3.2 × 1.7 × 2.7 | 12k / 8.8k / 15k |
 | Abandoned stall | แผงร้าง | `AbandonedStall` | 2.9 × 2.5 × 2.7 | 20k / 21k / 40k |
 | Rusty wheelchair | รถเข็นคนไข้เก่า | `RustyWheelchair` | 0.81 × 1.1 × 0.98 | 11k / 13k / 17k |
