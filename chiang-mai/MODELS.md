@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-148 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+160 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## City
 
@@ -28,6 +28,18 @@
 |---|---|---|---|---|
 | Kad Suan Kaew | กาดสวนแก้ว | `KadSuanKaew` | 91.0 × 60.2 × 46.2 | 121k / 168k / 256k |
 | Kad Suan Kaew: entrance | ทางเข้ากาดสวนแก้ว | `KadSuanKaew_Entrance` | 27.9 × 19.3 × 15.4 | 115k / 108k / 23k |
+
+## Chiang Mai University
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| CMU: gate | ประตูหน้า มหาวิทยาลัยเชียงใหม่ | `CMU_Gate` | 31.3 × 10.2 × 5.7 | 253k / 265k / 49k |
+| CMU: sala Tham | ศาลาธรรม มหาวิทยาลัยเชียงใหม่ | `CMU_SalaTham` | 34.4 × 32.7 × 20.3 | 192k / 203k / 63k |
+| CMU: clock tower | หอนาฬิกา มหาวิทยาลัยเชียงใหม่ | `CMU_ClockTower` | 8.4 × 8.4 × 19.2 | 44k / 61k / 66k |
+| CMU: faculty | อาคารเรียนรวม มหาวิทยาลัยเชียงใหม่ | `CMU_Faculty` | 46.4 × 25.1 × 17.2 | 166k / 181k / 36k |
+| Ang Kaew: pavilion | ศาลาริมน้ำ อ่างแก้ว | `AngKaew_Pavilion` | 7.8 × 10.2 × 8.3 | 17k / 24k / 29k |
+| Ang Kaew: embankment | คันหินริมอ่างแก้ว | `AngKaew_Embankment` | 8.9 × 8.2 × 2.0 | 143k / 148k / 16k |
+| Ang Kaew: walkway | สะพานทางเดินสู่ศาลา อ่างแก้ว | `AngKaew_Walkway` | 1.7 × 4.0 × 2.5 | 2.0k / 2.8k / 18k |
 
 ## San Pa Khoi
 
@@ -73,6 +85,8 @@
 | Canna bed | แปลงพุทธรักษา | `CannaBed` | 2.1 × 1.2 × 1.3 | 13k / 7.1k / 22k |
 | Bougainvillea | เฟื่องฟ้าพาดกำแพง | `Bougainvillea` | 8.2 × 6.2 × 3.9 | 49k / 21k / 42k |
 | Hedge segment | รั้วต้นไม้ ช่วง 2 เมตร | `HedgeSegment` | 2.2 × 0.85 × 1.2 | 13k / 4.5k / 66k |
+| Tea bush | พุ่มชา | `TeaBush` | 1.3 × 1.2 × 0.84 | 11k / 2.4k / 30k |
+| Lotus flower | ดอกบัวหลวง | `LotusFlower` | 1.1 × 1.1 × 0.74 | 4.3k / 3.0k / 19k |
 | Moss patch | มอสส์ | `MossPatch` | 1.2 × 1.1 × 0.16 | 6.2k / 5.6k / 15k |
 | Mushrooms | เห็ดโคน | `Mushrooms` | 0.60 × 0.63 × 0.15 | 9.1k / 9.1k / 17k |
 | Roots creeping | รากไม้เลื้อยคลุมพื้น | `RootsCreeping` | 4.8 × 3.4 × 0.41 | 13k / 14k / 15k |
@@ -81,6 +95,7 @@
 | Boulder B | แท่นหินชั้น | `Boulder_B` | 2.9 × 2.1 × 1.1 | 13k / 15k / 8.6k |
 | Rock cluster | กลุ่มหิน | `RockCluster` | 3.7 × 2.6 × 1.6 | 30k / 31k / 15k |
 | Banana plant B | ต้นกล้วย กอที่ 2 | `BananaPlant_B` | 3.7 × 3.4 × 5.6 | 19k / 14k / 26k |
+| Thong kwao | ต้นทองกวาว | `ThongKwao` | 8.7 × 9.3 × 10.9 | 92k / 92k / 161k |
 
 ## Ground
 
@@ -89,6 +104,7 @@
 | Cabbage row | แถวกะหล่ำปลี 2 เมตร | `CabbageRow` | 2.3 × 1.4 × 0.80 | 20k / 16k / 7.2k |
 | Lettuce row | แถวผักกาดหอม 2 เมตร | `LettuceRow` | 2.3 × 1.3 × 0.65 | 21k / 17k / 5.0k |
 | Strawberry row | แถวสตรอว์เบอร์รี สะเมิง 2 เมตร | `StrawberryRow` | 2.4 × 1.4 × 0.73 | 19k / 9.2k / 18k |
+| Lotus pads | ใบบัวลอยน้ำ | `LotusPads` | 3.6 × 2.7 × 0.75 | 11k / 5.9k / 16k |
 | Water hyacinth | ผักตบชวา | `WaterHyacinth` | 1.8 × 1.3 × 0.53 | 5.8k / 4.6k / 15k |
 | Leaf litter | ใบไม้ร่วง 2x2 เมตร | `LeafLitter` | 2.8 × 2.9 × 0.05 | 2.6k / 3.5k / 5.2k |
 | Road: straight | ถนนสองเลน ช่วงตรง 8 เมตร | `Road_Straight` | 7.0 × 8.0 × 0.18 | 7.8k / 22k / 17k |
@@ -101,6 +117,7 @@
 | Ground: forest | พื้นป่า 16 x 16 เมตร | `Ground_Forest` | 16.1 × 16.3 × 0.53 | 17k / 17k / 113k |
 | Plaza: paver | ลานปูหิน 8 x 8 เมตร | `Plaza_Paver` | 8.0 × 8.1 × 0.16 | 16k / 19k / 31k |
 | Hyacinth raft | แพผักตบชวา ยาว 5 เมตร | `HyacinthRaft` | 6.6 × 4.2 × 0.60 | 21k / 20k / 30k |
+| Lotus belt | แนวกอบัวริมน้ำ 8 เมตร | `LotusBelt` | 8.1 × 3.3 × 1.0 | 31k / 16k / 91k |
 
 ## Street
 

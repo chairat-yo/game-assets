@@ -2,7 +2,7 @@
 
 One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 6 of 16 places with 148 models, each made three times. The rest of the 326 models follows.
+> **The kit is uploaded place by place.** Ready now: 7 of 16 places with 160 models, each made three times. The rest of the 326 models follows.
 
 ## Ready now
 
@@ -41,6 +41,12 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 | Normal | Horror | Stylish |
 |---|---|---|
 | ![normal](renders/places/kadsuankaew_normal.jpg) | ![horror](renders/places/kadsuankaew_horror.jpg) | ![stylish](renders/places/kadsuankaew_stylish.jpg) |
+
+### Chiang Mai University · มหาวิทยาลัยเชียงใหม่
+
+| Normal | Horror | Stylish |
+|---|---|---|
+| ![normal](renders/places/cmu_normal.jpg) | ![horror](renders/places/cmu_horror.jpg) | ![stylish](renders/places/cmu_stylish.jpg) |
 
 ## The three moods
 
