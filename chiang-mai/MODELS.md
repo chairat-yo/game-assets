@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-112 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+125 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## City
 
@@ -45,6 +45,7 @@
 | Banyan tree | ต้นไทรย้อย | `BanyanTree` | 28.4 × 30.6 × 16.0 | 166k / 150k / 57k |
 | Teak tree | ต้นสัก | `TeakTree` | 13.4 × 12.7 × 23.4 | 82k / 57k / 68k |
 | Khasi pine | สนสามใบ ม่อนแจ่มและดอยอินทนนท์ | `KhasiPine` | 11.3 × 12.3 × 23.6 | 121k / 67k / 23k |
+| Cherry blossom | นางพญาเสือโคร่ง | `CherryBlossom` | 9.6 × 9.8 × 11.5 | 97k / 76k / 60k |
 | Golden shower | ต้นราชพฤกษ์ (คูน) | `GoldenShower` | 10.9 × 11.7 × 10.6 | 71k / 68k / 65k |
 | Flame tree | ต้นหางนกยูงฝรั่ง | `FlameTree` | 18.2 × 17.8 × 9.8 | 124k / 100k / 89k |
 | Frangipani | ต้นลีลาวดี (ลั่นทม) | `Frangipani` | 4.4 × 4.4 × 4.5 | 60k / 49k / 100k |
@@ -58,6 +59,7 @@
 | Grass tuft A | กอหญ้าเตี้ย | `GrassTuft_A` | 0.71 × 0.66 × 0.27 | 3.7k / 3.1k / 1.4k |
 | Grass tuft B | กอหญ้าคา | `GrassTuft_B` | 1.2 × 1.1 × 0.95 | 4.6k / 5.0k / 3.4k |
 | Wild flowers | ดอกไม้ป่าริมทาง | `WildFlowers` | 1.4 × 1.1 × 0.68 | 5.6k / 3.9k / 15k |
+| Verbena patch | ทุ่งดอกเวอร์บีน่า ม่อนแจ่ม | `VerbenaPatch` | 2.5 × 2.4 × 1.1 | 11k / 7.9k / 80k |
 | Canna bed | แปลงพุทธรักษา | `CannaBed` | 2.1 × 1.2 × 1.3 | 13k / 7.1k / 22k |
 | Bougainvillea | เฟื่องฟ้าพาดกำแพง | `Bougainvillea` | 8.2 × 6.2 × 3.9 | 49k / 21k / 42k |
 | Moss patch | มอสส์ | `MossPatch` | 1.2 × 1.1 × 0.16 | 6.2k / 5.6k / 15k |
@@ -73,6 +75,9 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Cabbage row | แถวกะหล่ำปลี 2 เมตร | `CabbageRow` | 2.3 × 1.4 × 0.80 | 20k / 16k / 7.2k |
+| Lettuce row | แถวผักกาดหอม 2 เมตร | `LettuceRow` | 2.3 × 1.3 × 0.65 | 21k / 17k / 5.0k |
+| Strawberry row | แถวสตรอว์เบอร์รี สะเมิง 2 เมตร | `StrawberryRow` | 2.4 × 1.4 × 0.73 | 19k / 9.2k / 18k |
 | Water hyacinth | ผักตบชวา | `WaterHyacinth` | 1.8 × 1.3 × 0.53 | 5.8k / 4.6k / 15k |
 | Leaf litter | ใบไม้ร่วง 2x2 เมตร | `LeafLitter` | 2.8 × 2.9 × 0.05 | 2.6k / 3.5k / 5.2k |
 | Road: straight | ถนนสองเลน ช่วงตรง 8 เมตร | `Road_Straight` | 7.0 × 8.0 × 0.18 | 7.8k / 22k / 17k |
@@ -95,6 +100,7 @@
 | Plastic table | โต๊ะพลาสติก | `PlasticTable` | 0.82 × 0.82 × 0.86 | 2.5k / 2.6k / 7.1k |
 | Wood stool table | โต๊ะและม้านั่งไม้ | `WoodStoolTable` | 1.1 × 1.6 × 0.83 | 5.2k / 4.9k / 13k |
 | Parasol | ร่มแม่ค้า | `Parasol` | 2.6 × 2.6 × 2.5 | 3.3k / 4.2k / 16k |
+| Fence bamboo | รั้วไม้ไผ่ | `FenceBamboo` | 2.0 × 0.15 × 1.4 | 18k / 14k / 4.8k |
 | Pot plants | กระถางต้นไม้ | `PotPlants` | 2.2 × 0.97 × 0.93 | 23k / 17k / 25k |
 | Power pole plain | เสาไฟฟ้าไม่มีหม้อแปลง | `PowerPolePlain` | 3.1 × 1.9 × 11.1 | 31k / 34k / 26k |
 | Cable span high | สายไฟแรงสูงระหว่างเสา | `CableSpanHigh` | 12.0 × 1.4 × 0.22 | 498 / 498 / 28k |
@@ -152,6 +158,18 @@
 | Tea drying rack | แคร่ตากใบชา | `TeaDryingRack` | 3.1 × 1.2 × 1.3 | 37k / 26k / 25k |
 | Firewood stack | กองฟืน | `FirewoodStack` | 3.2 × 2.3 × 1.8 | 11k / 15k / 35k |
 | Stone steps | บันไดหินขึ้นร้าน | `StoneSteps` | 2.8 × 3.2 × 2.6 | 30k / 26k / 13k |
+
+## Mon Jam
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Mon Jam: bamboo hut A | กระท่อมไม้ไผ่ม่อนแจ่ม แบบ 1 | `MonJam_BambooHut_A` | 5.0 × 6.7 × 3.9 | 112k / 69k / 34k |
+| Mon Jam: bamboo hut B | กระท่อมไม้ไผ่ม่อนแจ่ม แบบ 2 | `MonJam_BambooHut_B` | 5.3 × 6.6 × 3.5 | 150k / 112k / 35k |
+| Mon Jam: tent | เต็นท์กระโจมม่อนแจ่ม | `MonJam_Tent` | 7.9 × 8.0 × 3.7 | 131k / 74k / 30k |
+| Mon Jam: farm shed | เพิงสวนผักม่อนแจ่ม | `MonJam_FarmShed` | 6.3 × 4.7 × 3.3 | 63k / 45k / 27k |
+| Mon Jam: view swing | ชิงช้าชมวิวม่อนแจ่ม | `MonJam_ViewSwing` | 5.3 × 2.8 × 3.9 | 10k / 12k / 12k |
+| Mon Jam: wood cart | รถไม้ฟอร์มูล่าม้ง | `MonJam_WoodCart` | 1.2 × 1.8 × 0.61 | 4.7k / 7.1k / 22k |
+| Mon Jam: sign frame | กรอบชมวิวม่อนแจ่ม | `MonJam_SignFrame` | 4.8 × 1.9 × 3.2 | 22k / 25k / 25k |
 
 ## Lanna Houses
 
