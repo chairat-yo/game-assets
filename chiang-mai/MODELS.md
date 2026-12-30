@@ -203,7 +203,7 @@
 | Rice sheaf | ฟ่อนข้าว | `RiceSheaf` | 0.81 × 0.78 × 0.95 | 12k / 8.3k / 15k |
 | Cabbage row | แถวกะหล่ำปลี 2 เมตร | `CabbageRow` | 2.3 × 1.4 × 0.80 | 20k / 16k / 7.2k |
 | Lettuce row | แถวผักกาดหอม 2 เมตร | `LettuceRow` | 2.3 × 1.3 × 0.65 | 21k / 17k / 5.0k |
-| Strawberry row | แถวสตรอว์เบอร์รี สะเมิง 2 เมตร | `StrawberryRow` | 2.4 × 1.4 × 0.73 | 19k / 9.2k / 18k |
+| Strawberry row | แถวสตรอว์เบอร์รี สะเมิง 2 เมตร | `StrawberryRow` | 2.4 × 1.4 × 0.70 | 18k / 8.5k / 18k |
 | Lotus pads | ใบบัวลอยน้ำ | `LotusPads` | 3.6 × 2.7 × 0.75 | 11k / 5.9k / 16k |
 | Water hyacinth | ผักตบชวา | `WaterHyacinth` | 1.8 × 1.3 × 0.53 | 5.8k / 4.6k / 15k |
 | Leaf litter | ใบไม้ร่วง 2x2 เมตร | `LeafLitter` | 2.8 × 2.9 × 0.05 | 2.6k / 3.5k / 5.2k |
