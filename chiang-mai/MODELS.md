@@ -1,6 +1,12 @@
 # Every model of the Chiang Mai kit
 
-160 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+175 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+
+## Suan Dok
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Wat Suan Dok: great chedi | พระธาตุเจดีย์ใหญ่ วัดสวนดอก | `WatSuanDok_GreatChedi` | 29.3 × 29.3 × 36.6 | 687k / 695k / 138k |
 
 ## City
 
@@ -13,6 +19,7 @@
 | Nimman mall | ตรอกอิฐย่านนิมมาน | `NimmanMall` | 28.1 × 28.6 × 26.9 | 81k / 117k / 90k |
 | Colonial house | เรือนไม้สักพ่อค้าไม้ | `ColonialHouse` | 17.7 × 14.4 × 14.3 | 82k / 91k / 57k |
 | Condo block | คอนโดมิเนียมยุค 90 | `CondoBlock` | 26.7 × 21.0 × 75.0 | 113k / 197k / 122k |
+| Gas station | ปั๊มน้ำมันเก่า | `GasStation` | 18.0 × 14.0 × 6.5 | 87k / 70k / 51k |
 | Watergate tower | หอประตูระบายน้ำเหมืองฝาย | `WatergateTower` | 14.0 × 6.8 × 14.0 | 14k / 30k / 40k |
 | Backdrop: shop row | แถวตึกฉากหลัง | `Backdrop_ShopRow` | 24.0 × 10.7 × 17.1 | 12k / 11k / 64k |
 | Backdrop: wall | กำแพงบ้านฉากหลัง | `Backdrop_Wall` | 12.8 × 3.2 × 4.5 | 4.1k / 3.3k / 31k |
@@ -28,6 +35,18 @@
 |---|---|---|---|---|
 | Kad Suan Kaew | กาดสวนแก้ว | `KadSuanKaew` | 91.0 × 60.2 × 46.2 | 121k / 168k / 256k |
 | Kad Suan Kaew: entrance | ทางเข้ากาดสวนแก้ว | `KadSuanKaew_Entrance` | 27.9 × 19.3 × 15.4 | 115k / 108k / 23k |
+
+## Suan Dok Hospital
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Suan Dok hospital | โรงพยาบาลมหาราชนครเชียงใหม่ (สวนดอก) | `SuanDokHospital` | 88.5 × 59.8 × 63.0 | 423k / 533k / 86k |
+| Hospital: covered walk | ทางเดินมีหลังคา โรงพยาบาล | `Hospital_CoveredWalk` | 6.0 × 4.0 × 3.4 | 10k / 12k / 9.7k |
+| Hospital: covered walk B | ทางเดินมีหลังคา เวชระเบียน | `Hospital_CoveredWalk_B` | 6.0 × 4.0 × 3.4 | 10k / 12k / 9.7k |
+| Hospital: covered walk C | ทางเดินมีหลังคา ห้องฉุกเฉิน | `Hospital_CoveredWalk_C` | 6.0 × 4.0 × 3.4 | 10k / 12k / 9.7k |
+| Hospital: covered walk D | ทางเดินมีหลังคา ห้องจ่ายยา | `Hospital_CoveredWalk_D` | 6.0 × 4.0 × 3.4 | 10k / 12k / 9.7k |
+| Hospital bed | เตียงผู้ป่วย | `HospitalBed` | 1.0 × 2.3 × 1.1 | 7.2k / 7.2k / 14k |
+| Drip stand | เสาน้ำเกลือ | `IVStand` | 0.58 × 0.60 × 2.0 | 2.2k / 2.2k / 9.7k |
 
 ## Chiang Mai University
 
@@ -117,6 +136,9 @@
 | Ground: forest | พื้นป่า 16 x 16 เมตร | `Ground_Forest` | 16.1 × 16.3 × 0.53 | 17k / 17k / 113k |
 | Plaza: paver | ลานปูหิน 8 x 8 เมตร | `Plaza_Paver` | 8.0 × 8.1 × 0.16 | 16k / 19k / 31k |
 | Hyacinth raft | แพผักตบชวา ยาว 5 เมตร | `HyacinthRaft` | 6.6 × 4.2 × 0.60 | 21k / 20k / 30k |
+| Pavement: ramp | ทางเท้า ทางรถเข้าออก 4 เมตร | `Pavement_Ramp` | 4.0 × 2.4 × 0.25 | 4.0k / 5.5k / 17k |
+| Pavement: ramp end L | ทางเท้า ปลายทางลาด ซ้าย | `Pavement_RampEnd_L` | 4.0 × 2.4 × 0.31 | 6.3k / 8.6k / 17k |
+| Pavement: ramp end R | ทางเท้า ปลายทางลาด ขวา | `Pavement_RampEnd_R` | 4.0 × 2.4 × 0.32 | 6.3k / 8.6k / 17k |
 | Lotus belt | แนวกอบัวริมน้ำ 8 เมตร | `LotusBelt` | 8.1 × 3.3 × 1.0 | 31k / 16k / 91k |
 
 ## Street
@@ -134,6 +156,7 @@
 | Post box | ตู้ไปรษณีย์ | `PostBox` | 0.43 × 0.38 × 1.4 | 1.3k / 2.6k / 25k |
 | Phone booth | ตู้โทรศัพท์ | `PhoneBooth` | 0.99 × 1.0 × 2.2 | 3.1k / 5.0k / 15k |
 | Spirit house | ศาลพระภูมิ | `SpiritHouse` | 1.2 × 1.3 × 2.2 | 45k / 46k / 21k |
+| Vending fridge | ตู้แช่เครื่องดื่ม | `VendingFridge` | 0.62 × 0.70 × 1.9 | 7.5k / 5.6k / 18k |
 | Plastic table | โต๊ะพลาสติก | `PlasticTable` | 0.82 × 0.82 × 0.86 | 2.5k / 2.6k / 7.1k |
 | Wood stool table | โต๊ะและม้านั่งไม้ | `WoodStoolTable` | 1.1 × 1.6 × 0.83 | 5.2k / 4.9k / 13k |
 | Parasol | ร่มแม่ค้า | `Parasol` | 2.6 × 2.6 × 2.5 | 3.3k / 4.2k / 16k |
@@ -150,6 +173,8 @@
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
 | Stall fruit | แผงผลไม้ | `StallFruit` | 2.8 × 2.3 × 2.8 | 116k / 66k / 46k |
+| Stall flowers | แผงดอกไม้กาดหลวง | `StallFlowers` | 3.5 × 2.4 × 2.5 | 89k / 62k / 79k |
+| Stall food | แผงไส้อั่วและของย่าง | `StallFood` | 2.8 × 2.2 × 2.8 | 88k / 34k / 39k |
 
 ## Festival and craft
 

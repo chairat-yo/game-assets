@@ -8,7 +8,7 @@ Original 3D models for games.
 | [animals](animals) | Thai elephant and swamp buffalo, each in a realistic and a cel-shaded cartoon version: rigged, animated, three levels of detail |
 | [thai-games](thai-games) | 96 Thai traditional games (การละเล่นไทย) as animated cel-shaded sets: 9 rigged kids with 47 moves, 270 props and scenery pieces, a browser viewer, and toon shaders for three.js, Godot and Unity |
 | [dogs-and-cats](dogs-and-cats) | 404 dog breeds and 106 cat breeds, each realistic and cel-shaded cartoon: 1,020 models, all rigged, 40 behaviours each, two levels of detail, with a browser viewer |
-| [chiang-mai](chiang-mai) | Chiang Mai in three moods, normal, horror and stylish, uploaded place by place. Ready now: 7 of 16 places (Wat Umong, Yang-tree road to Lamphun, Ping river, Mae Kampong, Mon Jam, Kad Suan Kaew, Chiang Mai University) with 160 models each made three times, three levels of detail, 2K textures, an Unreal Engine 5 import script and a browser viewer |
+| [chiang-mai](chiang-mai) | Chiang Mai in three moods, normal, horror and stylish, uploaded place by place. Ready now: 8 of 16 places (Wat Umong, Yang-tree road to Lamphun, Ping river, Mae Kampong, Mon Jam, Kad Suan Kaew, Chiang Mai University, Suan Dok Hospital) with 175 models each made three times, three levels of detail, 2K textures, an Unreal Engine 5 import script and a browser viewer |
 
 ![The three capybaras](capybara/previews/capybaras.png)
 
