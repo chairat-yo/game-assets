@@ -48,7 +48,7 @@ THIN = lambda k, t: 1. if k != 'S' or t < 12000 else max(.42, (12000 + (t - 1200
 def sig(P):
     """fingerprint of a model in all its levels: new=1 skips what has not changed since the last export"""
     import hashlib; h = hashlib.md5()
-    for p in P: u, m = np.unique(p.m, return_inverse=True); h.update('|'.join(G.MATS[i] for i in u).encode()); [h.update(np.ascontiguousarray(np.round(np.asarray(x, np.float32), 4) + 0.).tobytes()) for x in (p.v, p.uv, p.c)]; h.update(np.asarray(p.f, np.int32).tobytes()); h.update(np.asarray(m, np.int16).tobytes())
+    for p in P: u, m = np.unique(p.m, return_inverse=True); nm = np.array([G.MATS[i] for i in u]); o = np.argsort(nm); m = np.argsort(o)[m]; h.update('|'.join(nm[o]).encode()); [h.update(np.ascontiguousarray(np.round(np.asarray(x, np.float32), 4) + 0.).tobytes()) for x in (p.v, p.uv, p.c)]; h.update(np.asarray(p.f, np.int32).tobytes()); h.update(np.asarray(m, np.int16).tobytes())
     return h.hexdigest()
 info = {}
 os.makedirs('work/exhash', exist_ok=True)

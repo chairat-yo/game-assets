@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-92 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+112 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## City
 
@@ -44,6 +44,7 @@
 | Bodhi tree | ต้นศรีมหาโพธิ์กับไม้ค้ำ | `BodhiTree` | 17.3 × 17.3 × 18.2 | 133k / 111k / 85k |
 | Banyan tree | ต้นไทรย้อย | `BanyanTree` | 28.4 × 30.6 × 16.0 | 166k / 150k / 57k |
 | Teak tree | ต้นสัก | `TeakTree` | 13.4 × 12.7 × 23.4 | 82k / 57k / 68k |
+| Khasi pine | สนสามใบ ม่อนแจ่มและดอยอินทนนท์ | `KhasiPine` | 11.3 × 12.3 × 23.6 | 121k / 67k / 23k |
 | Golden shower | ต้นราชพฤกษ์ (คูน) | `GoldenShower` | 10.9 × 11.7 × 10.6 | 71k / 68k / 65k |
 | Flame tree | ต้นหางนกยูงฝรั่ง | `FlameTree` | 18.2 × 17.8 × 9.8 | 124k / 100k / 89k |
 | Frangipani | ต้นลีลาวดี (ลั่นทม) | `Frangipani` | 4.4 × 4.4 × 4.5 | 60k / 49k / 100k |
@@ -57,11 +58,15 @@
 | Grass tuft A | กอหญ้าเตี้ย | `GrassTuft_A` | 0.71 × 0.66 × 0.27 | 3.7k / 3.1k / 1.4k |
 | Grass tuft B | กอหญ้าคา | `GrassTuft_B` | 1.2 × 1.1 × 0.95 | 4.6k / 5.0k / 3.4k |
 | Wild flowers | ดอกไม้ป่าริมทาง | `WildFlowers` | 1.4 × 1.1 × 0.68 | 5.6k / 3.9k / 15k |
+| Canna bed | แปลงพุทธรักษา | `CannaBed` | 2.1 × 1.2 × 1.3 | 13k / 7.1k / 22k |
 | Bougainvillea | เฟื่องฟ้าพาดกำแพง | `Bougainvillea` | 8.2 × 6.2 × 3.9 | 49k / 21k / 42k |
 | Moss patch | มอสส์ | `MossPatch` | 1.2 × 1.1 × 0.16 | 6.2k / 5.6k / 15k |
 | Mushrooms | เห็ดโคน | `Mushrooms` | 0.60 × 0.63 × 0.15 | 9.1k / 9.1k / 17k |
 | Roots creeping | รากไม้เลื้อยคลุมพื้น | `RootsCreeping` | 4.8 × 3.4 × 0.41 | 13k / 14k / 15k |
 | Fern cluster | กอเฟิร์น | `FernCluster` | 1.6 × 1.6 × 0.40 | 6.0k / 3.3k / 7.5k |
+| Boulder A | ก้อนหินแกรนิตกลม | `Boulder_A` | 2.4 × 1.8 × 1.5 | 10k / 16k / 7.9k |
+| Boulder B | แท่นหินชั้น | `Boulder_B` | 2.9 × 2.1 × 1.1 | 13k / 15k / 8.6k |
+| Rock cluster | กลุ่มหิน | `RockCluster` | 3.7 × 2.6 × 1.6 | 30k / 31k / 15k |
 | Banana plant B | ต้นกล้วย กอที่ 2 | `BananaPlant_B` | 3.7 × 3.4 × 5.6 | 19k / 14k / 26k |
 
 ## Ground
@@ -88,11 +93,13 @@
 | Road sign set | ป้ายจราจร | `RoadSignSet` | 5.5 × 0.32 × 3.0 | 32k / 35k / 17k |
 | Spirit house | ศาลพระภูมิ | `SpiritHouse` | 1.2 × 1.3 × 2.2 | 45k / 46k / 21k |
 | Plastic table | โต๊ะพลาสติก | `PlasticTable` | 0.82 × 0.82 × 0.86 | 2.5k / 2.6k / 7.1k |
+| Wood stool table | โต๊ะและม้านั่งไม้ | `WoodStoolTable` | 1.1 × 1.6 × 0.83 | 5.2k / 4.9k / 13k |
 | Parasol | ร่มแม่ค้า | `Parasol` | 2.6 × 2.6 × 2.5 | 3.3k / 4.2k / 16k |
 | Pot plants | กระถางต้นไม้ | `PotPlants` | 2.2 × 0.97 × 0.93 | 23k / 17k / 25k |
 | Power pole plain | เสาไฟฟ้าไม่มีหม้อแปลง | `PowerPolePlain` | 3.1 × 1.9 × 11.1 | 31k / 34k / 26k |
 | Cable span high | สายไฟแรงสูงระหว่างเสา | `CableSpanHigh` | 12.0 × 1.4 × 0.22 | 498 / 498 / 28k |
 | Street lamp: lantern | เสาไฟโคมเดี่ยว | `StreetLamp_Lantern` | 0.46 × 0.46 × 3.3 | 33k / 35k / 18k |
+| Village pole | เสาไฟหมู่บ้าน | `VillagePole` | 0.84 × 1.3 × 8.3 | 8.5k / 11k / 28k |
 
 ## Festival and craft
 
@@ -127,6 +134,24 @@
 | Pickup truck | รถกระบะ | `PickupTruck` | 2.2 × 5.4 × 1.9 | 97k / 122k / 66k |
 | City car | รถเก๋ง | `CityCar` | 2.1 × 4.0 × 1.6 | 99k / 123k / 50k |
 | Pickup truck B | รถกระบะบรรทุก | `PickupTruck_B` | 2.1 × 5.0 × 2.0 | 104k / 110k / 54k |
+
+## Mae Kampong
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Mae Kampong: house A | บ้านไม้แม่กำปอง แบบ 1 | `MaeKampong_House_A` | 7.8 × 9.9 × 6.5 | 161k / 138k / 65k |
+| Mae Kampong: house B | บ้านไม้แม่กำปอง แบบ 2 | `MaeKampong_House_B` | 10.1 × 7.8 × 6.4 | 110k / 105k / 41k |
+| Mae Kampong: house C | บ้านไม้แม่กำปอง แบบ 3 | `MaeKampong_House_C` | 8.7 × 8.0 × 6.3 | 115k / 114k / 39k |
+| Mae Kampong: shop house | ร้านกาแฟแม่กำปอง | `MaeKampong_ShopHouse` | 9.2 × 8.4 × 6.4 | 205k / 140k / 48k |
+| Mae Kampong: coffee deck | ลานกาแฟริมห้วย | `MaeKampong_CoffeeDeck` | 8.6 × 8.5 × 7.1 | 169k / 121k / 35k |
+| Mae Kampong: homestay | โฮมสเตย์แม่กำปอง | `MaeKampong_Homestay` | 11.9 × 9.6 × 8.9 | 186k / 181k / 37k |
+| Mae Kampong: footbridge | สะพานไม้ข้ามห้วยแม่กำปอง | `MaeKampong_Footbridge` | 7.9 × 2.9 × 2.3 | 30k / 23k / 13k |
+| Mae Kampong: stream channel | ลำห้วยแม่กำปอง | `MaeKampong_StreamChannel` | 5.1 × 6.5 × 2.2 | 242k / 209k / 43k |
+| Mae Kampong: lane module | ทางเดินในหมู่บ้านแม่กำปอง | `MaeKampong_LaneModule` | 6.1 × 6.2 × 0.98 | 107k / 111k / 26k |
+| Mae Kampong: viharn wood | วิหารไม้ วัดคันธาพฤกษา | `MaeKampong_ViharnWood` | 9.3 × 12.0 × 7.9 | 566k / 655k / 44k |
+| Tea drying rack | แคร่ตากใบชา | `TeaDryingRack` | 3.1 × 1.2 × 1.3 | 37k / 26k / 25k |
+| Firewood stack | กองฟืน | `FirewoodStack` | 3.2 × 2.3 × 1.8 | 11k / 15k / 35k |
+| Stone steps | บันไดหินขึ้นร้าน | `StoneSteps` | 2.8 × 3.2 × 2.6 | 30k / 26k / 13k |
 
 ## Lanna Houses
 
