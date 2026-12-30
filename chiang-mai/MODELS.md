@@ -1,6 +1,6 @@
 # Every model of the Chiang Mai kit
 
-198 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
+210 models, each in three styles. File names: `SM_CM_<name>_<N|H|S>`. Sizes are width × depth × height in metres of the normal version; the three numbers are triangles of the most detailed level in normal / horror / stylish.
 
 ## Old City
 
@@ -143,6 +143,8 @@
 
 | Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
 |---|---|---|---|---|
+| Rice patch | ข้าวในนา 1x1 เมตร | `RicePatch` | 1.6 × 1.7 × 0.75 | 9.8k / 11k / 12k |
+| Rice sheaf | ฟ่อนข้าว | `RiceSheaf` | 0.81 × 0.78 × 0.95 | 12k / 8.3k / 15k |
 | Cabbage row | แถวกะหล่ำปลี 2 เมตร | `CabbageRow` | 2.3 × 1.4 × 0.80 | 20k / 16k / 7.2k |
 | Lettuce row | แถวผักกาดหอม 2 เมตร | `LettuceRow` | 2.3 × 1.3 × 0.65 | 21k / 17k / 5.0k |
 | Strawberry row | แถวสตรอว์เบอร์รี สะเมิง 2 เมตร | `StrawberryRow` | 2.4 × 1.4 × 0.73 | 19k / 9.2k / 18k |
@@ -162,6 +164,8 @@
 | Pavement: ramp | ทางเท้า ทางรถเข้าออก 4 เมตร | `Pavement_Ramp` | 4.0 × 2.4 × 0.25 | 4.0k / 5.5k / 17k |
 | Pavement: ramp end L | ทางเท้า ปลายทางลาด ซ้าย | `Pavement_RampEnd_L` | 4.0 × 2.4 × 0.31 | 6.3k / 8.6k / 17k |
 | Pavement: ramp end R | ทางเท้า ปลายทางลาด ขวา | `Pavement_RampEnd_R` | 4.0 × 2.4 × 0.32 | 6.3k / 8.6k / 17k |
+| Rice stubble | ตอซังข้าว 1x1 เมตร | `RiceStubble` | 1.2 × 1.3 × 0.36 | 2.5k / 2.8k / 6.0k |
+| Rice sheaf row | แถวฟ่อนข้าวบนตอซัง 4 เมตร | `RiceSheafRow` | 1.6 × 4.3 × 0.39 | 35k / 35k / 53k |
 | Lotus belt | แนวกอบัวริมน้ำ 8 เมตร | `LotusBelt` | 8.1 × 3.3 × 1.0 | 31k / 16k / 91k |
 
 ## Street
@@ -290,10 +294,23 @@
 |---|---|---|---|---|
 | Kalae house | เรือนกาแล | `KalaeHouse` | 11.2 × 15.0 × 8.4 | 252k / 239k / 85k |
 | Tai Lue house | เรือนไทลื้อ | `TaiLueHouse` | 10.2 × 11.9 × 7.5 | 185k / 168k / 55k |
+| Rice barn | หลองข้าว | `RiceBarn` | 9.8 × 6.6 × 7.7 | 132k / 119k / 30k |
 | Teak house: city | บ้านไม้สักสองชั้นในเมืองเก่า | `TeakHouse_City` | 10.9 × 9.1 × 10.2 | 273k / 249k / 29k |
 | Wood shop: old town | ร้านไม้แกะสลักเมืองเก่า | `WoodShop_OldTown` | 6.5 × 9.4 × 7.9 | 147k / 143k / 86k |
 | Sala rest | ศาลาริมทาง | `SalaRest` | 5.7 × 4.7 × 4.3 | 51k / 48k / 33k |
 | Well sala | ศาลาบ่อน้ำ | `WellSala` | 3.9 × 3.5 × 3.5 | 27k / 27k / 28k |
+| Buffalo shed | คอกควาย | `BuffaloShed` | 5.8 × 5.1 × 3.3 | 44k / 37k / 30k |
+| Lanna gate | ซุ้มประตูบ้านล้านนา | `LannaGate` | 4.1 × 2.0 × 3.6 | 20k / 20k / 20k |
+
+## Countryside
+
+| Model | ชื่อไทย | Name in the files | Size (m) | Triangles N / H / S |
+|---|---|---|---|---|
+| Rice field: bank | คันนา | `RiceField_Bank` | 4.1 × 3.0 × 1.1 | 72k / 61k / 14k |
+| Scarecrow bamboo | หุ่นไล่กาไม้ไผ่ | `ScarecrowBamboo` | 1.8 × 0.87 × 1.9 | 12k / 14k / 20k |
+| Water wheel | หลุกวิดน้ำไม้ไผ่ | `WaterWheel` | 7.5 × 4.8 × 5.5 | 62k / 46k / 30k |
+| Irrigation sluice | ประตูน้ำเหมืองฝาย | `IrrigationSluice` | 4.4 × 4.5 × 2.7 | 52k / 53k / 24k |
+| Straw stack | ลอมฟาง | `StrawStack` | 3.5 × 3.5 × 3.0 | 18k / 18k / 21k |
 
 ## Wat Umong
 
