@@ -3,7 +3,7 @@
 cd "$(dirname "$0")"; W="$(cygpath -m "$PWD")/work"; k=$1; d=$(case $k in N) echo normal;; H) echo horror;; S) echo stylish;; esac); mkdir -p ../renders/thumbs/$d work/th
 if [ -n "$2" ]; then L=(${2//,/ }); else L=($(./py.sh -c "from cm import assets as A; A.load(); print(' '.join(A.REG))" | tr -d '\r')); fi
 for ((i=0; i<${#L[@]}; i+=30)); do V=(); M=()
-  for n in "${L[@]:i:30}"; do [ -z "$2" ] && [ -f ../renders/thumbs/$d/$n.jpg ] && continue; x=''; case $n in River_Bank|Moat_Bank) x='gz=-2.4 el=20';; LannaLantern_*) x='gz=-1.9 el=4';; LanternString*) x='gz=-1.6 el=4';; CableSpan*) x='gz=-3 el=4';; BoSangUmbrella_C) x='gz=-1.4 el=6';; Road_*|Ground_*|Pavement_*|River_*|Plaza_*) x='gz=-.35 el=26 zoom=1.2';; esac; V+=($k $n $W/th/${n}_$k.png spp=8 w=480 h=360 az=28 el=12 $x +); M+=($n); done
+  for n in "${L[@]:i:30}"; do [ -z "$2" ] && [ -f ../renders/thumbs/$d/$n.jpg ] && continue; x=''; case $n in River_Bank|Moat_Bank) x='gz=-2.4 el=20';; LannaLantern_*) x='gz=-1.9 el=4';; TungFlag*) x='gz=-3.6 el=4';; LanternString*) x='gz=-1.6 el=4';; CableSpan*) x='gz=-3 el=4';; BoSangUmbrella_C) x='gz=-1.4 el=6';; Road_*|Ground_*|Pavement_*|River_*|Plaza_*) x='gz=-.35 el=26 zoom=1.2';; esac; V+=($k $n $W/th/${n}_$k.png spp=8 w=480 h=360 az=28 el=12 $x +); M+=($n); done
   [ ${#V[@]} = 0 ] && continue
   SCRIPT=look.py ./scene.sh "${V[@]}" 2>&1 | grep -i "error" 
   python - "$d" "$k" "${M[@]}" <<'P'

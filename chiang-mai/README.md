@@ -1,108 +1,8 @@
 # เชียงใหม่ · Chiang Mai game kit
 
-One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
+One city, three moods. 326 models of Chiang Mai, each made three times: **normal**, **horror** and **stylish**. Built for Unreal Engine 5, with files for any other engine too.
 
-> **The kit is uploaded place by place.** Ready now: 16 of 16 places with 247 models, each made three times. The rest of the 326 models follows.
-
-## Ready now
-
-### Wat Umong · วัดอุโมงค์
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/umong_normal.jpg) | ![horror](renders/places/umong_horror.jpg) | ![stylish](renders/places/umong_stylish.jpg) |
-
-### Yang-tree road to Lamphun · เส้นต้นยาง
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/yangna_normal.jpg) | ![horror](renders/places/yangna_horror.jpg) | ![stylish](renders/places/yangna_stylish.jpg) |
-
-### Ping river · แม่น้ำปิง
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/ping_normal.jpg) | ![horror](renders/places/ping_horror.jpg) | ![stylish](renders/places/ping_stylish.jpg) |
-
-### Mae Kampong · แม่กำปอง
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/maekampong_normal.jpg) | ![horror](renders/places/maekampong_horror.jpg) | ![stylish](renders/places/maekampong_stylish.jpg) |
-
-### Mon Jam · ม่อนแจ่ม
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/monjam_normal.jpg) | ![horror](renders/places/monjam_horror.jpg) | ![stylish](renders/places/monjam_stylish.jpg) |
-
-### Kad Suan Kaew · กาดสวนแก้ว
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/kadsuankaew_normal.jpg) | ![horror](renders/places/kadsuankaew_horror.jpg) | ![stylish](renders/places/kadsuankaew_stylish.jpg) |
-
-### Chiang Mai University · มหาวิทยาลัยเชียงใหม่
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/cmu_normal.jpg) | ![horror](renders/places/cmu_horror.jpg) | ![stylish](renders/places/cmu_stylish.jpg) |
-
-### Suan Dok Hospital · โรงพยาบาลสวนดอก
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/hospital_normal.jpg) | ![horror](renders/places/hospital_horror.jpg) | ![stylish](renders/places/hospital_stylish.jpg) |
-
-### Kad Luang (Warorot) · กาดหลวง
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/warorot_normal.jpg) | ![horror](renders/places/warorot_horror.jpg) | ![stylish](renders/places/warorot_stylish.jpg) |
-
-### San Pa Khoi market · กาดสันป่าข่อย
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/sanpakhoi_normal.jpg) | ![horror](renders/places/sanpakhoi_horror.jpg) | ![stylish](renders/places/sanpakhoi_stylish.jpg) |
-
-### Rice country · ทุ่งนา
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/ricefield_normal.jpg) | ![horror](renders/places/ricefield_horror.jpg) | ![stylish](renders/places/ricefield_stylish.jpg) |
-
-### Tha Phae Gate · ประตูท่าแพ
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/thaphae_normal.jpg) | ![horror](renders/places/thaphae_horror.jpg) | ![stylish](renders/places/thaphae_stylish.jpg) |
-
-### Wat Chedi Luang · วัดเจดีย์หลวง
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/chediluang_normal.jpg) | ![horror](renders/places/chediluang_horror.jpg) | ![stylish](renders/places/chediluang_stylish.jpg) |
-
-### Old town street · ถนนเมืองเก่า
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/oldtown_normal.jpg) | ![horror](renders/places/oldtown_horror.jpg) | ![stylish](renders/places/oldtown_stylish.jpg) |
-
-### The golden chedi of Doi Suthep · พระธาตุดอยสุเทพ
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/goldchedi_normal.jpg) | ![horror](renders/places/goldchedi_horror.jpg) | ![stylish](renders/places/goldchedi_stylish.jpg) |
-
-### The naga stairs of Doi Suthep · บันไดนาค ดอยสุเทพ
-
-| Normal | Horror | Stylish |
-|---|---|---|
-| ![normal](renders/places/doisuthep_normal.jpg) | ![horror](renders/places/doisuthep_horror.jpg) | ![stylish](renders/places/doisuthep_stylish.jpg) |
-
-## The three moods
+![Tha Phae Gate in the three moods](renders/moods.jpg)
 
 | Normal | Horror | Stylish |
 |---|---|---|
@@ -110,7 +10,7 @@ One city, three moods: **normal**, **horror** and **stylish**. Built for Unreal 
 
 All models with Thai names, sizes and triangle counts: [MODELS.md](MODELS.md). Bigger pictures: [renders](renders).
 
-## All places of the kit
+## Places
 
 | | |
 |---|---|
@@ -121,6 +21,12 @@ All models with Thai names, sizes and triangle counts: [MODELS.md](MODELS.md). B
 | Yang-tree road to Lamphun · เส้นต้นยาง | Tha Phae Gate, city wall, bastions, moat |
 | Wat Chedi Luang, Phra Singh, Phan Tao, Chiang Man, Lok Moli, Suan Dok, Chet Yot, Sri Suphan, Ku Tao, Ton Kwen | Doi Suthep with its naga stairs and golden terrace, Doi Inthanon, Wiang Kum Kam |
 | Old town streets, Three Kings Square, Nimman | Ping river, its bridges, the rice country |
+
+All sixteen places in the three moods:
+
+![Sixteen places of Chiang Mai, each normal, horror and stylish](renders/places.jpg)
+
+The full-size pictures are in [renders/places](renders/places).
 
 Plus teak houses, vehicles, street furniture, market goods, festival pieces, trees, plants, rocks, roads, pavements, water and ground tiles.
 
@@ -144,7 +50,7 @@ Then open <http://localhost:8000/viewer/>. Drag to turn, scroll to zoom, ← →
 | `textures/<style>` | full-size sets, up to 2048 px: `T_CM_<N\|H\|S>_<Material>_<BC\|N\|ORM>` (colour, DirectX normal, occlusion + roughness + metal) |
 | `textures/web` | small copies with OpenGL normals, used by the GLB files |
 | `unreal` | `import_chiangmai.py` brings everything into Unreal: textures, six master materials, instances, meshes with LODs, collision and Nanite |
-| `renders` | places and one small picture per model |
+| `renders` | the finished places and one small picture per model |
 | `viewer`, `catalog.json` | the browser viewer and its data |
 | `source` | the Python and Blender 5.3 scripts that make all of it. Nothing was downloaded: every shape and every texture is code |
 
