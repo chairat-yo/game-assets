@@ -1,0 +1,6 @@
+*.fbx binary -delta
+*.glb binary -delta
+*.jpg binary -delta
+*.png binary -delta
+*.webp binary -delta
+*.mp4 binary -delta

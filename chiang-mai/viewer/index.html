@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เชียงใหม่ · Chiang Mai game kit</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M10 4h12l5 8-5 10H10L5 12z' fill='%23ffb27a' stroke='%237a2338' stroke-width='2'/><path d='M12 22v7M16 22v8M20 22v7' stroke='%23c8413a' stroke-width='2'/></svg>">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body data-mood="N">
+<script>{ const m = location.hash.split("/")[1]; document.body.dataset.mood = m === "H" || m === "S" ? m : "N"; }</script>
+<canvas id="c" aria-label="3D view"></canvas>
+<aside id="side">
+  <header><h1><span lang="th">เชียงใหม่</span><small>Chiang Mai game kit</small></h1><button id="close" aria-label="Close list">✕</button></header>
+  <input id="q" type="search" placeholder="Search · ค้นหา" aria-label="Search">
+  <div id="groups"></div>
+  <div id="list" role="listbox" aria-label="Models"></div>
+</aside>
+<button id="menu" aria-label="Open list">Browse</button>
+<div id="moods" role="group" aria-label="Style">
+  <button data-m="N">Normal</button><button data-m="H">Horror</button><button data-m="S">Stylish</button><button data-m="A">Side by side</button>
+</div>
+<section id="info">
+  <div><h2 lang="th"></h2><h3></h3><p id="stats"></p></div>
+  <div id="ctl">
+    <button id="prev" aria-label="Previous model">‹</button><button id="next" aria-label="Next model">›</button>
+    <button id="turn" aria-pressed="false">Turntable</button><button id="wire" aria-pressed="false">Wireframe</button><button id="man" aria-pressed="false">Person for scale</button><button id="home">Reset view</button><a id="dl" download>Download GLB</a>
+  </div>
+</section>
+<div id="load" hidden><i></i></div><p id="err" role="alert" hidden></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

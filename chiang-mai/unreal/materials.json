@@ -1,0 +1,1074 @@
+{
+"agedteak": {
+"kind": "Surface"
+},
+"aquatile": {
+"kind": "Surface"
+},
+"asphalt": {
+"kind": "Surface"
+},
+"aurum": {
+"kind": "Surface"
+},
+"bamboo": {
+"kind": "Surface"
+},
+"bamdeck": {
+"kind": "Surface"
+},
+"bananaleaf": {
+"kind": "Surface"
+},
+"bankearth": {
+"kind": "Surface"
+},
+"banstem": {
+"kind": "Surface"
+},
+"bark": {
+"kind": "Surface"
+},
+"barkcarve": {
+"kind": "Surface"
+},
+"barkcherry": {
+"kind": "Surface"
+},
+"barkclay": {
+"kind": "Surface"
+},
+"barkfig": {
+"kind": "Surface"
+},
+"barkkhasi": {
+"kind": "Surface"
+},
+"barkpalm": {
+"kind": "Surface"
+},
+"barkpine": {
+"kind": "Surface"
+},
+"barkrain": {
+"kind": "Surface"
+},
+"barkteak": {
+"kind": "Surface"
+},
+"barkyang": {
+"kind": "Surface"
+},
+"barkyangna": {
+"kind": "Surface"
+},
+"blacklattice": {
+"kind": "Surface"
+},
+"blackstucco": {
+"kind": "Surface"
+},
+"bloom": {
+"kind": "Masked"
+},
+"bloomnat": {
+"kind": "Masked"
+},
+"blosscherry": {
+"kind": "Masked"
+},
+"bluecarve": {
+"kind": "Surface"
+},
+"bractbougain": {
+"kind": "Masked"
+},
+"brick": {
+"kind": "Surface"
+},
+"brickwall": {
+"kind": "Surface"
+},
+"brocadesilk": {
+"kind": "Surface",
+"two": 1
+},
+"bronze": {
+"kind": "Surface"
+},
+"brookfoam": {
+"kind": "Surface"
+},
+"brookwater": {
+"kind": "Surface"
+},
+"broth": {
+"kind": "Surface"
+},
+"carcoat": {
+"kind": "Surface",
+"set": {
+"Coat": 0.8,
+"CoatRoughness": 0.06
+}
+},
+"carfilm": {
+"kind": "Masked"
+},
+"carpaint": {
+"kind": "Surface",
+"set": {
+"Coat": 0.8,
+"CoatRoughness": 0.06
+}
+},
+"carprint": {
+"kind": "Masked"
+},
+"cartread": {
+"kind": "Surface"
+},
+"castwheel": {
+"kind": "Surface"
+},
+"celadon": {
+"kind": "Surface",
+"set": {
+"Coat": 0.6,
+"CoatRoughness": 0.1
+},
+"two": 1
+},
+"cementtile": {
+"kind": "Surface"
+},
+"ceramic": {
+"kind": "Surface"
+},
+"chedilime": {
+"kind": "Surface"
+},
+"cityboards": {
+"kind": "Surface"
+},
+"citybrick": {
+"kind": "Surface"
+},
+"citycrete": {
+"kind": "Surface"
+},
+"cityenamel": {
+"kind": "Surface"
+},
+"citygoods": {
+"kind": "Surface"
+},
+"cityleaf": {
+"kind": "Masked"
+},
+"citynotes": {
+"kind": "Surface"
+},
+"cityrads": {
+"kind": "Surface"
+},
+"cityrender": {
+"kind": "Surface"
+},
+"cityroom": {
+"kind": "Surface"
+},
+"citysign": {
+"kind": "Surface"
+},
+"cityterrazzo": {
+"kind": "Surface"
+},
+"citytile": {
+"kind": "Surface"
+},
+"clay": {
+"kind": "Surface"
+},
+"clayjar": {
+"kind": "Surface"
+},
+"clayrelief": {
+"kind": "Surface"
+},
+"clearfilm": {
+"kind": "Masked"
+},
+"cloth": {
+"kind": "Surface",
+"two": 1
+},
+"cobble": {
+"kind": "Surface"
+},
+"concrete": {
+"kind": "Surface"
+},
+"cottoncloth": {
+"kind": "Surface",
+"two": 1
+},
+"courtpuddle": {
+"kind": "Surface"
+},
+"crackle": {
+"kind": "Surface",
+"set": {
+"Coat": 0.6,
+"CoatRoughness": 0.1
+}
+},
+"crust": {
+"kind": "Surface"
+},
+"crystal": {
+"kind": "Glass",
+"set": {
+"Opacity": 0.26
+}
+},
+"cvscale": {
+"kind": "Surface"
+},
+"darktile": {
+"kind": "Surface"
+},
+"deckwood": {
+"kind": "Surface"
+},
+"diaper": {
+"kind": "Surface"
+},
+"doorleaf": {
+"kind": "Surface"
+},
+"drybamboo": {
+"kind": "Surface"
+},
+"dryleaf": {
+"kind": "Masked"
+},
+"dryweave": {
+"kind": "Surface"
+},
+"elecement": {
+"kind": "Surface"
+},
+"elelime": {
+"kind": "Surface"
+},
+"eleold": {
+"kind": "Surface"
+},
+"elestucco": {
+"kind": "Surface"
+},
+"fabricsin": {
+"kind": "Surface",
+"two": 1
+},
+"fabricstripe": {
+"kind": "Surface",
+"two": 1
+},
+"fallbody": {
+"kind": "Masked"
+},
+"fallenlime": {
+"kind": "Surface"
+},
+"fibrecem": {
+"kind": "Surface"
+},
+"firebrick": {
+"kind": "Surface"
+},
+"fireclay": {
+"kind": "Surface"
+},
+"flowers": {
+"kind": "Masked"
+},
+"foam": {
+"kind": "Masked"
+},
+"foliage": {
+"kind": "Masked"
+},
+"frothwater": {
+"kind": "Surface"
+},
+"gableband": {
+"kind": "Surface"
+},
+"gablepanel": {
+"kind": "Surface"
+},
+"gallerymural": {
+"kind": "Surface"
+},
+"gatebrick": {
+"kind": "Surface"
+},
+"gilt": {
+"kind": "Surface"
+},
+"giltplate": {
+"kind": "Surface"
+},
+"giltsheet": {
+"kind": "Surface"
+},
+"glass": {
+"kind": "Glass",
+"set": {
+"Opacity": 0.55
+}
+},
+"glassmix": {
+"kind": "Surface",
+"two": 1
+},
+"glassvine": {
+"kind": "Surface",
+"two": 1
+},
+"glaze": {
+"kind": "Surface",
+"set": {
+"Coat": 0.6,
+"CoatRoughness": 0.1
+}
+},
+"glazegem": {
+"kind": "Surface"
+},
+"glazescale": {
+"kind": "Surface"
+},
+"glazesoft": {
+"kind": "Surface"
+},
+"glow": {
+"kind": "Glow",
+"colour": [
+1.0,
+0.55,
+0.18
+]
+},
+"glowcold": {
+"kind": "Glow",
+"colour": [
+0.55,
+0.9,
+0.75
+]
+},
+"glowred": {
+"kind": "Glow",
+"colour": [
+1.0,
+0.12,
+0.06
+]
+},
+"glowwhite": {
+"kind": "Glow",
+"colour": [
+1,
+0.92,
+0.8
+]
+},
+"goldbands": {
+"kind": "Surface"
+},
+"goldblue": {
+"kind": "Surface"
+},
+"goldbraid": {
+"kind": "Surface"
+},
+"goldbrick": {
+"kind": "Surface"
+},
+"goldcarve": {
+"kind": "Surface"
+},
+"goldemboss": {
+"kind": "Surface"
+},
+"goldgreen": {
+"kind": "Surface"
+},
+"goldlace": {
+"kind": "Surface"
+},
+"goldleaves": {
+"kind": "Surface"
+},
+"goldpaper": {
+"kind": "Masked"
+},
+"goldred": {
+"kind": "Surface"
+},
+"goldrose": {
+"kind": "Surface"
+},
+"goldscale": {
+"kind": "Surface"
+},
+"goldsheet": {
+"kind": "Surface"
+},
+"goldskin": {
+"kind": "Surface"
+},
+"goldvine": {
+"kind": "Surface"
+},
+"grass": {
+"kind": "Surface"
+},
+"greygranite": {
+"kind": "Surface"
+},
+"greytile": {
+"kind": "Surface"
+},
+"greywood": {
+"kind": "Surface"
+},
+"ground": {
+"kind": "Surface"
+},
+"hmongcloth": {
+"kind": "Surface",
+"two": 1
+},
+"hyacleaf": {
+"kind": "Masked"
+},
+"jarblue": {
+"kind": "Surface"
+},
+"jarbrown": {
+"kind": "Surface"
+},
+"kadbrick": {
+"kind": "Surface"
+},
+"kanok": {
+"kind": "Surface"
+},
+"khaoma": {
+"kind": "Surface"
+},
+"khoen": {
+"kind": "Surface"
+},
+"kingmarble": {
+"kind": "Surface"
+},
+"kuflake": {
+"kind": "Surface"
+},
+"kuwash": {
+"kind": "Surface"
+},
+"lacquer": {
+"kind": "Surface",
+"set": {
+"Coat": 0.5,
+"CoatRoughness": 0.12
+}
+},
+"laigold": {
+"kind": "Surface"
+},
+"laikham": {
+"kind": "Surface"
+},
+"laithong": {
+"kind": "Surface"
+},
+"lannaband": {
+"kind": "Surface"
+},
+"lannastencil": {
+"kind": "Surface"
+},
+"laterite": {
+"kind": "Surface"
+},
+"leafgold": {
+"kind": "Surface"
+},
+"leavesA": {
+"kind": "Masked"
+},
+"leavesB": {
+"kind": "Masked"
+},
+"leavesC": {
+"kind": "Masked"
+},
+"lens": {
+"kind": "Surface"
+},
+"libraryvine": {
+"kind": "Surface"
+},
+"lichenblack": {
+"kind": "Surface"
+},
+"lichenbrick": {
+"kind": "Surface"
+},
+"lichenhalf": {
+"kind": "Surface"
+},
+"lichenlime": {
+"kind": "Surface"
+},
+"lichenthin": {
+"kind": "Surface"
+},
+"limeclean": {
+"kind": "Surface"
+},
+"limefilm": {
+"kind": "Surface"
+},
+"limeflat": {
+"kind": "Surface"
+},
+"limegrime": {
+"kind": "Surface"
+},
+"limeold": {
+"kind": "Surface"
+},
+"limeroof": {
+"kind": "Surface"
+},
+"limescale": {
+"kind": "Surface"
+},
+"limewall": {
+"kind": "Surface"
+},
+"limewash": {
+"kind": "Surface"
+},
+"litter": {
+"kind": "Masked"
+},
+"logend": {
+"kind": "Surface"
+},
+"luangcrest": {
+"kind": "Surface"
+},
+"lumen": {
+"kind": "Lumen"
+},
+"metal": {
+"kind": "Surface"
+},
+"mirrorblue": {
+"kind": "Surface"
+},
+"mirrorsilver": {
+"kind": "Surface"
+},
+"mistveil": {
+"kind": "Veil"
+},
+"mosaic": {
+"kind": "Surface"
+},
+"mosaicbrown": {
+"kind": "Surface"
+},
+"mosaiclilac": {
+"kind": "Surface"
+},
+"mosaicslate": {
+"kind": "Surface"
+},
+"mossbed": {
+"kind": "Surface"
+},
+"mossmat": {
+"kind": "Surface"
+},
+"mouldwall": {
+"kind": "Surface"
+},
+"mudbank": {
+"kind": "Surface"
+},
+"nagagold": {
+"kind": "Surface"
+},
+"nagascale": {
+"kind": "Surface"
+},
+"nagastripe": {
+"kind": "Surface"
+},
+"nagaverge": {
+"kind": "Surface"
+},
+"oiledteak": {
+"kind": "Surface"
+},
+"oldbrass": {
+"kind": "Surface"
+},
+"oldbrick": {
+"kind": "Surface"
+},
+"oldbronze": {
+"kind": "Surface"
+},
+"oldrender": {
+"kind": "Surface"
+},
+"oldwood": {
+"kind": "Surface"
+},
+"paddywater": {
+"kind": "Surface"
+},
+"paint": {
+"kind": "Surface"
+},
+"paintcrete": {
+"kind": "Surface"
+},
+"paleflower": {
+"kind": "Surface"
+},
+"palegilt": {
+"kind": "Surface"
+},
+"palegold": {
+"kind": "Surface"
+},
+"palepine": {
+"kind": "Surface"
+},
+"paper": {
+"kind": "Surface"
+},
+"parasollace": {
+"kind": "Masked"
+},
+"paver": {
+"kind": "Surface"
+},
+"petalglaze": {
+"kind": "Surface"
+},
+"plaster": {
+"kind": "Surface"
+},
+"plastic": {
+"kind": "Surface"
+},
+"plinthrun": {
+"kind": "Surface"
+},
+"plumekha": {
+"kind": "Masked"
+},
+"poolbed": {
+"kind": "Surface"
+},
+"potstencil": {
+"kind": "Surface"
+},
+"propcard": {
+"kind": "Surface"
+},
+"propflower": {
+"kind": "Masked"
+},
+"puddle": {
+"kind": "Surface"
+},
+"quaycrete": {
+"kind": "Surface"
+},
+"rainlime": {
+"kind": "Surface"
+},
+"rainskin": {
+"kind": "Surface"
+},
+"raklac": {
+"kind": "Surface"
+},
+"rawclay": {
+"kind": "Surface"
+},
+"rednet": {
+"kind": "Surface"
+},
+"redrelief": {
+"kind": "Surface"
+},
+"redscale": {
+"kind": "Surface"
+},
+"repousse": {
+"kind": "Surface"
+},
+"riceears": {
+"kind": "Masked"
+},
+"rind": {
+"kind": "Surface"
+},
+"riverstone": {
+"kind": "Surface"
+},
+"roadpaint": {
+"kind": "Masked"
+},
+"roastskin": {
+"kind": "Surface"
+},
+"rock": {
+"kind": "Surface"
+},
+"rooftile": {
+"kind": "Surface"
+},
+"rubber": {
+"kind": "Surface"
+},
+"rubteak": {
+"kind": "Surface"
+},
+"ruinbrick": {
+"kind": "Surface"
+},
+"ruincourse": {
+"kind": "Surface"
+},
+"rustrock": {
+"kind": "Surface"
+},
+"sapaper": {
+"kind": "Surface"
+},
+"sashcloth": {
+"kind": "Surface",
+"two": 1
+},
+"scaleglaze": {
+"kind": "Surface"
+},
+"scalepave": {
+"kind": "Surface"
+},
+"scrollfield": {
+"kind": "Surface"
+},
+"serpentwood": {
+"kind": "Surface"
+},
+"sidewall": {
+"kind": "Surface"
+},
+"signs": {
+"kind": "Masked"
+},
+"silk": {
+"kind": "Surface",
+"two": 1
+},
+"silver": {
+"kind": "Surface"
+},
+"silverlace": {
+"kind": "Surface"
+},
+"silverplain": {
+"kind": "Surface"
+},
+"silverscale": {
+"kind": "Surface"
+},
+"silvervine": {
+"kind": "Surface"
+},
+"silverwood": {
+"kind": "Surface"
+},
+"silverwork": {
+"kind": "Surface"
+},
+"slab": {
+"kind": "Surface"
+},
+"soil": {
+"kind": "Surface"
+},
+"sootrender": {
+"kind": "Surface"
+},
+"splint": {
+"kind": "Surface"
+},
+"spray": {
+"kind": "Masked"
+},
+"spraybutea": {
+"kind": "Masked"
+},
+"sprayclimb": {
+"kind": "Masked"
+},
+"sprayfern": {
+"kind": "Masked"
+},
+"sprayfig": {
+"kind": "Masked"
+},
+"sprayflower": {
+"kind": "Masked"
+},
+"spraygold": {
+"kind": "Masked"
+},
+"sprayneedle": {
+"kind": "Masked"
+},
+"spraypine": {
+"kind": "Masked"
+},
+"sprayrain": {
+"kind": "Masked"
+},
+"sprayteak": {
+"kind": "Masked"
+},
+"sprayyang": {
+"kind": "Masked"
+},
+"startile": {
+"kind": "Surface"
+},
+"stchrome": {
+"kind": "Surface"
+},
+"steel": {
+"kind": "Surface"
+},
+"stepclay": {
+"kind": "Surface"
+},
+"stepmoss": {
+"kind": "Surface"
+},
+"stgold": {
+"kind": "Surface"
+},
+"stgoldskin": {
+"kind": "Surface"
+},
+"stlamp": {
+"kind": "Surface"
+},
+"stletter": {
+"kind": "Masked"
+},
+"stone": {
+"kind": "Surface"
+},
+"stpaint": {
+"kind": "Surface"
+},
+"stpolish": {
+"kind": "Surface"
+},
+"stprint": {
+"kind": "Masked"
+},
+"straw": {
+"kind": "Surface"
+},
+"strawtuft": {
+"kind": "Masked"
+},
+"streamrock": {
+"kind": "Surface"
+},
+"ststeel": {
+"kind": "Surface"
+},
+"stuccoflower": {
+"kind": "Surface"
+},
+"stuccoscroll": {
+"kind": "Surface"
+},
+"suthlace": {
+"kind": "Masked"
+},
+"tarpplain": {
+"kind": "Surface",
+"two": 1
+},
+"tarpstripe": {
+"kind": "Surface",
+"two": 1
+},
+"teak": {
+"kind": "Surface"
+},
+"teakdark": {
+"kind": "Surface"
+},
+"templebrass": {
+"kind": "Surface"
+},
+"templebrick": {
+"kind": "Surface"
+},
+"templetile": {
+"kind": "Surface"
+},
+"tentfab": {
+"kind": "Surface"
+},
+"terradiaper": {
+"kind": "Surface"
+},
+"thatch": {
+"kind": "Surface"
+},
+"thewada": {
+"kind": "Surface"
+},
+"tilefar": {
+"kind": "Surface"
+},
+"tilepale": {
+"kind": "Surface"
+},
+"tilestrip": {
+"kind": "Surface"
+},
+"tinjok": {
+"kind": "Surface"
+},
+"tinplate": {
+"kind": "Surface"
+},
+"tongleaf": {
+"kind": "Surface"
+},
+"tornsoot": {
+"kind": "Surface"
+},
+"tungcut": {
+"kind": "Masked"
+},
+"tunnelfilm": {
+"kind": "Masked"
+},
+"twill": {
+"kind": "Surface"
+},
+"twillblack": {
+"kind": "Surface"
+},
+"tyre": {
+"kind": "Surface"
+},
+"umbart": {
+"kind": "Masked"
+},
+"umbrella": {
+"kind": "Masked"
+},
+"umongmoss": {
+"kind": "Surface"
+},
+"umongplaster": {
+"kind": "Surface"
+},
+"umongtile": {
+"kind": "Surface"
+},
+"veil": {
+"kind": "Masked"
+},
+"vilfilm": {
+"kind": "Masked"
+},
+"vilgoods": {
+"kind": "Surface"
+},
+"villeaf": {
+"kind": "Surface"
+},
+"villetter": {
+"kind": "Masked"
+},
+"villrock": {
+"kind": "Surface"
+},
+"vineglass": {
+"kind": "Surface",
+"two": 1
+},
+"washedcon": {
+"kind": "Surface"
+},
+"water": {
+"kind": "Surface"
+},
+"weave": {
+"kind": "Surface"
+},
+"wetrock": {
+"kind": "Surface"
+},
+"whiteband": {
+"kind": "Surface"
+},
+"whitelime": {
+"kind": "Surface"
+},
+"whitestencil": {
+"kind": "Surface"
+},
+"woodcarve": {
+"kind": "Surface"
+},
+"wornbrick": {
+"kind": "Surface"
+},
+"wualai": {
+"kind": "Surface"
+},
+"zinc": {
+"kind": "Surface"
+},
+"zodgold": {
+"kind": "Masked"
+}
+}
