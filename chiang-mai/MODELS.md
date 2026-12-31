@@ -425,7 +425,7 @@
 | Wat Umong: tunnel straight | อุโมงค์อิฐ ช่วงตรง 4 เมตร | `WatUmong_TunnelStraight` | 2.5 × 4.0 × 2.7 | 22k / 23k / 35k |
 | Wat Umong: tunnel cross | อุโมงค์อิฐ ทางแยก | `WatUmong_TunnelCross` | 4.0 × 4.0 × 2.7 | 43k / 43k / 47k |
 | Wat Umong: tunnel niche | อุโมงค์อิฐ ปลายทางพร้อมซุ้ม | `WatUmong_TunnelNiche` | 2.5 × 2.4 × 2.7 | 23k / 22k / 55k |
-| Wat Umong: tunnel mound | เนินอุโมงค์ วัดอุโมงค์ | `WatUmong_TunnelMound` | 31.0 × 24.0 × 5.6 | 601k / 533k / 189k |
+| Wat Umong: tunnel mound | เนินอุโมงค์ วัดอุโมงค์ | `WatUmong_TunnelMound` | 30.9 × 24.0 × 5.6 | 615k / 547k / 189k |
 | Wat Umong: chedi | เจดีย์วัดอุโมงค์ | `WatUmong_Chedi` | 14.7 × 14.7 × 19.2 | 350k / 482k / 100k |
 
 ## Wua Lai

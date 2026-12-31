@@ -49,6 +49,7 @@ Then open <http://localhost:8000/viewer/>. Drag to turn, scroll to zoom, ← →
 | `glb/<style>` | the middle level of detail as glTF for the web and other engines, metres, Y up. The textures are shared files in `textures/web` |
 | `textures/<style>` | full-size sets, up to 2048 px: `T_CM_<N\|H\|S>_<Material>_<BC\|N\|ORM>` (colour, DirectX normal, occlusion + roughness + metal) |
 | `textures/web` | small copies with OpenGL normals, used by the GLB files |
+| `godot` | a small add-on that lets Godot 4 open the GLB files |
 | `unreal` | `import_chiangmai.py` brings everything into Unreal: textures, six master materials, instances, meshes with LODs, collision and Nanite |
 | `renders` | the finished places and one small picture per model |
 | `viewer`, `catalog.json` | the browser viewer and its data |
@@ -65,6 +66,18 @@ The script was written against the Unreal Python documentation but **has not bee
 The vertex colours belong to the look: alpha is baked occlusion, RGB tints the texture. Tints go up to 2, so the FBX files carry them as `sqrt(tint / 2)`; in your own material use `tint = 2 * rgb * rgb`, then multiply it with the base colour. The import script does this for Unreal. The GLB files hold the plain tint.
 
 Modular pieces (walls, moat, roads, pavements) sit on a 4 m grid, ground tiles on 16 m.
+
+## Godot 4
+
+The GLB files store positions as whole numbers (`KHR_mesh_quantization`) to stay small. Godot cannot open such files by itself, so the kit has an add-on for it. Tested with Godot 4.7.
+
+1. Copy `godot/addons` into your project folder.
+2. Turn on *Chiang Mai kit* under **Project > Project Settings > Plugins**.
+3. Copy the models you want from `glb/<style>` and their textures from `textures/web/<style>`. Keep these two folder paths in your project (`res://glb/normal/...`, `res://textures/web/normal/...`), because the models look for their textures there.
+
+Models that were in the project before the add-on was on need one right click > **Reimport**. Every model arrives in metres with scale 1, and the vertex colours (tint and baked shade) are switched on in its materials. The GLB files have no collision shapes: add them in Godot, or take the `UCX_` boxes from the FBX files.
+
+If a large scene stops with a Vulkan driver error, choose Direct3D 12 under **Project Settings > Rendering > Rendering Device > Driver**. That was needed on a Snapdragon computer.
 
 ## Respect
 

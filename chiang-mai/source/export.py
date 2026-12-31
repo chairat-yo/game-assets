@@ -65,7 +65,7 @@ for n in names:
         for l, p in enumerate(P):
             if l and T[l] > .8 * rec['lods'][-1] and rec['lods'][-1] < 400: break
             me = mesh(p, nm if l == 0 else f'{nm}_LOD{l}', k, ao[l]); me = decimate(me, want[l]) if want[l] < .97 else me; rec['lods'].append(tri(me)); o = bpy.data.objects.new(nm + f'_LOD{l}', me); o.parent = root; sc.collection.objects.link(o)
-        col = r.get('col'); bx = col(k) if col else bake.boxes(P[0], nmax=r.get('nbox', 40)); rec['boxes'] = len(bx)
+        col = r.get('col'); bx = col(k) if col else None; bx = bake.boxes(P[0], nmax=r.get('nbox', 40)) if bx is None else bx; rec['boxes'] = len(bx)
         for i, (lo, hi) in enumerate(bx): q = G.box(*(hi - lo), 0.0, 'concrete').mv((lo + hi) / 2); m = bpy.data.meshes.new(f'UCX_{nm}_{i+1:02d}'); m.from_pydata([[x * (hi - lo)[j] / 2 + ((lo + hi) / 2)[j] for j, x in enumerate(c)] for c in ((-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1))], [], [(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]); sc.collection.objects.link(bpy.data.objects.new(m.name, m))
         if kw.get('fbx', '1') == '1': bpy.ops.export_scene.fbx(filepath=f'{d}/{nm}.fbx', object_types={'EMPTY', 'MESH'}, apply_unit_scale=True, apply_scale_options='FBX_SCALE_NONE', axis_forward='-Z', axis_up='Y', mesh_smooth_type='OFF', use_custom_props=False, colors_type='LINEAR', path_mode='STRIP', bake_anim=False, use_mesh_modifiers=False); fbxtint.encode(f'{d}/{nm}.fbx'); rec['fbx'] = os.path.getsize(f'{d}/{nm}.fbx')
         if kw.get('glb', '1') == '1':
